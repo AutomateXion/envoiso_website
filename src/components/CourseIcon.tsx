@@ -6,6 +6,8 @@ const P: Record<string, { c: string; d: string; tag: string }> = {
   operations: { c: '#d97706', tag: 'Sales and stock', d: 'M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8' },
   finance: { c: '#059669', tag: 'Accounts and finance', d: 'M5 3h14v18H5zM8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0' },
   admin: { c: '#7c3aed', tag: 'Administrators', d: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4' },
+  hr: { c: '#db2777', tag: 'People and payroll', d: 'M15 8a3 3 0 1 0-6 0M3 21a6 6 0 0 1 12 0M17 5a3 3 0 0 1 0 6M21 21a6 6 0 0 0-4-5.5' },
+  manufacturing: { c: '#475569', tag: 'Production', d: 'M3 21V9l6 4V9l6 4V4h6v17zM7 17h2M12 17h2M17 17h2' },
   partner: { c: '#0d9488', tag: 'New partners', d: 'M16 11a4 4 0 1 0-8 0M4 21a8 8 0 0 1 16 0M12 3v0' },
   'partner-sales': { c: '#ea580c', tag: 'Partner sales', d: 'M3 17l6-6 4 4 8-8M15 7h6v6' },
   'partner-implementation': { c: '#4f46e5', tag: 'Partner implementation', d: 'M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.4 2.4-2.6-.6-.6-2.6z' },

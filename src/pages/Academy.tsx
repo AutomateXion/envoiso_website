@@ -13,7 +13,7 @@ export default function Academy() {
       <section className="page-hero"><div className="wrap">
         <AcademyBadge />
         <h1 className="page-h">Learn XionERP. Get certified. Free.</h1>
-        <p className="page-sub">Two tracks of four stages, for customers and for partners. Read the lessons in your own time, pass a ten-question quiz, and download a certificate with a job title you can put on your CV and LinkedIn.</p>
+        <p className="page-sub">Two tracks, for customers (six stages) and for partners (four stages). Read the lessons in your own time, pass a ten-question quiz, and download a certificate with a job title you can put on your CV and LinkedIn.</p>
       </div></section>
 
       {TRACKS.map((t) => (
