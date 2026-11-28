@@ -50,6 +50,12 @@ services:
         source: /academy/admin
         destination: /academy/admin/index.html
       - type: rewrite
+        source: /academy/hr
+        destination: /academy/hr/index.html
+      - type: rewrite
+        source: /academy/manufacturing
+        destination: /academy/manufacturing/index.html
+      - type: rewrite
         source: /academy/partner-sales
         destination: /academy/partner-sales/index.html
       - type: rewrite

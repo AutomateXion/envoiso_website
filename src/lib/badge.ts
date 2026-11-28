@@ -9,6 +9,8 @@ export const BADGES: Record<string, Badge> = {
   'XionERP Certified Operations Specialist': { id: 'operations', accent: '#d97706', k: 'Certified', r: 'Operations Specialist', s: 'CUSTOMER TRACK · STAGE 2' },
   'XionERP Certified Finance & Accounting Professional': { id: 'finance', accent: '#059669', k: 'Certified', r: 'Finance & Accounting Professional', s: 'CUSTOMER TRACK · STAGE 3' },
   'XionERP Certified System Administrator': { id: 'admin', accent: '#7c3aed', k: 'Certified', r: 'System Administrator', s: 'CUSTOMER TRACK · STAGE 4' },
+  'XionERP Certified HR Expert': { id: 'hr', accent: '#db2777', k: 'Certified', r: 'HR Expert', s: 'CUSTOMER TRACK · STAGE 5' },
+  'XionERP Certified Manufacturing Expert': { id: 'manufacturing', accent: '#475569', k: 'Certified', r: 'Manufacturing Expert', s: 'CUSTOMER TRACK · STAGE 6' },
   'XionERP Partner Essentials': { id: 'partner', accent: '#0d9488', k: 'Partner', r: 'Essentials', s: 'PARTNER TRACK · STAGE 1' },
   'XionERP Certified Sales Consultant': { id: 'partner-sales', accent: '#ea580c', k: 'Certified', r: 'Sales Consultant', s: 'PARTNER TRACK · STAGE 2' },
   'XionERP Certified Implementation Consultant': { id: 'partner-implementation', accent: '#4f46e5', k: 'Certified', r: 'Implementation Consultant', s: 'PARTNER TRACK · STAGE 3' },

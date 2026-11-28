@@ -24,7 +24,7 @@ export type Lesson = { id: string; title: string; minutes: number; blocks: Block
 export type Question = { id: string; q: string; options: string[] };
 export type Course = {
   id: string;
-  /** Who the track is for, and the step on it (1 to 4). */
+  /** Who the track is for, and the step on it (1 to 6). */
   track: 'customer' | 'partner'; stage: number;
   /** A job-style title, as it reads on a CV and on LinkedIn. */
   title: string; audience: string; blurb: string; outcome: string;
@@ -32,6 +32,7 @@ export type Course = {
 };
 
 import { CUSTOMER_STAGES } from './academy-customer';
+import { EXPERT_STAGES } from './academy-experts';
 import { PARTNER_STAGES } from './academy-partner';
 
 export const PASS_MARK = 80;
@@ -309,10 +310,10 @@ const FIRST_STAGES: Course[] = [
   },
 ];
 
-export const COURSES: Course[] = [...FIRST_STAGES, ...CUSTOMER_STAGES, ...PARTNER_STAGES]
+export const COURSES: Course[] = [...FIRST_STAGES, ...CUSTOMER_STAGES, ...EXPERT_STAGES, ...PARTNER_STAGES]
   .sort((a, b) => (a.track === b.track ? a.stage - b.stage : a.track === 'customer' ? -1 : 1));
 export const TRACKS: { id: Course['track']; title: string; sub: string }[] = [
-  { id: 'customer', title: 'For customers and their teams', sub: 'Four stages, from first steps to running the system. Each certificate carries a job title you can put on your CV and LinkedIn.' },
+  { id: 'customer', title: 'For customers and their teams', sub: 'Six stages, from first steps to running the system, then HR and manufacturing. Each certificate carries a job title you can put on your CV and LinkedIn.' },
   { id: 'partner', title: 'For resellers and distributors', sub: 'Four stages, from the programme to selling, implementing and supporting XionERP.' },
 ];
 

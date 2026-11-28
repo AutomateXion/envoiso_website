@@ -51,9 +51,9 @@
     },
     "/academy": {
       "title": "XionERP Academy | Free Courses and Certificates",
-      "description": "Free XionERP courses in two tracks of four stages, for customers and partners. Pass the quiz and get a certificate with a job title for your CV and LinkedIn.",
+      "description": "Free XionERP courses for customers (six stages) and partners (four stages). Pass the quiz and get a certificate with a job title for your CV and LinkedIn.",
       "h1": "XionERP Academy",
-      "summary": "Free XionERP courses. Customers: Certified User, Operations Specialist, Finance & Accounting Professional, System Administrator. Partners: Partner Essentials, Sales Consultant, Implementation Consultant, Support Specialist. Each has a ten-question quiz and a certificate anyone can verify."
+      "summary": "Free XionERP courses. Customers: Certified User, Operations Specialist, Finance & Accounting Professional, System Administrator, HR Expert, Manufacturing Expert. Partners: Partner Essentials, Sales Consultant, Implementation Consultant, Support Specialist. Each has a ten-question quiz and a certificate anyone can verify."
     },
     "/academy/fundamentals": {
       "title": "XionERP Certified User | Free Course and Certificate",
@@ -84,6 +84,18 @@
       "description": "Administering XionERP: users, roles and permissions, company settings, document layouts, numbering, master data and import. Free, with a certificate.",
       "h1": "XionERP Certified System Administrator",
       "summary": "Six lessons on running XionERP for a company, a ten-question quiz and a free certificate."
+    },
+    "/academy/hr": {
+      "title": "XionERP Certified HR Expert | Free Course",
+      "description": "HR and payroll in XionERP: employee records, leave, attendance, the payroll month, pay runs, advances and final settlement. Free, with a certificate.",
+      "h1": "XionERP Certified HR Expert",
+      "summary": "Six lessons on running HR and payroll in XionERP, a ten-question quiz and a free certificate."
+    },
+    "/academy/manufacturing": {
+      "title": "XionERP Certified Manufacturing Expert | Free Course",
+      "description": "Production in XionERP: bills of materials, production orders, finished goods cost, the production plan, wastage and settings. Free, with a certificate.",
+      "h1": "XionERP Certified Manufacturing Expert",
+      "summary": "Six lessons on making things in XionERP, a ten-question quiz and a free certificate."
     },
     "/academy/partner-sales": {
       "title": "XionERP Certified Sales Consultant | Free Course",

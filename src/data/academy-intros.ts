@@ -90,6 +90,40 @@ export const INTROS: Record<string, Intro> = {
     ],
     covers: ['Administration', 'Master Data', 'Import/Export', 'Document Configuration'],
   },
+  hr: {
+    level: 'Advanced',
+    about: [
+      `This is stage 5 of the customer track, for the people who look after staff and pay.`,
+      `You begin with the employee record, a login and how to record an exit. Then you set up leave and approve it, and keep attendance every day. Next you build the salary structure and run a payroll month. Finally you post the pay run, release salaries, and handle advances, loans and the final settlement of a leaver.`,
+    ],
+    before: [`You can open an employee in XionERP and know your company's weekend and holidays.`, `You have finished stage 4, or you already use XionERP daily.`],
+    audience: `HR officers, payroll officers, HR managers and finance staff who pay salaries.`,
+    objectives: [
+      `Keep employee records right and record joiners, logins and exits.`,
+      `Set up leave types and run requests through the manager and HR.`,
+      `Keep attendance daily so that payroll reads the same days.`,
+      `Run a payroll month, approve it, post the pay run and release salaries.`,
+      `Give advances and loans, take them back from payslips, and settle a leaver.`,
+    ],
+    covers: [`Human Resources`, `Leave Management`, `Time & Attendance`, `Payroll`],
+  },
+  manufacturing: {
+    level: 'Advanced',
+    about: [
+      `This is stage 6 of the customer track, for the people who plan and run production.`,
+      `You begin with the bill of materials, the recipe everything is made from. Then you raise a production order, issue materials to the floor and receive finished goods at what they really cost. Next you use the Production Plan to decide what to make, read the Wastage report to see where material was lost, and set up the warehouses and accounts production needs.`,
+    ],
+    before: [`You can raise a purchase order and know what a warehouse and a batch are.`, `You have finished stage 2, or you already manage stock in XionERP.`],
+    audience: `Production managers, factory supervisors, planners, storekeepers and cost accountants.`,
+    objectives: [
+      `Write a bill of materials with stages, materials, wastage, labour and overheads.`,
+      `Run a production order from draft to completed finished goods.`,
+      `Explain what a finished product cost and where each part came from.`,
+      `Plan what to make from orders, planned demand and the stock you keep.`,
+      `Set up production warehouses and accounts, and read the wastage report.`,
+    ],
+    covers: [`Manufacturing`, `Inventory`, `Accounting`, `Administration`],
+  },
   partner: {
     level: 'Beginner',
     about: [
