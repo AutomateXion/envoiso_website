@@ -53,7 +53,7 @@ export default function Careers() {
         <div className="wrap">
           <span className="eyebrow"><span className="dot" />Careers</span>
           <h1 className="page-h">Help growing businesses run on one flow</h1>
-          <p className="page-sub">Xion ERP is built by AutomateXion in Muscat and Sri Lanka. We're hiring people who like solving real problems for real customers. See the open positions below and apply online.</p>
+          <p className="page-sub">Xion ERP is built by AutomateXion in Oman and Sri Lanka. We're hiring people who like solving real problems for real customers. See the open positions below and apply online.</p>
         </div>
       </section>
 

@@ -44,7 +44,7 @@ const FAQS = [
   { q: 'How long does the review take?', a: 'We reply within a few business days. We may ask for more detail before deciding.' },
   { q: 'Can I cover more than one country?', a: 'Yes. Choose every country you would cover on the form. Cover is by whole country, and we discuss it with you during onboarding.' },
   { q: 'What happens if my application is approved?', a: 'You receive a partner reference and an email from us, then an onboarding call and the partner agreement. Being approved does not create a XionERP company or login for you.' },
-  { q: 'Which countries do you work in?', a: 'XionERP serves the GCC and South Asia and is operated from Muscat, Oman. The form lists the countries we are opening first. If yours is not listed, choose Other and tell us in the note.' },
+  { q: 'Which countries do you work in?', a: 'XionERP serves the GCC and South Asia and is operated from Oman. The form lists the countries we are opening first. If yours is not listed, choose Other and tell us in the note.' },
 ];
 
 type Form = {

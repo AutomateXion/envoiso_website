@@ -1,6 +1,166 @@
 {
   "solutions": [
     {
+      "slug": "ai-enabled-cloud-erp",
+      "kind": "module",
+      "title": "AI-Enabled Cloud ERP | Claude, WhatsApp & Webstore | XionERP",
+      "description": "AI-enabled cloud ERP: ask Claude about your business, let an AI assistant answer customers on WhatsApp, and sell online with Webstore. 30-day free trial.",
+      "eyebrow": "AI-enabled cloud ERP",
+      "h1": "The AI-enabled cloud ERP",
+      "intro": "XionERP is a cloud ERP with AI where your team already works. Connect your own Claude and ask about profit, cash, stock and overdue customers in plain words. Let an AI assistant answer customers on WhatsApp, your website chat, Facebook and Instagram, then hand the chat to your salesman. Sell online with Webstore from the same stock. Every figure comes from the same accounts, stock and customers you see on screen.",
+      "groups": [
+        {
+          "heading": "Claude, connected to your ERP",
+          "blurb": "Ask in your own words. Claude answers from your real figures.",
+          "items": [
+            "Which customers are overdue, what sold this month, what is in stock",
+            "Profit this month against last month, and cash in the bank today",
+            "Best and slowest sellers, and what is running low",
+            "Raise sales orders, purchase orders and expenses, shown first and saved only when you say yes",
+            "Send an invoice to the customer on WhatsApp or by email"
+          ]
+        },
+        {
+          "heading": "An AI assistant on every chat",
+          "blurb": "Customers get a reply while your team is busy.",
+          "items": [
+            "Answers on WhatsApp, your website chat, Facebook and Instagram",
+            "Answers from the page you write and your items on sale at their selling price",
+            "Saves each new customer as a lead and offers your free trial or a demo",
+            "Hands the chat to your salesman when asked, with a summary on WhatsApp",
+            "Marked AI in the inbox, with a monthly limit you set"
+          ]
+        },
+        {
+          "heading": "WhatsApp API and Webstore",
+          "blurb": "Sell and serve from the same ERP.",
+          "items": [
+            "Official WhatsApp Business Platform (Cloud API) on your own number",
+            "Documents, reminders and campaigns on WhatsApp, with a shared inbox",
+            "Xion Webstore: your own online shop with prices and stock from the ERP",
+            "Web orders land as sales documents, with no second stock count",
+            "Product feeds for Google Shopping, Facebook, Instagram and WhatsApp"
+          ]
+        },
+        {
+          "heading": "Built on a full ERP",
+          "blurb": "The AI works on real accounting, stock and sales.",
+          "items": [
+            "Accounting, VAT and e-invoicing for the GCC",
+            "Inventory, purchase, POS, CRM, HR and payroll, manufacturing",
+            "Your own permissions apply to everything Claude sees",
+            "Writing by Claude is a per-company switch, off by default"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is an AI-enabled cloud ERP?",
+          "a": "A cloud ERP with AI built in to how you use it. In XionERP you can ask Claude about your business in plain words, and an AI assistant answers customer chats on WhatsApp, your website, Facebook and Instagram, all on the same accounts, stock and customer records."
+        },
+        {
+          "q": "Do I need to pay for AI separately?",
+          "a": "The Claude connector and the AI assistant are add-ons: ask XionERP support to switch them on for your company. The connector uses your own Claude subscription."
+        },
+        {
+          "q": "Can the AI see everything in my ERP?",
+          "a": "No. Claude reads through each person's own login, so it sees only what that person can see in XionERP. Administrators choose which groups may connect."
+        },
+        {
+          "q": "Can the AI post entries by itself?",
+          "a": "No. Claude shows each document first and saves it only after you say yes. Writing is a per-company switch that is off by default."
+        },
+        {
+          "q": "Which languages and countries does it support?",
+          "a": "XionERP serves Oman, Qatar, the UAE and Sri Lanka, with e-invoicing, VAT and the local currency formats built in."
+        }
+      ],
+      "related": [
+        "claude-integrated-cloud-erp",
+        "whatsapp-erp-integration",
+        "online-store-for-erp"
+      ]
+    },
+    {
+      "slug": "claude-integrated-cloud-erp",
+      "kind": "module",
+      "title": "Claude-Integrated Cloud ERP | XionERP",
+      "description": "Connect your own Claude to XionERP and ask about profit, cash, stock and customers. Claude raises orders and sends invoices, and saves only when you say yes.",
+      "eyebrow": "Claude-integrated cloud ERP",
+      "h1": "Your cloud ERP, connected to Claude",
+      "intro": "XionERP connects to your own Claude as a connector. Ask in your own words which customers are overdue, what sold this month, what is in stock or what a customer owes. Claude reads through each person's own login, so it sees only what they can see in XionERP. With the writing switch on, it also raises documents for you, always showing them first and saving only after you say yes.",
+      "groups": [
+        {
+          "heading": "Ask about the business",
+          "blurb": "The owner's questions, answered in seconds.",
+          "items": [
+            "What profit did we make this month, compared with last month?",
+            "How much money is in the bank and cash today?",
+            "Which items sold best and which slowest, and what is running low?",
+            "Overdue receivables, customer statements, open invoices and recent receipts",
+            "Find customers and products by asking"
+          ]
+        },
+        {
+          "heading": "Sales and customers",
+          "blurb": "From a request to a document.",
+          "items": [
+            "Raise a sales order from a customer's purchase order, or from an accepted quotation",
+            "See what is still to be delivered, then make the delivery note or invoice",
+            "Send an invoice or quotation to the customer on WhatsApp or by email",
+            "The PDF goes out in your own layout"
+          ]
+        },
+        {
+          "heading": "Purchases and money",
+          "blurb": "The back office, by chat.",
+          "items": [
+            "Ask what you owe a supplier and since when",
+            "Raise a purchase order, receive the goods, enter the bill and pay it",
+            "Record expenses and petty cash: paid 50 cash for van diesel",
+            "Record cheques and bank deposits from a photo, as receipts in Cheques in Hand"
+          ]
+        },
+        {
+          "heading": "Safe by design",
+          "blurb": "You stay in control of every entry.",
+          "items": [
+            "Every document is shown first and saved only after you say yes",
+            "Your own permissions apply, exactly as on screen",
+            "Administrators choose which groups may connect to Claude",
+            "Writing is a per-company switch, off by default"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the Claude connector in XionERP?",
+          "a": "It adds XionERP to your own Claude. You sign in once, then ask questions about your business or have Claude draft documents in chat, using the same figures as the reports on screen."
+        },
+        {
+          "q": "Does Claude see data that I am not allowed to see?",
+          "a": "No. Claude reads through each person's own login, so it sees only what that person can see in XionERP."
+        },
+        {
+          "q": "Will Claude post anything without asking?",
+          "a": "No. Claude shows each document first and saves it only after you say yes. Creating documents also needs the writing switch turned on for your company."
+        },
+        {
+          "q": "How do I get it?",
+          "a": "It is an add-on. Ask XionERP support to switch it on for your company, then administrators choose which groups may connect. Each person finds the address and the steps under Me > Connect to Claude."
+        },
+        {
+          "q": "Do I need a Claude subscription?",
+          "a": "Yes. The connector works with your own Claude, so there is no extra AI fee from XionERP for the conversation itself."
+        }
+      ],
+      "related": [
+        "ai-enabled-cloud-erp",
+        "whatsapp-erp-integration",
+        "accounting-and-e-invoicing"
+      ]
+    },
+    {
       "slug": "accounting-and-e-invoicing",
       "kind": "module",
       "title": "Accounting & VAT Software for Oman, UAE, Qatar | XionERP",
@@ -111,10 +271,10 @@
     {
       "slug": "whatsapp-erp-integration",
       "kind": "module",
-      "title": "WhatsApp ERP Integration | Send Invoices from XionERP",
-      "description": "Send invoices, quotations and reminders on WhatsApp from your ERP and answer customer chats from one inbox, on the official WhatsApp Business Platform.",
+      "title": "WhatsApp API for ERP | Invoices & AI Assistant | XionERP",
+      "description": "Send invoices, quotations and reminders on the official WhatsApp API from your ERP, answer chats from one inbox and let an AI assistant reply.",
       "eyebrow": "WhatsApp integration",
-      "h1": "WhatsApp built into your ERP",
+      "h1": "WhatsApp API built into your ERP",
       "intro": "WhatsApp is part of the Social Media module in XionERP. It sends documents on WhatsApp straight from the invoice or quotation, and gives your team an inbox inside XionERP to answer every customer chat on your own WhatsApp Business number. Facebook and Instagram messages and comments, an AI assistant, ads on Facebook, Instagram, Google and YouTube, and SEO tools sit in the same module. It uses the official WhatsApp Business Platform, not a shortcut link.",
       "groups": [
         { "heading": "Send from the document", "blurb": "Your documents on WhatsApp in one click.", "items": ["Invoices, quotations and statements on WhatsApp", "Payment reminders and account statements", "E-signature and approval links delivered on WhatsApp", "Meta-approved message templates"] },
@@ -140,10 +300,10 @@
     {
       "slug": "online-store-for-erp",
       "kind": "module",
-      "title": "Online Store Connected to Your ERP | Xion Webstore",
-      "description": "Xion Webstore gives your company its own online shop, run from XionERP: prices and stock come from your ERP and web orders land as sales documents.",
+      "title": "Webstore for ERP | Online Shop from XionERP | Xion Webstore",
+      "description": "Xion Webstore is your own online shop run from XionERP: prices and stock come from your ERP and web orders land as sales documents.",
       "eyebrow": "Online store",
-      "h1": "An online shop that runs from your ERP",
+      "h1": "A Webstore that runs from your ERP",
       "intro": "Xion Webstore is the Online Store module for companies on XionERP. The items, prices and stock in XionERP are what the shop shows, and web orders land as sales documents, so there is no second stock count and no order retyped by hand.",
       "groups": [
         { "heading": "What shoppers get", "blurb": "A real shop that looks like your company.", "items": ["Home, shop and item pages with filters by category, brand and price", "Price on enquiry and Get a quote on WhatsApp", "Cart and cash on delivery", "A WhatsApp chat box on every page", "Pages for About, Delivery, and Returns", "Titles and descriptions for Google on every item"] },
@@ -395,10 +555,10 @@
       "slug": "erp-software-oman",
       "kind": "country",
       "title": "ERP Software in Oman | Cloud ERP with e-invoicing | XionERP",
-      "description": "Cloud ERP software for businesses in Oman: OMR to three decimals, 5% VAT returns, e-invoicing, inventory, POS, HR and payroll. Head office in Muscat.",
+      "description": "Cloud ERP software for businesses in Oman: OMR to three decimals, 5% VAT returns, e-invoicing, inventory, POS, HR and payroll. Operating in Oman.",
       "eyebrow": "ERP software in Oman",
       "h1": "Cloud ERP software for businesses in Oman",
-      "intro": "XionERP is a cloud ERP from a Muscat-based company, made for Omani businesses. Accounting works in OMR to three decimals, VAT returns come straight from your invoices, and e-invoicing is built for the Oman Tax Authority's e-invoicing programme. Sales, stock, purchasing, POS, HR and payroll run in the same system, with support from our team in Muscat.",
+      "intro": "XionERP is a cloud ERP from a company operating in Oman, made for Omani businesses. Accounting works in OMR to three decimals, VAT returns come straight from your invoices, and e-invoicing is built for the Oman Tax Authority's e-invoicing programme. Sales, stock, purchasing, POS, HR and payroll run in the same system, with support from our team in Oman.",
       "groups": [
         { "heading": "Tax and compliance in Oman", "blurb": "Built around how the Oman Tax Authority works.", "items": ["5% VAT on sales and purchases", "VAT return report", "e-invoicing in UBL 2.1 and PINT-OM format", "VAT number on every tax invoice", "Arabic-ready invoice layouts"] },
         { "heading": "Finance in OMR", "blurb": "Three-decimal Omani rial throughout.", "items": ["Chart of accounts and general ledger", "OMR to three decimals", "Multi-currency with exchange gain and loss", "Bank reconciliation", "Post-dated cheques (PDC)", "Profit and loss, balance sheet, cash flow"] },
@@ -408,10 +568,10 @@
         { "q": "Is XionERP ready for Oman's e-invoicing?", "a": "Yes. XionERP produces structured e-invoices in UBL 2.1 format aligned with Peppol BIS 3.0 and the Omani PINT-OM specification. Our compliance guide explains the e-invoicing phases and dates." },
         { "q": "Does XionERP handle OMR to three decimals?", "a": "Yes. Amounts, the general ledger and the trial balance all work in Omani rial to three decimals, and you can also invoice in USD, AED, QAR or other currencies." },
         { "q": "Can XionERP prepare my Oman VAT return?", "a": "Yes. VAT at 5% is applied on sales and purchases as you work, and the VAT return report totals output and input VAT for the period." },
-        { "q": "Where is XionERP support based?", "a": "Our head office is in Muscat, Oman, with an engineering team in Sri Lanka. You can reach us on +968 97696968 or by WhatsApp." },
+        { "q": "Where is XionERP support based?", "a": "We operate in Oman, with an engineering team in Sri Lanka. You can reach us on +968 97696968 or by WhatsApp." },
         { "q": "How much does XionERP cost in Oman?", "a": "Plans are priced per user in OMR and every plan includes every module. You can start with a 30-day free trial with no credit card." },
-        { "q": "Do you serve businesses outside Muscat?", "a": "Yes. XionERP is cloud software, so businesses in Muscat, Sohar, Salalah, Nizwa, Sur and across Oman use it from a browser or phone. Our team in Muscat does training and support online or on site." },
-        { "q": "What ERP software does XionERP offer in Muscat?", "a": "XionERP is a cloud ERP system with head office in Muscat. Accounting in OMR, VAT returns, e-invoicing, inventory, POS, HR and payroll run in one system, and the team in Muscat trains and supports you online or on site." },
+        { "q": "Do you serve businesses outside the capital?", "a": "Yes. XionERP is cloud software, so businesses in Muscat, Sohar, Salalah, Nizwa, Sur and across Oman use it from a browser or phone. Our team in Oman does training and support online or on site." },
+        { "q": "What ERP software does XionERP offer in Oman?", "a": "XionERP is a cloud ERP system operating in Oman. Accounting in OMR, VAT returns, e-invoicing, inventory, POS, HR and payroll run in one system, and our team in Oman trains and supports you online or on site." },
         { "q": "Do you have VAT software for Oman?", "a": "Yes. VAT at 5% is applied on sales and purchases and the VAT return report totals output and input VAT. See our VAT software for Oman page for the details." }
       ],
       "related": ["accounting-and-e-invoicing", "inventory-and-warehouse-management", "hr-payroll-and-recruitment", "vat-software-oman", "e-invoicing-software"]
@@ -507,7 +667,7 @@
         { "q": "Is there VAT in Kuwait?", "a": "Kuwait has not introduced VAT. XionERP lets you keep invoices without VAT and switch tax on if that changes." },
         { "q": "Can I run several branches?", "a": "Yes. Branches, warehouses and legal entities each get their own reports." },
         { "q": "How do I try XionERP?", "a": "Start a 30-day free trial with no credit card, or contact us for a demo on your own data. Every plan includes every module." },
-        { "q": "Is XionERP an ERP software company for Kuwait?", "a": "XionERP is a cloud ERP used by trading, retail and service companies in Kuwait from a browser or phone. Accounts work to three decimals for the Kuwaiti dinar, and our head office in Muscat provides training and support online." },
+        { "q": "Is XionERP an ERP software company for Kuwait?", "a": "XionERP is a cloud ERP used by trading, retail and service companies in Kuwait from a browser or phone. Accounts work to three decimals for the Kuwaiti dinar, and our team in Oman provides training and support online." },
         { "q": "Can XionERP replace separate accounting and CRM software in Kuwait?", "a": "Yes. Accounts, stock, sales, CRM, HR and payroll run in one system, so a quotation, its delivery and its invoice stay linked to the same customer record and ledger." }
       ],
       "related": ["erp-for-trading-and-distribution", "pos-system", "crm-software", "accounting-and-e-invoicing"]

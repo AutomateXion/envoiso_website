@@ -2,8 +2,8 @@
   "origin": "https://xionerp.com",
   "routes": {
     "/": {
-      "title": "XionERP | Cloud ERP for Oman, Qatar, UAE & Sri Lanka",
-      "description": "Cloud ERP for growing businesses in Oman, Qatar, UAE and Sri Lanka: accounting, VAT, e-invoicing, inventory, POS, CRM, HR and payroll. 30-day free trial.",
+      "title": "XionERP | AI-Enabled Cloud ERP with Claude & WhatsApp",
+      "description": "AI-enabled cloud ERP for Oman, Qatar, UAE and Sri Lanka: ask Claude about your business, WhatsApp API, Webstore, accounting, e-invoicing and HR. 30-day free trial.",
       "h1": "Your whole business, in one flow.",
       "summary": "XionERP is a multi-tenant cloud ERP for growing businesses across the GCC and South Asia, covering accounting, sales, inventory, purchase, CRM, manufacturing, projects, assets and HR on one platform."
     },
@@ -21,9 +21,9 @@
     },
     "/about": {
       "title": "About XionERP | Cloud ERP Company in Oman and Sri Lanka",
-      "description": "XionERP is built by AutomateXion, a digital transformation firm in Muscat with an engineering team in Sri Lanka, serving Oman, Qatar, UAE and Sri Lanka.",
+      "description": "XionERP is built by AutomateXion, a digital transformation firm operating in Oman with an engineering team in Sri Lanka, serving Oman, Qatar, UAE and Sri Lanka.",
       "h1": "Built by people who've run GCC operations, not just software",
-      "summary": "XionERP is built by AutomateXion, based in Muscat, Oman, with engineering in Sri Lanka."
+      "summary": "XionERP is built by AutomateXion, operating in Oman, with engineering in Sri Lanka."
     },
     "/contact": {
       "title": "Contact XionERP | ERP Software Demo in Oman and Sri Lanka",

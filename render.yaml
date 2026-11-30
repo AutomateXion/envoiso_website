@@ -86,6 +86,12 @@ services:
         source: /solutions/manufacturing-erp
         destination: /solutions/manufacturing-erp/index.html
       - type: rewrite
+        source: /solutions/ai-enabled-cloud-erp
+        destination: /solutions/ai-enabled-cloud-erp/index.html
+      - type: rewrite
+        source: /solutions/claude-integrated-cloud-erp
+        destination: /solutions/claude-integrated-cloud-erp/index.html
+      - type: rewrite
         source: /solutions/whatsapp-erp-integration
         destination: /solutions/whatsapp-erp-integration/index.html
       - type: rewrite
