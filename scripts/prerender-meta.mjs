@@ -12,7 +12,7 @@ const sol = JSON.parse(readFileSync('src/data/solutions.json', 'utf8'));
 for (const s of sol.solutions) {
   seo.routes['/solutions/' + s.slug] = {
     title: s.title, description: s.description, h1: s.h1,
-    summary: s.intro + ' ' + s.groups.map((g) => g.heading + ': ' + g.items.join(', ') + '.').join(' ') + ' ' + s.faqs.map((f) => f.q + ' ' + f.a).join(' '),
+    summary: s.intro + ' ' + s.groups.map((g) => g.heading + ': ' + g.items.join(', ') + '.').join(' ') + ' ' + (s.sections || []).map((x) => x.heading + '. ' + (x.steps || []).map((st) => st[0] + '. ' + st[1]).join(' ') + ' ' + (x.paragraphs || []).join(' ')).join(' ') + ' ' + s.faqs.map((f) => f.q + ' ' + f.a).join(' '),
     solution: true,
   };
 }

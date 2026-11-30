@@ -460,3 +460,11 @@
 .evx .mosaic-strip{display:grid;grid-template-columns:repeat(10,1fr);margin:-30px -30px 6px}
 .evx .mosaic-strip i{display:block;aspect-ratio:1/1}
 .evx .course-head{align-items:flex-start}
+
+.evx .sol-steps{list-style:none;counter-reset:st;padding:0;margin:0;display:grid;gap:16px;max-width:820px}
+.evx .sol-steps li{counter-increment:st;position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px 18px 64px}
+.evx .sol-steps li::before{content:counter(st);position:absolute;left:20px;top:18px;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.evx .sol-steps h3{margin:0 0 4px;font-size:16px}
+.evx .sol-steps p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.evx .sol-para{max-width:820px;color:var(--muted);font-size:15.5px;line-height:1.7;margin:0 0 14px}
+.evx .faq-a[hidden]{display:none}

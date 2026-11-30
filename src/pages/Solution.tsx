@@ -6,7 +6,8 @@ import { trackClick } from '../lib/analytics';
 import data from '../data/solutions.json';
 import seo from '../data/seo.json';
 
-type Sol = (typeof data.solutions)[number] & { external?: { label: string; href: string } };
+type Section = { heading: string; paragraphs?: string[]; steps?: string[][] };
+type Sol = (typeof data.solutions)[number] & { external?: { label: string; href: string }; sections?: Section[] };
 const sols = data.solutions as Sol[];
 
 const INCLUDED_HEADING: Record<string, string> = {
@@ -70,6 +71,20 @@ export default function Solution() {
         </div>
       </section>
 
+      {(s.sections ?? []).map((sec) => (
+        <section className="sol-sec sol-deep" key={sec.heading}>
+          <div className="wrap">
+            <div className="sec-head"><h2 className="sec-h">{sec.heading}</h2></div>
+            {sec.steps && (
+              <ol className="sol-steps">
+                {sec.steps.map(([t, b]) => (<li key={t}><h3>{t}</h3><p>{b}</p></li>))}
+              </ol>
+            )}
+            {sec.paragraphs?.map((para) => (<p className="sol-para" key={para}>{para}</p>))}
+          </div>
+        </section>
+      ))}
+
       <section className="faq">
         <div className="wrap">
           <div className="sec-head">
@@ -80,7 +95,7 @@ export default function Solution() {
             {s.faqs.map((f, i) => (
               <div className={'faq-item' + (open === i ? ' open' : '')} key={f.q}>
                 <button className="faq-q" onClick={() => setOpen(open === i ? null : i)}>{f.q}<Plus /></button>
-                {open === i && <div className="faq-a">{f.a}</div>}
+                <div className="faq-a" hidden={open !== i}>{f.a}</div>
               </div>
             ))}
           </div>
