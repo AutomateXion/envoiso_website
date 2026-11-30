@@ -395,10 +395,10 @@
       "slug": "erp-software-oman",
       "kind": "country",
       "title": "ERP Software in Oman | Cloud ERP with e-invoicing | XionERP",
-      "description": "Cloud ERP software for businesses in Oman: OMR to three decimals, 5% VAT returns, e-invoicing, inventory, POS, HR and payroll. Head office in Muscat.",
+      "description": "Cloud ERP software for businesses in Oman: OMR to three decimals, 5% VAT returns, e-invoicing, inventory, POS, HR and payroll. Operating in Oman.",
       "eyebrow": "ERP software in Oman",
       "h1": "Cloud ERP software for businesses in Oman",
-      "intro": "XionERP is a cloud ERP from a Muscat-based company, made for Omani businesses. Accounting works in OMR to three decimals, VAT returns come straight from your invoices, and e-invoicing is built for the Oman Tax Authority's e-invoicing programme. Sales, stock, purchasing, POS, HR and payroll run in the same system, with support from our team in Muscat.",
+      "intro": "XionERP is a cloud ERP from a company operating in Oman, made for Omani businesses. Accounting works in OMR to three decimals, VAT returns come straight from your invoices, and e-invoicing is built for the Oman Tax Authority's e-invoicing programme. Sales, stock, purchasing, POS, HR and payroll run in the same system, with support from our team in Oman.",
       "groups": [
         { "heading": "Tax and compliance in Oman", "blurb": "Built around how the Oman Tax Authority works.", "items": ["5% VAT on sales and purchases", "VAT return report", "e-invoicing in UBL 2.1 and PINT-OM format", "VAT number on every tax invoice", "Arabic-ready invoice layouts"] },
         { "heading": "Finance in OMR", "blurb": "Three-decimal Omani rial throughout.", "items": ["Chart of accounts and general ledger", "OMR to three decimals", "Multi-currency with exchange gain and loss", "Bank reconciliation", "Post-dated cheques (PDC)", "Profit and loss, balance sheet, cash flow"] },
@@ -408,10 +408,10 @@
         { "q": "Is XionERP ready for Oman's e-invoicing?", "a": "Yes. XionERP produces structured e-invoices in UBL 2.1 format aligned with Peppol BIS 3.0 and the Omani PINT-OM specification. Our compliance guide explains the e-invoicing phases and dates." },
         { "q": "Does XionERP handle OMR to three decimals?", "a": "Yes. Amounts, the general ledger and the trial balance all work in Omani rial to three decimals, and you can also invoice in USD, AED, QAR or other currencies." },
         { "q": "Can XionERP prepare my Oman VAT return?", "a": "Yes. VAT at 5% is applied on sales and purchases as you work, and the VAT return report totals output and input VAT for the period." },
-        { "q": "Where is XionERP support based?", "a": "Our head office is in Muscat, Oman, with an engineering team in Sri Lanka. You can reach us on +968 97696968 or by WhatsApp." },
+        { "q": "Where is XionERP support based?", "a": "We operate in Oman, with an engineering team in Sri Lanka. You can reach us on +968 97696968 or by WhatsApp." },
         { "q": "How much does XionERP cost in Oman?", "a": "Plans are priced per user in OMR and every plan includes every module. You can start with a 30-day free trial with no credit card." },
-        { "q": "Do you serve businesses outside Muscat?", "a": "Yes. XionERP is cloud software, so businesses in Muscat, Sohar, Salalah, Nizwa, Sur and across Oman use it from a browser or phone. Our team in Muscat does training and support online or on site." },
-        { "q": "What ERP software does XionERP offer in Muscat?", "a": "XionERP is a cloud ERP system with head office in Muscat. Accounting in OMR, VAT returns, e-invoicing, inventory, POS, HR and payroll run in one system, and the team in Muscat trains and supports you online or on site." },
+        { "q": "Do you serve businesses outside the capital?", "a": "Yes. XionERP is cloud software, so businesses in Muscat, Sohar, Salalah, Nizwa, Sur and across Oman use it from a browser or phone. Our team in Oman does training and support online or on site." },
+        { "q": "What ERP software does XionERP offer in Oman?", "a": "XionERP is a cloud ERP system operating in Oman. Accounting in OMR, VAT returns, e-invoicing, inventory, POS, HR and payroll run in one system, and our team in Oman trains and supports you online or on site." },
         { "q": "Do you have VAT software for Oman?", "a": "Yes. VAT at 5% is applied on sales and purchases and the VAT return report totals output and input VAT. See our VAT software for Oman page for the details." }
       ],
       "related": ["accounting-and-e-invoicing", "inventory-and-warehouse-management", "hr-payroll-and-recruitment", "vat-software-oman", "e-invoicing-software"]
@@ -507,7 +507,7 @@
         { "q": "Is there VAT in Kuwait?", "a": "Kuwait has not introduced VAT. XionERP lets you keep invoices without VAT and switch tax on if that changes." },
         { "q": "Can I run several branches?", "a": "Yes. Branches, warehouses and legal entities each get their own reports." },
         { "q": "How do I try XionERP?", "a": "Start a 30-day free trial with no credit card, or contact us for a demo on your own data. Every plan includes every module." },
-        { "q": "Is XionERP an ERP software company for Kuwait?", "a": "XionERP is a cloud ERP used by trading, retail and service companies in Kuwait from a browser or phone. Accounts work to three decimals for the Kuwaiti dinar, and our head office in Muscat provides training and support online." },
+        { "q": "Is XionERP an ERP software company for Kuwait?", "a": "XionERP is a cloud ERP used by trading, retail and service companies in Kuwait from a browser or phone. Accounts work to three decimals for the Kuwaiti dinar, and our team in Oman provides training and support online." },
         { "q": "Can XionERP replace separate accounting and CRM software in Kuwait?", "a": "Yes. Accounts, stock, sales, CRM, HR and payroll run in one system, so a quotation, its delivery and its invoice stay linked to the same customer record and ledger." }
       ],
       "related": ["erp-for-trading-and-distribution", "pos-system", "crm-software", "accounting-and-e-invoicing"]

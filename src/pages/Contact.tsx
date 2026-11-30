@@ -48,7 +48,7 @@ export default function Contact() {
               </div>
               <div className="contact-row">
                 <Pin />
-                <div><div className="clbl">Headquarters</div><div className="cval">Muscat, Sultanate of Oman</div></div>
+                <div><div className="clbl">Operating in</div><div className="cval">Sultanate of Oman</div></div>
               </div>
               <div className="contact-row">
                 <Clock />
