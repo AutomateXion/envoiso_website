@@ -20,7 +20,7 @@ const TRUST_LOGOS = [
   { src: '/logo-noir.png', alt: 'NOIR' },
   { src: '/logo-trichy.png', alt: 'Trichy Trading' },
   { src: '/logo-newcitypoint.png', alt: 'New City Point Private Limited', cls: 'logo-img logo-img--badge' },
-  { src: '/logo-technocity.png', alt: 'Technocity Dubai', cls: 'logo-img logo-img--badge' },
+  { src: '/logo-technocity.png', alt: 'Technocity Dubai', cls: 'logo-img logo-img--wide' },
   { src: '/logo-centralhardware.png', alt: 'Central Hardware, Yatiyantota', cls: 'logo-img logo-img--badge' },
 ];
 
@@ -168,7 +168,7 @@ export default function Home() {
         <div className="wrap">
           <div className="final-card">
             <h2>Bring your business into one flow</h2>
-            <p>Join growing teams running finance, sales, stock and projects on a single platform. Set up in a day, free for two weeks.</p>
+            <p>Join growing teams running finance, sales, stock and projects on a single platform. Set up in a day, free for 30 days.</p>
             <a className="btn btn-white btn-lg" href={APP_SIGNUP_URL} onClick={() => trackClick('home_final_cta', 'Start your free trial (final CTA)')}>Start your free trial</a>
             <div className="hero-note"><Check />No credit card &middot; Cancel anytime</div>
           </div>
