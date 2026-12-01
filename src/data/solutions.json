@@ -230,6 +230,40 @@
         "inventory-and-warehouse-management",
         "whatsapp-erp-integration",
         "field-sales-and-crm"
+      ],
+      "sections": [
+        {
+          "heading": "From transaction to books, and checking them against the bank",
+          "steps": [
+            [
+              "Sales and purchases post themselves",
+              "A posted sales invoice makes the customer owe the amount and counts the sale in every report. Receipts, payment vouchers and stock movements post to the ledger in the same way, so there is no re-keying into a separate accounting package."
+            ],
+            [
+              "Adjust with journal vouchers",
+              "For entries that no document explains, journal vouchers post straight to the general ledger, and the account ledger and trial balance read the same figures."
+            ],
+            [
+              "Import the bank statement",
+              "Bank Reconciliation puts the statement beside your books, line by line. You import it, the screen suggests which receipt, payment or journal each line is, and you confirm."
+            ],
+            [
+              "Post what the bank kept",
+              "Where the bank kept money, such as a transfer charge or a fee taken off a payment, confirming posts it to bank charges so your books agree with the bank. One button marks every unmatched debit that reads like a charge."
+            ],
+            [
+              "Close each day",
+              "The Daily Closing Report shows the cash roll-forward from opening to closing, how the day's money came in and what each salesman collected. Close Day records the figure and who closed."
+            ]
+          ]
+        },
+        {
+          "heading": "VAT and tax invoices",
+          "paragraphs": [
+            "Invoices carry the customer's TRN and a document type such as Tax Invoice or Export Sales Invoice, and VAT is worked out on the lines. A bill of 54.000 with 5% VAT comes to 56.700.",
+            "Sending invoices to a government e-invoicing provider is not available yet."
+          ]
+        }
       ]
     },
     {
@@ -413,6 +447,35 @@
         "whatsapp-erp-integration",
         "inventory-and-warehouse-management",
         "accounting-and-e-invoicing"
+      ],
+      "sections": [
+        {
+          "heading": "Targets, visits and orders for the field team",
+          "steps": [
+            [
+              "Set monthly targets",
+              "Sales Targets sets how much the company, each store, each brand and each salesman is expected to sell in a month. One button works out every target at once from last month's sales, with a percentage up or down, before you save."
+            ],
+            [
+              "See target against actual",
+              "The Control Room reads the targets and draws each one against what was actually sold. Targets touch nothing in the books."
+            ],
+            [
+              "Take orders and bill from the van",
+              "A salesman with a van bills shops on the spot at their own prices, takes the payment or leaves it on account, and settles the van at the end of the day."
+            ],
+            [
+              "Follow up leads",
+              "Leads carry a next action, red dates show what is overdue, and a won deal turns into a customer with the invoice trail behind it."
+            ]
+          ]
+        },
+        {
+          "heading": "One target per person per month",
+          "paragraphs": [
+            "There is only ever one target per store, brand or salesman per month, and setting it again replaces it. A target of zero is kept: it records that nothing is expected, which is not the same as no target at all."
+          ]
+        }
       ]
     },
     {
@@ -483,6 +546,44 @@
         "accounting-and-e-invoicing",
         "field-sales-and-crm",
         "manufacturing-erp"
+      ],
+      "sections": [
+        {
+          "heading": "A month of payroll, in order",
+          "steps": [
+            [
+              "Define the pay components",
+              "Salary Structure holds every earning, deduction and employer contribution, each fixed or a % of Basic or Gross, with its country and the account it posts to. Some codes are special: OVERTIME is filled from attendance hours and COMMISSION from approved commission."
+            ],
+            [
+              "Set the working hours",
+              "A shift such as General 08:00 to 17:00 decides when someone is late and how short a day counts as a half day. A grace period (15 minutes to start) means a small delay is still Present."
+            ],
+            [
+              "Settle attendance",
+              "Run Payroll opens the month with its working days (26 by default) and a grid of employees by day. Click a day to mark Present, Absent, On leave, Half day, Holiday or Weekly off. Anyone with nothing marked all month is named, so a blank row is never mistaken for zero days worked."
+            ],
+            [
+              "Check and approve the sheet",
+              "The sheet counts how many employees have a figure someone changed by hand, which is the number to look at before approving. Approving locks the month."
+            ],
+            [
+              "Process the pay run",
+              "A pay run makes the payslips for one month and one country, copied exactly as approved. Posting makes the wages owed to each employee, and the bank file lists each IBAN and net pay and warns about anyone without one."
+            ],
+            [
+              "Pay",
+              "Money is released on Salary Payment, so approving, posting and paying are separate steps with separate people if you want them."
+            ]
+          ]
+        },
+        {
+          "heading": "Hiring on the same system",
+          "paragraphs": [
+            "The recruitment pipeline is a board for one vacancy. Each column is a hiring stage and each card is a candidate; drag a card forward as they progress. Cards show where an interview is booked and flag one whose time has passed with feedback still missing, naming the interviewers who have not given it.",
+            "Moving a card to Hired marks the application hired, and to Rejected marks it rejected. Someone already active or hired on the same vacancy cannot be added twice."
+          ]
+        }
       ]
     },
     {
