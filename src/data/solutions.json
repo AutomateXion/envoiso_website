@@ -313,6 +313,40 @@
         "accounting-and-e-invoicing",
         "manufacturing-erp",
         "online-store-for-erp"
+      ],
+      "sections": [
+        {
+          "heading": "How stock moves, and what each move posts",
+          "steps": [
+            [
+              "Receive from a supplier",
+              "A goods receipt note records goods that arrived. Once received, the goods go into the warehouse you name at what they cost, and freight, duty and clearing are added from the same screen as a landed cost."
+            ],
+            [
+              "Move between places",
+              "A stock transfer moves goods warehouse to warehouse, or bin to bin inside one warehouse. It is saved as a draft and confirming it moves the stock. The company holds the same quantity at the same value afterwards, so a transfer makes no journal entry."
+            ],
+            [
+              "Correct what a count finds",
+              "A stock adjustment adds or removes stock when no purchase, sale or transfer explains the change: a count that came out different, damaged or expired goods, or a sample given to a customer. Confirmed, it posts the gain or loss to the books."
+            ],
+            [
+              "Undo by reversing",
+              "A confirmed adjustment is never edited. It is undone with a reversal, which keeps both entries visible and marks the first as Reversed."
+            ],
+            [
+              "Know what it really cost",
+              "Landed cost adds freight, duty, clearing and insurance on top of the supplier's price. One costing can cover one receipt or every receipt a container brought. Units still on the shelf carry their share of the charge and units already sold take theirs into cost of sales."
+            ]
+          ]
+        },
+        {
+          "heading": "Why this beats a stock spreadsheet",
+          "paragraphs": [
+            "A transfer can only take from a place that already holds the item, and the form shows the most you can move from it. Items can carry batch, expiry and serial numbers, and every movement is dated and attributed, so the figure on the shelf has a trail behind it.",
+            "Landed cost is the part most small systems skip. Without it a container of goods looks cheaper than it was, and the margin on every sale from that container is overstated."
+          ]
+        }
       ]
     },
     {
@@ -520,6 +554,40 @@
         "inventory-and-warehouse-management",
         "accounting-and-e-invoicing",
         "hr-payroll-and-recruitment"
+      ],
+      "sections": [
+        {
+          "heading": "From recipe to finished goods",
+          "steps": [
+            [
+              "Write the bill of materials",
+              "A bill of materials is the recipe for a product: the stages it goes through, the materials each stage uses and any labour or overheads. It can carry expected wastage, say whether the goods are checked for quality before stock, and serve every size and colour of a style. Saving one moves no stock and posts nothing."
+            ],
+            [
+              "Raise a production order",
+              "A production order makes a quantity of one product from its recipe. The materials needed are worked out for you: each material divided down to one unit, plus its expected wastage, times the quantity."
+            ],
+            [
+              "Issue materials and run the stages",
+              "Materials are issued to the factory floor. The floor supervisor uses a phone screen to start and finish each stage and record how many good pieces came off the line. Finishing a stage starts the next one waiting."
+            ],
+            [
+              "Receive the goods",
+              "The finished goods come into stock at what their materials really cost, plus the labour and overheads on the recipe. A recipe checked for quality holds its goods on Quality Check until they pass."
+            ],
+            [
+              "Read the wastage",
+              "When an order completes, a line is written for each material showing what the recipe needs, what it allows, what was used and what was wasted beyond the allowance. Pick a reason where it went over."
+            ]
+          ]
+        },
+        {
+          "heading": "Making at home, paid by the piece",
+          "paragraphs": [
+            "An order can be given to an outside worker who makes at home and is paid by the piece, for example 150 for 1,000 sticks. The rate comes from the worker's own rate for the product, or the rate for everyone. Materials given out sit in their own warehouse and what comes back unused is subtracted from what was used.",
+            "Because the cost of a finished item is built from real issues and not from a standard price, a margin report on a manufactured product reflects what the order actually consumed."
+          ]
+        }
       ]
     },
     {
@@ -718,7 +786,40 @@
       "external": {
         "label": "See Xion Webstore",
         "href": "https://automatexion.com/xionwebstore.html"
-      }
+      },
+      "sections": [
+        {
+          "heading": "Putting your items online",
+          "steps": [
+            [
+              "Choose what shows",
+              "On Store Items you choose which items appear on your store and write what each says there: its name, web address, descriptions, specifications and pictures. An item with no selling price can be shown with Price on enquiry."
+            ],
+            [
+              "Prices and stock stay in the ERP",
+              "Prices and stock come from XionERP. The store's name, contacts, the warehouse whose stock it shows and the price list are set once on Store Settings, so the shop never disagrees with your books."
+            ],
+            [
+              "Write for Google",
+              "Each item has an address ending, a title of up to 70 letters and a description of up to 170, the lengths Google shows before cutting."
+            ],
+            [
+              "Take orders your way",
+              "Cash on delivery, delivery areas with their charges, quote requests and shopper accounts are set in Web Orders. For rentals and used copiers the store shows Get a quote on WhatsApp instead of a price."
+            ],
+            [
+              "Bring over an old shop",
+              "If you already have a WooCommerce shop, descriptions, specifications and pictures can be brought onto the items you already have. It never creates an item and never changes a price or stock."
+            ]
+          ]
+        },
+        {
+          "heading": "One catalogue, more than one shop",
+          "paragraphs": [
+            "A company with more than one shop can leave an item empty to show it on every shop, or choose the shops it should appear on. Items marked HOT that are in stock with a picture become the big slides on the home page."
+          ]
+        }
+      ]
     },
     {
       "slug": "pos-system",
@@ -790,6 +891,40 @@
         "inventory-and-warehouse-management",
         "online-store-for-erp",
         "erp-for-retail-and-fashion"
+      ],
+      "sections": [
+        {
+          "heading": "A shift at the till, step by step",
+          "steps": [
+            [
+              "Set up the counter once",
+              "On Counters & Tills each till gets a name, the showroom it sells from, its cash account, the most it may discount and whether it may sell on account. Choose the screen it shows: item tiles you tap, or a barcode screen where scanned lines build up in a grid."
+            ],
+            [
+              "Open with the float",
+              "The cashier opens the till and types the opening float, the cash put in the drawer to give change from. Every later count is measured against it, so a wrong float makes the close wrong by exactly that much."
+            ],
+            [
+              "Scan or tap to sell",
+              "The search box always has the cursor, so a barcode scanner types straight into it. Tiles show the price, the unit and the stock in that showroom. An item with sizes or colours opens a picker, and a greyed choice has nothing left in stock."
+            ],
+            [
+              "Discount and take payment",
+              "A line can have its own discount, or the whole basket can take 5% or 10%, within what the till allows. Offers, multi-buys and VAT are worked out on the basket. A basket can be held with F3 and brought back with F4."
+            ],
+            [
+              "Print, return, close",
+              "Every sale becomes a paid tax invoice with its receipt and takes the goods off the showroom. Returns are on the same screen. Closing the till asks for the cash count and records any difference."
+            ]
+          ]
+        },
+        {
+          "heading": "What the manager sees at the end of the day",
+          "paragraphs": [
+            "The POS Day Report shows one day on one page: the takings, the number of sales, the average basket, returns and the busiest hour. Takings are split by payment method (cash, card, points, vouchers, sales on account), with the best-selling items, a bar for each hour and every till closed that day with its cash count and difference.",
+            "Because a till sale is an ordinary sales invoice, it reaches the books and the sales reports with no second entry. Nothing on the day report can be changed after the fact."
+          ]
+        }
       ]
     },
     {
@@ -858,6 +993,40 @@
         "accounting-and-e-invoicing",
         "e-invoicing-software",
         "pos-system"
+      ],
+      "sections": [
+        {
+          "heading": "Raising an invoice, field by field",
+          "steps": [
+            [
+              "Start from the customer",
+              "Choosing a customer fills in the address, email, TRN and price list. If the customer does not exist yet you can create them from the same box."
+            ],
+            [
+              "Pick the document type",
+              "The kind of invoice, such as a Tax Invoice or an Export Sales Invoice, decides how it is numbered and printed."
+            ],
+            [
+              "Set the date and terms",
+              "The invoice date defaults to today. Choosing Payment Terms such as 30 days or Advance works out the due date, and you can overwrite it."
+            ],
+            [
+              "Pull from earlier documents",
+              "An invoice can copy the customer, lines, currency and salesman from a quotation or delivery note, so nothing is typed twice. Lines from a delivery note are locked; amend the note to change them."
+            ],
+            [
+              "Post and collect",
+              "Posting makes the customer owe the amount, counts the sale in every report and takes the goods out of stock, unless your company takes stock out on the delivery note. Pay now opens the payment box so the receipt is recorded in the same step."
+            ]
+          ]
+        },
+        {
+          "heading": "Chasing what is owed",
+          "paragraphs": [
+            "The sales invoice list totals what is invoiced, paid and still outstanding for whatever the filters show. Filter by status, date, salesman, item category or customer city, and open any invoice in a side panel without leaving the list.",
+            "Prices in another currency can be converted at that day's exchange rate when you change the currency, so a foreign-currency invoice does not need a calculator."
+          ]
+        }
       ]
     },
     {
