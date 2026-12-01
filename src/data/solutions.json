@@ -1879,7 +1879,7 @@
           "items": [
             "5% VAT on sales and purchases",
             "VAT return report",
-            "e-invoicing in UBL 2.1 and PINT-OM format",
+            "e-invoice files in UBL 2.1 (Peppol BIS 3.0)",
             "VAT number on every tax invoice",
             "Arabic-ready invoice layouts"
           ]
@@ -1949,6 +1949,39 @@
         "hr-payroll-and-recruitment",
         "vat-software-oman",
         "e-invoicing-software"
+      ],
+      "sections": [
+        {
+          "heading": "What a month looks like for an Omani business",
+          "steps": [
+            [
+              "Set the company once",
+              "Company Settings holds the name, tax registration number, authorised signatory and Arabic name that every document prints, and whether you charge VAT and at what rate. Example TRN format: 300012345600003."
+            ],
+            [
+              "Invoice with VAT",
+              "Sales invoices carry the customer's tax number and a document type such as Tax Invoice or Export Sales Invoice. A bill of 54.000 with 5% VAT comes to 56.700, shown to three decimals."
+            ],
+            [
+              "Run payroll and the bank file",
+              "A pay run makes the payslips for one month and one country, posts the wages, and gives a bank (WPS) file listing each employee's IBAN and net pay. It warns about anyone with no IBAN."
+            ],
+            [
+              "Settle leavers properly",
+              "When a leaving date is recorded, a final settlement is drafted: end of service gratuity, unused leave and the last month's salary, plus notice pay or a loan to recover. If the amount payroll set aside differs from the recalculated figure, a red warning shows both."
+            ],
+            [
+              "Prepare e-invoice files",
+              "Each sales invoice can be turned into a standard electronic file (UBL 2.1 XML, Peppol BIS 3.0) for your accredited service provider. Sending that file to the provider is not built yet, so every invoice stays Pending."
+            ]
+          ]
+        },
+        {
+          "heading": "Honest scope on e-invoicing",
+          "paragraphs": [
+            "The file is generated and can be viewed and downloaded per invoice, and your provider's details are stored in one place. The live connection to the provider is the part still to come, so plan to submit through your provider's own channel until it ships."
+          ]
+        }
       ]
     },
     {
@@ -2036,6 +2069,39 @@
         "online-store-for-erp",
         "crm-software",
         "accounting-and-e-invoicing"
+      ],
+      "sections": [
+        {
+          "heading": "Reconciling the way Qatari businesses actually get paid",
+          "steps": [
+            [
+              "Import the bank statement",
+              "Bank Reconciliation takes the PDF statement as issued by QNB, Commercial Bank of Qatar or Masraf Al Rayan. The screen suggests which receipt, payment or journal each line is, and you confirm."
+            ],
+            [
+              "Post the bank's fees",
+              "Where the bank kept money, such as a transfer charge or a fee taken off a payment, confirming posts it to bank charges so your books agree with the bank."
+            ],
+            [
+              "Check delivery apps and gateways",
+              "Money taken through Talabat, Rafeeq, Snoonu, Keeta, MyFatoorah, Fawran, an online gateway or Pay Later is owed to you by that channel until it pays. Payment Reconciliation puts what was taken beside what the channel paid."
+            ],
+            [
+              "Accept the match",
+              "Accepting moves the money out of that method's own account into the bank, with any commission as an expense, so a channel's balance goes to zero when it has paid."
+            ],
+            [
+              "Pay staff by bank file",
+              "A pay run produces the bank (WPS) file with each employee's IBAN and net pay, and the wages are released from Salary Payment."
+            ]
+          ]
+        },
+        {
+          "heading": "Why the channel accounts matter",
+          "paragraphs": [
+            "A sale taken through a delivery app is not cash. Recording it against its own account keeps the amount visibly owed until the payout arrives, and the commission lands as an expense instead of disappearing into a lower deposit."
+          ]
+        }
       ]
     },
     {
@@ -2405,6 +2471,40 @@
         "accounting-and-e-invoicing",
         "pos-system",
         "inventory-and-warehouse-management"
+      ],
+      "sections": [
+        {
+          "heading": "Setting up in the order a company is set up",
+          "steps": [
+            [
+              "Administration first",
+              "Import users with their role, phone and who they report to, then the master-data lists such as product categories and brands."
+            ],
+            [
+              "Customers and suppliers",
+              "Customers load with their branches, contacts and price lists. A blank Yes/No or credit limit leaves an existing customer as it is, and a branch with the same name is updated rather than duplicated."
+            ],
+            [
+              "Items and prices",
+              "Products load with price lists by quantity, currency and validity dates."
+            ],
+            [
+              "Opening balances and stock",
+              "Opening balances and stock counts load the same way, so you start from your real position and not from zero."
+            ],
+            [
+              "Check before anything is saved",
+              "Every row is validated first and the result is shown: total rows, valid rows and errors, with the first errors named by row number. Only valid rows are imported, and the failed rows download as a file with an Error column to fix and re-upload."
+            ]
+          ]
+        },
+        {
+          "heading": "What this means if you are comparing",
+          "paragraphs": [
+            "Each import card downloads an Excel template with the right headings and a sample row, and some include a How to fill sheet explaining every column. Headings are matched loosely, so a file exported from another system often needs little rework.",
+            "Everything in the list above is part of the product, not an add-on to buy per module, and you can try it on your own data free for 30 days before deciding."
+          ]
+        }
       ]
     },
     {
@@ -2682,6 +2782,40 @@
         "accounting-and-e-invoicing",
         "pos-system",
         "inventory-and-warehouse-management"
+      ],
+      "sections": [
+        {
+          "heading": "Moving from bookkeeping to running the business",
+          "steps": [
+            [
+              "Bring your people and parties",
+              "Import customers and suppliers from Excel, or CSV exported from your current system. Phone numbers written without a country code are saved with your company's country code."
+            ],
+            [
+              "Load opening balances",
+              "Opening balances start the books from your real position, and open invoices stay open so customers still owe what they owe."
+            ],
+            [
+              "Add what bookkeeping never held",
+              "Stock counts, price lists, sales staff and, if you use them, van sales, POS tills and payroll are set up from the same import screen and settings."
+            ],
+            [
+              "Reconcile the bank",
+              "Import the bank statement and confirm the suggested matches line by line. Bank fees post to bank charges so your books agree with the bank."
+            ],
+            [
+              "Close each day",
+              "The Daily Closing Report shows the cash roll-forward and what each salesman collected, and Close Day records who closed it."
+            ]
+          ]
+        },
+        {
+          "heading": "What changes on day one",
+          "paragraphs": [
+            "Sales invoices take stock off the warehouse and post to the ledger in the same step, so the stock figure and the sales figure cannot drift apart. Amounts are kept to the decimals your currency uses, three for the Omani rial.",
+            "You can test all of it free for 30 days on your own data before moving over."
+          ]
+        }
       ]
     },
     {
