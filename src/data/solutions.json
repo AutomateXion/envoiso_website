@@ -1670,6 +1670,33 @@
         "inventory-and-warehouse-management",
         "van-sales-software",
         "erp-for-electronics-and-it-trading"
+      ],
+      "sections": [
+        {
+          "heading": "Stock you own in other people's shops",
+          "steps": [
+            [
+              "Send consignment stock",
+              "Consignment is stock you place in another shop that stays yours until they sell it. Add the stores, set each one's commission or margin and promoter, and send them stock."
+            ],
+            [
+              "See what stands on each floor",
+              "Each store card shows the stock on the floor, what the store owes and the last report date. An amber dot means no report for over 45 days."
+            ],
+            [
+              "Turn reports into sales",
+              "Promoters log floor sales on their own screen, and you enter the store's own sales report. Agreeing that report is what turns the goods into a sale."
+            ],
+            [
+              "Watch your distributors",
+              "For a company whose distributors run their own companies on XionERP, the distributor network shows what each one holds, what you invoiced that has not arrived, what they sold on to resellers and at what price, how long their stock lasts and what they owe you. None of their stock or sales goes into your books."
+            ],
+            [
+              "Cost the container",
+              "Landed cost spreads freight, duty and clearing across the receipts a shipment brought, so each item shows what it really cost."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -1734,6 +1761,33 @@
         "pos-system",
         "inventory-and-warehouse-management",
         "manufacturing-erp"
+      ],
+      "sections": [
+        {
+          "heading": "Sizes, colours and the till",
+          "steps": [
+            [
+              "Set up attributes once",
+              "Attributes are what your products come in: size, colour, width, pack. You set each up once for the whole company with its values in order, so sizes read 38, 39, 40 and XS comes before XL everywhere. Ready-made sets for clothing and other kinds of shop can be copied in."
+            ],
+            [
+              "One item per combination",
+              "Any product can use the attributes on its Variants tab to make one item per size and colour, each with its own stock."
+            ],
+            [
+              "Sell with the size picker",
+              "At the till an item with OPTIONS opens a picker. Choose one question at a time, Size then Colour, and a choice with nothing left in stock is greyed out."
+            ],
+            [
+              "Run offers that stop by themselves",
+              "An offer is a lower price on chosen items for a period, applied automatically at the till until the end date. Each item can carry a cap on how many pieces go at the offer price, and a bar shows how much of it has gone."
+            ],
+            [
+              "Find what is not selling",
+              "Stock reports list items that have not sold in ninety days, or never sold, with the money tied up in them, and items that have sat too long since their last movement."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -1798,6 +1852,33 @@
         "erp-for-trading-and-distribution",
         "service-and-rental-management",
         "online-store-for-erp"
+      ],
+      "sections": [
+        {
+          "heading": "Following one unit from supplier to warranty",
+          "steps": [
+            [
+              "Scan serials on receipt",
+              "Serial numbers are captured on the goods receipt, so every unit enters stock with its own number and the supplier it came from."
+            ],
+            [
+              "Look up any serial",
+              "Serial Lookup shows the whole life of one unit: when it came in and on which goods receipt, who bought it, on which document, and the warehouse it is in. A part of a number finds every serial containing it, up to 50."
+            ],
+            [
+              "See warranty at a glance",
+              "Warranty shows green while valid, orange in its last 30 days and red once expired. A dash means the unit has not been sold."
+            ],
+            [
+              "Deal with faulty units",
+              "Units set aside as faulty wait in one list for a decision. A unit's status can be In stock, Delivered, Returned, Faulty, Scrapped, Returned to supplier, With us (warranty return) or At the supplier (claim)."
+            ],
+            [
+              "Load what you already hold",
+              "Serials of units you held before starting can be loaded from a spreadsheet as opening serial numbers."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -1862,6 +1943,33 @@
         "manufacturing-erp",
         "van-sales-software",
         "erp-software-sri-lanka"
+      ],
+      "sections": [
+        {
+          "heading": "From demand to checked, saleable stock",
+          "steps": [
+            [
+              "Plan what to make",
+              "The Production Plan sets what customers have ordered and the minimum you keep against stock and what is already being made, then suggests what to make and adds up the materials needed."
+            ],
+            [
+              "Raise orders and buy the shortfall",
+              "It raises the production orders and a purchase order for the materials you are short of."
+            ],
+            [
+              "Hold goods for quality",
+              "Goods from a recipe marked Check quality before stock wait in a quality hold warehouse, one lot for each receipt. You pass them into finished goods, reject them with a reason, or leave them on hold."
+            ],
+            [
+              "Track batches and expiry",
+              "Stock reports show what is about to expire or already has, with its value at cost to write off, and who received a batch."
+            ],
+            [
+              "Measure wastage",
+              "When an order completes, wastage is written for each material against what the recipe allows, with a reason where it went over."
+            ]
+          ]
+        }
       ]
     },
     {
