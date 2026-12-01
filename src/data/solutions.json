@@ -1879,7 +1879,7 @@
           "items": [
             "5% VAT on sales and purchases",
             "VAT return report",
-            "e-invoicing in UBL 2.1 and PINT-OM format",
+            "e-invoice files in UBL 2.1 (Peppol BIS 3.0)",
             "VAT number on every tax invoice",
             "Arabic-ready invoice layouts"
           ]
