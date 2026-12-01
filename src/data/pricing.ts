@@ -15,7 +15,8 @@ interface CurrencyBlock {
   annual: number[];
 }
 
-/* Prices from 14 Nov 2026, per plan, per month, as set in the "XionERP plan prices" sheet.
+/* Solo (1 user) raised on 1 Dec 2026: LKR 2,999 annual / 3,999 monthly; other currencies scaled by the same ratios.
+   Prices from 14 Nov 2026, per plan, per month, as set in the "XionERP plan prices" sheet.
    The basis was USD 4.99 per user billed annually, with 20% off plans of more than 3 users;
    the figures below are the sheet's, and some were then set by hand (round LKR monthly,
    whole QAR annual, .99 OMR annual), so they no longer follow one formula.
@@ -25,10 +26,10 @@ interface CurrencyBlock {
      LKR monthly 3,999 / 7,999 / 12,799 / 23,199 / 31,199    annual 3,199 / 9,599 / 15,999 / 31,989 / 47,989
      QAR monthly 49 / 89 / 139 / 289 / 379     annual 39 / 69 / 119 / 229 / 319 */
 export const PRICES: Record<Currency, CurrencyBlock> = {
-  usd: { symbol: '$',      decimals: 2, monthly: [5.99, 17.99, 24.99, 49.99, 74.99], annual: [4.99, 14.99, 21.99, 39.99, 59.99] },
-  omr: { symbol: '\uFDFC ', decimals: 3, monthly: [2.299, 7.299, 9.609, 19.219, 28.829], annual: [1.99, 4.99, 6.99, 14.99, 22.99] },
-  lkr: { symbol: 'Rs ',    decimals: 0, monthly: [3000, 9000, 15000, 30000, 45000], annual: [1999, 5999, 9999, 19990, 29999] },
-  qar: { symbol: 'QR ',    decimals: 2, monthly: [21.99, 68.99, 90.99, 181.99, 272.99], annual: [19, 49, 69, 139, 199] },
+  usd: { symbol: '$',      decimals: 2, monthly: [7.99, 17.99, 24.99, 49.99, 74.99], annual: [7.49, 14.99, 21.99, 39.99, 59.99] },
+  omr: { symbol: '\uFDFC ', decimals: 3, monthly: [3.099, 7.299, 9.609, 19.219, 28.829], annual: [2.99, 4.99, 6.99, 14.99, 22.99] },
+  lkr: { symbol: 'Rs ',    decimals: 0, monthly: [3999, 9000, 15000, 30000, 45000], annual: [2999, 5999, 9999, 19990, 29999] },
+  qar: { symbol: 'QR ',    decimals: 2, monthly: [29.99, 68.99, 90.99, 181.99, 272.99], annual: [29, 49, 69, 139, 199] },
 };
 
 // Seasonal offer: 50% off the first year on any annual plan. Ended 12 Nov 2026.
