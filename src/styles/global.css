@@ -235,6 +235,11 @@
 .evx .seat-custom{background:var(--paper-2);border-style:dashed}
 .evx .pricing-foot{text-align:center;margin-top:38px;font-size:14.5px;color:var(--muted)}
 .evx .pricing-foot strong{color:var(--navy);font-weight:600}
+.evx .addon{padding:0 0 56px}
+.evx .addon-box{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;border:1px solid var(--line,#e1e8ee);border-radius:20px;padding:28px 32px;background:#f2f7f5}
+.evx .addon-box>div{flex:1 1 420px;min-width:0}
+.evx .addon-box .sec-h{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:8px 0 10px}
+.evx .addon-box .sec-sub{margin:0;max-width:62ch}
 
 /* ---------- Feature comparison table (pricing page) ---------- */
 .evx .compare{padding:0 0 96px}

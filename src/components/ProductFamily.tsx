@@ -30,10 +30,10 @@ const PRODUCTS = [
     accentColor: '#10b981',
     badge: 'NEW · OMNICHANNEL',
     badgeStyle: { background: 'rgba(6,95,70,0.1)', color: '#065f46' },
-    desc: 'A unified omnichannel social platform connecting WhatsApp, Instagram, Facebook, and beyond into a single intelligent inbox — with automation, analytics, and AI-driven engagement built in.',
+    desc: 'A unified omnichannel social platform connecting WhatsApp, Instagram, Facebook, and beyond into a single intelligent inbox — with automation, analytics, and AI-driven engagement built in. From $25 a month, with no charge for extra users.',
     tags: ['WhatsApp Business', 'Instagram DMs', 'Facebook Messenger', 'AI Automation'],
-    cta: 'Learn more →',
-    ctaHref: 'https://automatexion.com/xionconnect.html',
+    cta: 'See pricing →',
+    ctaHref: 'https://automatexion.com/xionconnect.html#pricing',
     ctaStyle: { color: '#10b981' },
   },
   {
