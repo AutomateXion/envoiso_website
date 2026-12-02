@@ -85,7 +85,7 @@ export default function Home() {
               </ul>
             </div>
             <div className="prob-after prob-col">
-              <h3>Business on Xion ERP</h3>
+              <h3>Business on XionERP</h3>
               <ul className="prob-list">
                 <li><span className="c"><Check /></span>One platform from quote to cash to ledger</li>
                 <li><span className="c"><Check /></span>Sales reduce stock and post cost automatically</li>
@@ -124,7 +124,7 @@ export default function Home() {
           <div>
             <div className="sec-eyebrow" style={{ color: 'var(--blue-lt)' }}>Built for the region</div>
             <h2>Compliant in the GCC, by default</h2>
-            <p>Xion ERP speaks the language of regional finance &mdash; Arabic e-invoicing, OMR to three decimals, multi-currency, and IFRS-standard reporting out of the box. No bolt-ons, no scramble before a deadline.</p>
+            <p>XionERP speaks the language of regional finance &mdash; Arabic e-invoicing, OMR to three decimals, multi-currency, and IFRS-standard reporting out of the box. No bolt-ons, no scramble before a deadline.</p>
             <div className="badge-row">
               <div className="cbadge"><Check />E-invoicing ready (UBL 2.1)</div>
               <div className="cbadge"><Check />IFRS financials</div>

@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="wrap">
         <div className="foot-grid">
           <div>
-            <Link to="/" className="foot-brand"><img src="/logo-horizontal-reversed.png" alt="Xion ERP" className="brand-logo" /></Link>
+            <Link to="/" className="foot-brand"><img src="/logo-horizontal-reversed.png" alt="XionERP" className="brand-logo" /></Link>
             <p className="foot-tag">The all-in-one business platform for growing GCC companies. Intelligence &middot; Flow &middot; Trust.</p>
           </div>
           <div className="foot-col">
@@ -49,7 +49,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="foot-bottom">
-          <span>&copy; 2026 Xion ERP. All rights reserved.</span>
+          <span>&copy; 2026 XionERP. All rights reserved.</span>
           <span><Link to="/privacy">Privacy</Link> &middot; <Link to="/terms">Terms</Link></span>
         </div>
       </div>
