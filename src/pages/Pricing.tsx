@@ -109,11 +109,14 @@ export default function Pricing() {
         <div className="wrap">
           <div className="addon-box">
             <div>
-              <div className="sec-eyebrow">Add-on &middot; XionConnect</div>
-              <h2 className="sec-h">Add a WhatsApp inbox and AI agent, from $25 a month</h2>
-              <p className="sec-sub">XionConnect is a separate product that sits beside XionERP. It has no charge for extra users: $25 a month includes 1 user and 1 WhatsApp number, and each extra number is $10. For all your social media in one place, the Social platform is $100 a month.</p>
+              <div className="sec-eyebrow">Add-ons</div>
+              <h2 className="sec-h">Sell online and chat with customers, priced on their own</h2>
+              <p className="sec-sub"><strong>Xion Webstore</strong> is your online shop, run from your XionERP stock: $50 a month with every feature. <strong>XionConnect</strong> adds a WhatsApp inbox and AI agent from $25 a month, with no charge for extra users. Both are separate products with their own prices.</p>
             </div>
-            <a className="btn btn-ghost" href="https://automatexion.com/xionconnect.html#pricing" onClick={() => trackClick('pricing_xionconnect', 'XionConnect pricing')}>See XionConnect pricing</a>
+            <div className="addon-links">
+              <a className="btn btn-ghost" href="https://automatexion.com/xionwebstore.html#pricing" onClick={() => trackClick('pricing_xionwebstore', 'XionWebstore pricing')}>See Webstore pricing</a>
+              <a className="btn btn-ghost" href="https://automatexion.com/xionconnect.html#pricing" onClick={() => trackClick('pricing_xionconnect', 'XionConnect pricing')}>See XionConnect pricing</a>
+            </div>
           </div>
         </div>
       </section>
