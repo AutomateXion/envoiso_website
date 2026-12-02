@@ -1,7 +1,7 @@
 export default function HeroMockup() {
   return (
     <div className="hero-shot-fallback">
-      <svg viewBox="0 0 1080 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Xion ERP dashboard showing revenue, invoices and stock in one view" style={{ width: '100%', height: 'auto', display: 'block' }}>
+      <svg viewBox="0 0 1080 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="XionERP dashboard showing revenue, invoices and stock in one view" style={{ width: '100%', height: 'auto', display: 'block' }}>
         <defs>
           <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
             <feDropShadow dx="0" dy="18" stdDeviation="26" floodColor="#103080" floodOpacity="0.18" />
