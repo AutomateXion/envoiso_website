@@ -240,6 +240,7 @@
 .evx .addon-box>div{flex:1 1 420px;min-width:0}
 .evx .addon-box .sec-h{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:8px 0 10px}
 .evx .addon-box .sec-sub{margin:0;max-width:62ch}
+.evx .addon-links{display:flex;flex-direction:column;gap:10px}
 
 /* ---------- Feature comparison table (pricing page) ---------- */
 .evx .compare{padding:0 0 96px}
