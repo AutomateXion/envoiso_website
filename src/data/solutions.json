@@ -1,6 +1,125 @@
 {
   "solutions": [
     {
+      "slug": "what-is-an-erp-system",
+      "kind": "module",
+      "title": "What Is an ERP System? Cloud ERP Software Explained | XionERP",
+      "description": "What an ERP system is, what cloud ERP software covers, how it differs from accounting software, and how to choose one. A plain guide from XionERP.",
+      "eyebrow": "ERP system guide",
+      "h1": "What is an ERP system?",
+      "intro": "An ERP system (enterprise resource planning software) keeps a company's accounting, sales, purchasing, stock, HR and production in one place, so every department works from the same numbers. Cloud ERP software does this in your browser and is hosted for you, instead of running on a server in your office. XionERP is a cloud ERP system for businesses in Oman, Qatar, the UAE, Kuwait, Bahrain and Sri Lanka.",
+      "groups": [
+        {
+          "heading": "Accounting and finance",
+          "blurb": "The ledger that every other area posts to.",
+          "items": [
+            "Chart of accounts and general ledger",
+            "Journal vouchers and trial balance",
+            "Bank and cash accounts, with bank reconciliation",
+            "Multi-currency with exchange rates"
+          ]
+        },
+        {
+          "heading": "Sales and customers",
+          "blurb": "From quotation to cash.",
+          "items": [
+            "Quotations, sales invoices, receipts and sales returns",
+            "Point of sale for showrooms and van sales for field teams",
+            "CRM leads with follow-up dates",
+            "Documents sent to customers on WhatsApp"
+          ]
+        },
+        {
+          "heading": "Stock and purchasing",
+          "blurb": "Know what you hold and what it cost.",
+          "items": [
+            "Goods receipts, stock transfers and stock adjustments",
+            "Landed cost for freight, duty and clearing",
+            "Batch, expiry and serial numbers",
+            "Several warehouses and bins"
+          ]
+        },
+        {
+          "heading": "People and production",
+          "blurb": "Payroll, hiring and making things.",
+          "items": [
+            "Attendance, payslips and a bank file for salaries",
+            "Final settlement for leavers",
+            "Bills of materials and production orders",
+            "Wastage tracked against what each recipe allows"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "How an ERP system differs from accounting software",
+          "paragraphs": [
+            "Accounting software records money. An ERP system records the events that create the money: a sale takes goods out of a warehouse and posts the invoice to the ledger in the same step, so the stock figure and the sales figure cannot drift apart.",
+            "That is also why a company usually outgrows separate tools. When sales, stock and accounts live in different programs, someone has to copy figures between them, and the copies disagree."
+          ]
+        },
+        {
+          "heading": "Cloud ERP software versus an ERP on your own server",
+          "paragraphs": [
+            "With cloud ERP software you sign in from a browser on any device. The supplier hosts and updates it, so there is no server to buy or maintain in your office. XionERP is multi-tenant: many companies use the same platform, and each company's data is kept separate.",
+            "Every XionERP plan includes every module. Plans differ only by the number of users, so a small team does not pay for a module it will not use."
+          ]
+        },
+        {
+          "heading": "How to choose an ERP system for your business",
+          "steps": [
+            [
+              "List what costs you time today",
+              "Write down the jobs people repeat by hand: re-typing invoices, counting stock, chasing payments, building payroll. These decide which modules matter most."
+            ],
+            [
+              "Check the local rules",
+              "Look for your currency's decimals (the Omani rial uses three), VAT on tax invoices, and the payroll bank file your bank expects. A system built for another market often handles these badly."
+            ],
+            [
+              "Try it on your own data",
+              "Import your customers, items and opening balances and run real invoices. XionERP offers a 30-day free trial with no credit card."
+            ],
+            [
+              "See how the pieces connect",
+              "Raise an invoice and check that stock and the ledger both moved. If they did not, you are still copying figures between systems."
+            ],
+            [
+              "Ask about support",
+              "Find out who answers when something goes wrong, in which language, and in your time zone."
+            ]
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is an ERP system?",
+          "a": "An ERP system is business software that keeps accounting, sales, purchasing, stock, HR and production in one place, so every team works from the same data."
+        },
+        {
+          "q": "What is cloud ERP software?",
+          "a": "Cloud ERP software is an ERP system you use in a web browser and that the supplier hosts for you. There is no server to install or maintain in your office."
+        },
+        {
+          "q": "Is an ERP system the same as accounting software?",
+          "a": "No. Accounting software records money. An ERP system also runs the operations behind it, such as stock, purchasing, sales and payroll, and posts them to the ledger automatically."
+        },
+        {
+          "q": "Who needs an ERP system?",
+          "a": "Businesses that have outgrown spreadsheets and separate tools: traders, distributors, retailers, manufacturers and service companies that need sales, stock and accounts to agree."
+        },
+        {
+          "q": "How do I get started with XionERP?",
+          "a": "Start the 30-day free trial, import your customers, items and opening balances from the Excel templates, and raise your first invoices on your own data."
+        }
+      ],
+      "related": [
+        "accounting-and-e-invoicing",
+        "inventory-and-warehouse-management",
+        "ai-enabled-cloud-erp"
+      ]
+    },
+    {
       "slug": "ai-enabled-cloud-erp",
       "kind": "module",
       "title": "AI-Enabled Cloud ERP | Claude, WhatsApp & Webstore | XionERP",
@@ -2000,10 +2119,10 @@
     {
       "slug": "erp-software-oman",
       "kind": "country",
-      "title": "ERP Software in Oman | Cloud ERP with e-invoicing | XionERP",
-      "description": "Cloud ERP software for businesses in Oman: OMR to three decimals, 5% VAT returns, e-invoicing, inventory, POS, HR and payroll. Operating in Oman.",
+      "title": "ERP Software in Oman | Cloud ERP System | XionERP",
+      "description": "Cloud ERP system and ERP software for businesses in Oman: OMR to three decimals, 5% VAT returns, e-invoicing, inventory, POS, HR and payroll. Operating in Oman.",
       "eyebrow": "ERP software in Oman",
-      "h1": "Cloud ERP software for businesses in Oman",
+      "h1": "Cloud ERP system and software for businesses in Oman",
       "intro": "XionERP is a cloud ERP from a company operating in Oman, made for Omani businesses. Accounting works in OMR to three decimals, VAT returns come straight from your invoices, and e-invoicing is built for the Oman Tax Authority's e-invoicing programme. Sales, stock, purchasing, POS, HR and payroll run in the same system, with support from our team in Oman.",
       "groups": [
         {
@@ -2120,10 +2239,10 @@
     {
       "slug": "erp-software-qatar",
       "kind": "country",
-      "title": "ERP Software in Qatar | Cloud ERP for Businesses | XionERP",
-      "description": "Cloud ERP software for businesses in Qatar: accounting in QAR, inventory, showroom POS, field sales, service contracts, HR and payroll in one system.",
+      "title": "ERP Software in Qatar | Cloud ERP System | XionERP",
+      "description": "Cloud ERP system and ERP software for businesses in Qatar: accounting in QAR, inventory, showroom POS, field sales, service contracts, HR and payroll in one system.",
       "eyebrow": "ERP software in Qatar",
-      "h1": "Cloud ERP software for businesses in Qatar",
+      "h1": "Cloud ERP system and software for businesses in Qatar",
       "intro": "XionERP runs trading, retail and service companies in Qatar from one cloud system. Accounting works in Qatari riyal with multi-currency for imports, stock stays in step with every sale and delivery, and showrooms, field sales teams and service departments all work on the same data.",
       "groups": [
         {
@@ -2240,10 +2359,10 @@
     {
       "slug": "erp-software-uae",
       "kind": "country",
-      "title": "ERP Software in the UAE | Cloud ERP with VAT | XionERP",
-      "description": "Cloud ERP software for UAE businesses: 5% VAT with TRN on tax invoices, accounting in AED, inventory, serial numbers, POS, CRM, HR and payroll in one system.",
+      "title": "ERP Software in the UAE | Cloud ERP System | XionERP",
+      "description": "Cloud ERP system and ERP software for UAE businesses: 5% VAT with TRN on tax invoices, accounting in AED, inventory, serial numbers, POS, CRM, HR and payroll in one system.",
       "eyebrow": "ERP software in the UAE",
-      "h1": "Cloud ERP software for businesses in the UAE",
+      "h1": "Cloud ERP system and software for businesses in the UAE",
       "intro": "XionERP gives trading and distribution companies in the UAE one cloud system for accounts, VAT, stock and sales. Tax invoices carry your TRN, 5% VAT is worked out on every line, and the books are kept in AED with multi-currency for imports and exports.",
       "groups": [
         {
@@ -2405,10 +2524,10 @@
     {
       "slug": "erp-software-kuwait",
       "kind": "country",
-      "title": "ERP Software in Kuwait | Cloud ERP for Businesses | XionERP",
-      "description": "Cloud ERP software for businesses in Kuwait: accounting in KWD to three decimals, inventory, POS, CRM, HR and payroll in one system.",
+      "title": "ERP Software in Kuwait | Cloud ERP System | XionERP",
+      "description": "Cloud ERP system and ERP software for businesses in Kuwait: accounting in KWD to three decimals, inventory, POS, CRM, HR and payroll in one system.",
       "eyebrow": "ERP software in Kuwait",
-      "h1": "Cloud ERP software for businesses in Kuwait",
+      "h1": "Cloud ERP system and software for businesses in Kuwait",
       "intro": "XionERP gives trading, retail and service companies in Kuwait one cloud system for accounts, stock, sales and staff. Amounts work to three decimals for the Kuwaiti dinar, with multi-currency for imports.",
       "groups": [
         {
@@ -2480,10 +2599,10 @@
     {
       "slug": "erp-software-bahrain",
       "kind": "country",
-      "title": "ERP Software in Bahrain | Cloud ERP with VAT | XionERP",
-      "description": "Cloud ERP software for businesses in Bahrain: 10% VAT, accounting in BHD to three decimals, inventory, POS, CRM, HR and payroll in one system.",
+      "title": "ERP Software in Bahrain | Cloud ERP System | XionERP",
+      "description": "Cloud ERP system and ERP software for businesses in Bahrain: 10% VAT, accounting in BHD to three decimals, inventory, POS, CRM, HR and payroll in one system.",
       "eyebrow": "ERP software in Bahrain",
-      "h1": "Cloud ERP software for businesses in Bahrain",
+      "h1": "Cloud ERP system and software for businesses in Bahrain",
       "intro": "XionERP runs accounts, VAT, stock, sales and staff for growing companies in Bahrain from one cloud system. VAT is worked out on every line and amounts work to three decimals for the Bahraini dinar.",
       "groups": [
         {
