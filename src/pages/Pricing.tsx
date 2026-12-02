@@ -107,16 +107,36 @@ export default function Pricing() {
 
       <section className="addon">
         <div className="wrap">
-          <div className="addon-box">
-            <div>
-              <div className="sec-eyebrow">Add-ons</div>
-              <h2 className="sec-h">Sell online and chat with customers, priced on their own</h2>
-              <p className="sec-sub"><strong>Xion Webstore</strong> is your online shop, run from your XionERP stock: $50 a month with every feature. <strong>XionConnect</strong> adds a WhatsApp inbox and AI agent from $25 a month, with no charge for extra users. Both are separate products with their own prices.</p>
-            </div>
-            <div className="addon-links">
-              <a className="btn btn-ghost" href="https://automatexion.com/xionwebstore.html#pricing" onClick={() => trackClick('pricing_xionwebstore', 'XionWebstore pricing')}>See Webstore pricing</a>
+          <div className="sec-head">
+            <div className="sec-eyebrow">Add-ons</div>
+            <h2 className="sec-h">Two more products that work with XionERP</h2>
+            <p className="sec-sub">Each is a separate product with its own price, so your ERP plan stays the same.</p>
+          </div>
+          <div className="addon-grid">
+            <article className="addon-card">
+              <img className="addon-logo" src="/logo-connect-horizontal.png" alt="XionConnect" />
+              <h3>WhatsApp inbox and AI agent for your team</h3>
+              <p>Bring every customer chat into one shared inbox, let an AI agent answer day and night, and run follow-ups with workflows.</p>
+              <ul>
+                <li>1 user and 1 WhatsApp number included</li>
+                <li>Extra users are free; an extra number is $10 a month</li>
+                <li>Social platform with every channel: $100 a month</li>
+              </ul>
+              <div className="addon-price"><b>From $25</b><span>/ month</span></div>
               <a className="btn btn-ghost" href="https://automatexion.com/xionconnect.html#pricing" onClick={() => trackClick('pricing_xionconnect', 'XionConnect pricing')}>See XionConnect pricing</a>
-            </div>
+            </article>
+            <article className="addon-card">
+              <img className="addon-logo" src="/logo-webstore-horizontal.png" alt="Xion Webstore" />
+              <h3>An online shop run from your XionERP stock</h3>
+              <p>Items, prices and stock come straight from XionERP, and web orders land as sales orders and invoices, with no second system to keep up to date.</p>
+              <ul>
+                <li>Every feature included, 60+ in total</li>
+                <li>Hosting, security, updates and a free preview address</li>
+                <li>A one-time setup fee may apply, agreed first</li>
+              </ul>
+              <div className="addon-price"><b>$50</b><span>/ month</span></div>
+              <a className="btn btn-ghost" href="https://automatexion.com/xionwebstore.html#pricing" onClick={() => trackClick('pricing_xionwebstore', 'Xion Webstore pricing')}>See Webstore pricing</a>
+            </article>
           </div>
         </div>
       </section>
