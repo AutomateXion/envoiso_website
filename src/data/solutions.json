@@ -1546,10 +1546,10 @@
       "slug": "service-and-rental-management",
       "kind": "module",
       "title": "AMC, Service & Rental Management Software | XionERP",
-      "description": "Service software for AMC contracts, service calls, technician jobs, rental machines and meter-reading billing, connected to parts stock and invoicing.",
+      "description": "AMC contract software with packages, support levels and visits used; rental contracts billed by meter reading; service calls and technician jobs, tied to parts stock.",
       "eyebrow": "Service & rental",
       "h1": "AMC, service calls and rentals in the same system as your stock",
-      "intro": "Run maintenance contracts, service calls and machine rentals without spreadsheets. Technicians see their jobs, parts come off real stock, meter readings turn into invoices, and every contract shows what it earns.",
+      "intro": "Run annual maintenance contracts, service calls and machine rentals without spreadsheets. Write AMC contracts from packages with support levels, track visits used against visits included, place rental units from stock and bill copies from meter readings. Technicians see their jobs, parts come off real stock, and every contract and unit shows whether it makes money.",
       "groups": [
         {
           "heading": "Service",
@@ -1557,19 +1557,32 @@
           "items": [
             "Service calls and a service board",
             "Technician jobs on mobile",
-            "Preventive maintenance visits",
+            "Preventive maintenance visits raised from each contract's PM frequency",
             "Parts used from stock",
             "Return and repair (RMA)"
           ]
         },
         {
-          "heading": "Contracts and rentals",
+          "heading": "AMC contracts",
           "blurb": "Recurring income, tracked.",
           "items": [
-            "AMC contracts",
-            "Rental fleet by serial number",
-            "Meter readings to invoices",
-            "Money to collect",
+            "Packages with a charge, cover (labour, parts, consumables) and exclusions",
+            "Support levels: response and resolve targets, working hours or round the clock",
+            "Billed monthly, quarterly, half yearly, annual or one time, in advance or arrears",
+            "Visits used against visits included, with an Over by warning",
+            "Renew, suspend (billing stops, cover stays) or close",
+            "Expiring warning for contracts ending within 60 days"
+          ]
+        },
+        {
+          "heading": "Rentals",
+          "blurb": "Your equipment, placed with customers.",
+          "items": [
+            "Rental fleet by serial number, placed from stock",
+            "Split billing (rent monthly, copies by meter) or combined on one bill",
+            "Mono and colour meter readings turned into invoices",
+            "Free placement against the customer buying consumables, with a check on purchases",
+            "Money to collect: standing charges and bills ready to invoice",
             "Supplier warranty claims"
           ]
         },
@@ -1579,15 +1592,23 @@
           "items": [
             "Technician productivity",
             "Service performance",
-            "Contract profitability",
-            "Machines and their history"
+            "Contract profitability, worst machines first",
+            "Rental profitability by unit: copies, calls, revenue, parts and profit"
           ]
         }
       ],
       "faqs": [
         {
           "q": "Can XionERP bill rentals by meter reading?",
-          "a": "Yes. Readings are recorded per machine and turned into invoices, alongside fixed monthly rent."
+          "a": "Yes. Type the mono and colour counters for each machine and the period, and the readings turn into bills. A contract can bill rent monthly on its own with copies at each reading, or combine both on one bill."
+        },
+        {
+          "q": "What does an AMC contract include?",
+          "a": "A contract can be started from a package that sets the charge, how often it bills, whether it covers labour, parts and consumables, preventive visits and the support level promised. You can still change the terms for one contract."
+        },
+        {
+          "q": "Can I see how many visits a contract has used?",
+          "a": "Yes. Each contract shows visits used against visits included, and flags a contract that has had more than it pays for."
         },
         {
           "q": "Do technicians have an app?",
@@ -1600,6 +1621,10 @@
         {
           "q": "Can I import my existing contracts?",
           "a": "Yes. Contracts, machines and billed-up-to counters can be imported from Excel."
+        },
+        {
+          "q": "If a customer falls behind on payment, can I stop billing without ending cover?",
+          "a": "Suspending a contract stops billing and the machines stay covered. Close it when the agreement is over."
         }
       ],
       "related": [
