@@ -909,6 +909,10 @@
           "a": "Yes. XionConnect brings WhatsApp, Instagram, Messenger, Telegram, email and SMS into one shared team inbox, and works with XionERP."
         }
       ],
+      "external": {
+        "label": "Want the WhatsApp inbox and AI agent too? See XionConnect pricing, from $25 a month",
+        "href": "https://automatexion.com/xionconnect.html#pricing"
+      },
       "related": [
         "field-sales-and-crm",
         "online-store-for-erp",

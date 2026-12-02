@@ -105,6 +105,19 @@ export default function Pricing() {
         </div>
       </section>
 
+      <section className="addon">
+        <div className="wrap">
+          <div className="addon-box">
+            <div>
+              <div className="sec-eyebrow">Add-on &middot; XionConnect</div>
+              <h2 className="sec-h">Add a WhatsApp inbox and AI agent, from $25 a month</h2>
+              <p className="sec-sub">XionConnect is a separate product that sits beside XionERP. It has no charge for extra users: $25 a month includes 1 user and 1 WhatsApp number, and each extra number is $10. For all your social media in one place, the Social platform is $100 a month.</p>
+            </div>
+            <a className="btn btn-ghost" href="https://automatexion.com/xionconnect.html#pricing" onClick={() => trackClick('pricing_xionconnect', 'XionConnect pricing')}>See XionConnect pricing</a>
+          </div>
+        </div>
+      </section>
+
       <section className="compare">
         <div className="wrap">
           <div className="sec-head">
