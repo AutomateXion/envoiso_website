@@ -71,6 +71,12 @@ services:
         source: /terms
         destination: /terms/index.html
       - type: rewrite
+        source: /solutions
+        destination: /solutions/index.html
+      - type: rewrite
+        source: /solutions/what-is-an-erp-system
+        destination: /solutions/what-is-an-erp-system/index.html
+      - type: rewrite
         source: /solutions/accounting-and-e-invoicing
         destination: /solutions/accounting-and-e-invoicing/index.html
       - type: rewrite

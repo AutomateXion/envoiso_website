@@ -2,8 +2,8 @@
   "origin": "https://xionerp.com",
   "routes": {
     "/": {
-      "title": "XionERP | AI-Enabled Cloud ERP with Claude & WhatsApp",
-      "description": "AI-enabled cloud ERP for Oman, Qatar, UAE and Sri Lanka: ask Claude about your business, WhatsApp API, Webstore, accounting, e-invoicing and HR. 30-day free trial.",
+      "title": "Cloud ERP System for GCC & Sri Lanka | XionERP",
+      "description": "XionERP is a cloud ERP system and ERP software for Oman, Qatar, UAE, Kuwait, Bahrain and Sri Lanka: accounting, inventory, sales, HR, e-invoicing, WhatsApp and Claude AI. 30-day free trial.",
       "h1": "Your whole business, in one flow.",
       "summary": "XionERP is a multi-tenant cloud ERP for growing businesses across the GCC and South Asia, covering accounting, sales, inventory, purchase, CRM, manufacturing, projects, assets and HR on one platform."
     },
@@ -126,6 +126,12 @@
       "description": "The terms that apply to companies and people using XionERP, the online business software from AutomateXion.",
       "h1": "Terms of Service",
       "summary": "XionERP terms of service: accounts, fair use, WhatsApp and Google connections, fees, availability and ending a subscription."
+    },
+    "/solutions": {
+      "title": "ERP Solutions for GCC & Sri Lanka | Cloud ERP | XionERP",
+      "description": "ERP solutions by module, industry and country: accounting, inventory, sales, HR, manufacturing and POS on one cloud ERP system. 30-day free trial.",
+      "h1": "ERP solutions for every part of your business",
+      "summary": "XionERP is a cloud ERP system and ERP software for businesses in Oman, Qatar, the UAE, Kuwait, Bahrain and Sri Lanka. Every plan includes every module. Browse ERP solutions by module, industry or country, or compare with other software."
     }
   }
 }

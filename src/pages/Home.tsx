@@ -32,7 +32,7 @@ export default function Home() {
           <HeroBanners />
           <span className="eyebrow"><span className="dot" />AI-enabled cloud ERP for Oman, Qatar, UAE and Sri Lanka</span>
           <h1 className="hero-h">Your whole business, in <em>one</em> flow.</h1>
-          <p className="hero-sub">XionERP is a cloud ERP for growing GCC businesses. It brings accounting, sales, inventory, CRM, manufacturing, HR, projects and e-invoicing into a single platform &mdash; so your numbers, stock and customers finally speak to each other. Ask Claude about your business, answer customers on WhatsApp with an AI assistant, and sell online with Webstore.</p>
+          <p className="hero-sub">XionERP is a cloud ERP system for growing businesses in the GCC and Sri Lanka. It brings accounting, sales, inventory, CRM, manufacturing, HR, projects and e-invoicing into a single platform &mdash; so your numbers, stock and customers finally speak to each other. Ask Claude about your business, answer customers on WhatsApp with an AI assistant, and sell online with Webstore.</p>
           <div className="hero-cta">
             <a className="btn btn-primary btn-lg" href={APP_SIGNUP_URL} onClick={() => trackClick('hero_start_trial', 'Start free trial (hero)')}>Start free trial</a>
             <Link className="btn btn-ghost btn-lg" to="/pricing" onClick={() => trackClick('hero_see_pricing', 'See pricing')}>See pricing</Link>

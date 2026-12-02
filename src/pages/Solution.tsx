@@ -104,7 +104,7 @@ export default function Solution() {
 
       <section className="sol-sec">
         <div className="wrap">
-          <div className="sec-head"><h2 className="sec-h">Related on XionERP</h2></div>
+          <div className="sec-head"><h2 className="sec-h">Related on XionERP</h2><p><Link to="/solutions">Browse all ERP solutions</Link></p></div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 20 }}>
             {s.related.map((r) => { const o = sols.find((x) => x.slug === r)!; return (
               <Link className="fw-card" key={r} to={`/solutions/${r}/`} style={{ textDecoration: 'none', color: 'inherit' }}>
