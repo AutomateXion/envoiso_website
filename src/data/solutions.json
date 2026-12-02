@@ -544,8 +544,8 @@
       ],
       "related": [
         "accounting-and-e-invoicing",
-        "field-sales-and-crm",
-        "manufacturing-erp"
+        "payroll-software",
+        "field-sales-and-crm"
       ],
       "sections": [
         {
@@ -2053,10 +2053,10 @@
       ],
       "related": [
         "accounting-and-e-invoicing",
-        "inventory-and-warehouse-management",
-        "hr-payroll-and-recruitment",
         "vat-software-oman",
-        "e-invoicing-software"
+        "e-invoicing-software",
+        "hr-payroll-and-recruitment",
+        "erp-software-uae"
       ],
       "sections": [
         {
@@ -2174,9 +2174,9 @@
       "related": [
         "inventory-and-warehouse-management",
         "field-sales-and-crm",
-        "online-store-for-erp",
+        "accounting-and-e-invoicing",
         "crm-software",
-        "accounting-and-e-invoicing"
+        "erp-software-bahrain"
       ],
       "sections": [
         {
@@ -2286,7 +2286,8 @@
       "related": [
         "accounting-and-e-invoicing",
         "inventory-and-warehouse-management",
-        "field-sales-and-crm"
+        "field-sales-and-crm",
+        "erp-software-kuwait"
       ]
     },
     {
@@ -2373,7 +2374,7 @@
         "field-sales-and-crm",
         "hr-payroll-and-recruitment",
         "accounting-and-e-invoicing",
-        "crm-software"
+        "payroll-software"
       ]
     },
     {
@@ -2447,7 +2448,8 @@
         "erp-for-trading-and-distribution",
         "pos-system",
         "crm-software",
-        "accounting-and-e-invoicing"
+        "accounting-and-e-invoicing",
+        "erp-software-bahrain"
       ]
     },
     {
@@ -2511,7 +2513,8 @@
       "related": [
         "accounting-and-e-invoicing",
         "pos-system",
-        "inventory-and-warehouse-management"
+        "inventory-and-warehouse-management",
+        "erp-software-kuwait"
       ]
     },
     {
@@ -2577,8 +2580,8 @@
       ],
       "related": [
         "accounting-and-e-invoicing",
-        "pos-system",
-        "inventory-and-warehouse-management"
+        "quickbooks-alternative",
+        "zoho-books-alternative"
       ],
       "sections": [
         {
@@ -2678,8 +2681,8 @@
       ],
       "related": [
         "accounting-and-e-invoicing",
-        "pos-system",
-        "inventory-and-warehouse-management"
+        "odoo-alternative",
+        "zoho-books-alternative"
       ],
       "sections": [
         {
@@ -2783,8 +2786,8 @@
       ],
       "related": [
         "accounting-and-e-invoicing",
-        "pos-system",
-        "inventory-and-warehouse-management"
+        "tally-alternative",
+        "quickbooks-alternative"
       ],
       "sections": [
         {
@@ -2888,8 +2891,8 @@
       ],
       "related": [
         "accounting-and-e-invoicing",
-        "pos-system",
-        "inventory-and-warehouse-management"
+        "odoo-alternative",
+        "tally-alternative"
       ],
       "sections": [
         {
