@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-14",
+ "generated": "2026-12-03",
  "files": [
   {
    "id": "brochure",
@@ -40,8 +40,8 @@
   {
    "id": "ds-erp",
    "group": "Data sheets",
-   "title": "XionERP data sheet",
-   "desc": "4 pages, A4",
+   "title": "XionERP product data sheet",
+   "desc": "13 pages, A4: all 16 modules",
    "file": "datasheet-xionerp.pdf",
    "kind": "pdf",
    "stamps": [
@@ -71,6 +71,78 @@
     },
     {
      "page": 3,
+     "x": 42.5,
+     "y": 6,
+     "w": 510.3,
+     "h": 62,
+     "layout": "wide"
+    },
+    {
+     "page": 4,
+     "x": 42.5,
+     "y": 6,
+     "w": 510.3,
+     "h": 62,
+     "layout": "wide"
+    },
+    {
+     "page": 5,
+     "x": 42.5,
+     "y": 6,
+     "w": 510.3,
+     "h": 62,
+     "layout": "wide"
+    },
+    {
+     "page": 6,
+     "x": 42.5,
+     "y": 6,
+     "w": 510.3,
+     "h": 62,
+     "layout": "wide"
+    },
+    {
+     "page": 7,
+     "x": 42.5,
+     "y": 6,
+     "w": 510.3,
+     "h": 62,
+     "layout": "wide"
+    },
+    {
+     "page": 8,
+     "x": 42.5,
+     "y": 6,
+     "w": 510.3,
+     "h": 62,
+     "layout": "wide"
+    },
+    {
+     "page": 9,
+     "x": 42.5,
+     "y": 6,
+     "w": 510.3,
+     "h": 62,
+     "layout": "wide"
+    },
+    {
+     "page": 10,
+     "x": 42.5,
+     "y": 6,
+     "w": 510.3,
+     "h": 62,
+     "layout": "wide"
+    },
+    {
+     "page": 11,
+     "x": 42.5,
+     "y": 6,
+     "w": 510.3,
+     "h": 62,
+     "layout": "wide"
+    },
+    {
+     "page": 12,
      "x": 42.5,
      "y": 6,
      "w": 510.3,
@@ -119,7 +191,7 @@
    "id": "poster-1",
    "group": "Posters",
    "title": "One platform",
-   "desc": "1080 × 1350 px, for social media",
+   "desc": "1080 \u00d7 1350 px, for social media",
    "file": "poster-1.png",
    "kind": "png",
    "stamp": {
@@ -134,7 +206,7 @@
    "id": "poster-2",
    "group": "Posters",
    "title": "E-invoicing ready",
-   "desc": "1080 × 1350 px, for social media",
+   "desc": "1080 \u00d7 1350 px, for social media",
    "file": "poster-2.png",
    "kind": "png",
    "stamp": {
@@ -149,7 +221,7 @@
    "id": "poster-3",
    "group": "Posters",
    "title": "Social media and AI",
-   "desc": "1080 × 1350 px, for social media",
+   "desc": "1080 \u00d7 1350 px, for social media",
    "file": "poster-3.png",
    "kind": "png",
    "stamp": {
