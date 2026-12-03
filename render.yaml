@@ -158,6 +158,15 @@ services:
         source: /solutions/erp-software-bahrain
         destination: /solutions/erp-software-bahrain/index.html
       - type: rewrite
+        source: /solutions/erp-software-dubai
+        destination: /solutions/erp-software-dubai/index.html
+      - type: rewrite
+        source: /solutions/erp-software-saudi-arabia
+        destination: /solutions/erp-software-saudi-arabia/index.html
+      - type: rewrite
+        source: /solutions/erp-software-maldives
+        destination: /solutions/erp-software-maldives/index.html
+      - type: rewrite
         source: /solutions/odoo-alternative
         destination: /solutions/odoo-alternative/index.html
       - type: rewrite
