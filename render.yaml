@@ -116,6 +116,15 @@ services:
         source: /solutions/erp-software-uae
         destination: /solutions/erp-software-uae/index.html
       - type: rewrite
+        source: /solutions/accounting-software-uae
+        destination: /solutions/accounting-software-uae/index.html
+      - type: rewrite
+        source: /solutions/vat-software-uae
+        destination: /solutions/vat-software-uae/index.html
+      - type: rewrite
+        source: /solutions/distribution-software-uae
+        destination: /solutions/distribution-software-uae/index.html
+      - type: rewrite
         source: /solutions/erp-software-sri-lanka
         destination: /solutions/erp-software-sri-lanka/index.html
       - type: rewrite
