@@ -50,7 +50,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="foot-bottom">
-          <span>&copy; 2026 XionERP. All rights reserved.</span>
+          <span>&copy; 2026 XionERP, a product of <a href="https://automatexion.com">AutomateXion</a>. All rights reserved.</span>
           <span><Link to="/privacy">Privacy</Link> &middot; <Link to="/terms">Terms</Link></span>
         </div>
       </div>
