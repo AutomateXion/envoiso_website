@@ -116,8 +116,26 @@ services:
         source: /solutions/erp-software-uae
         destination: /solutions/erp-software-uae/index.html
       - type: rewrite
+        source: /solutions/accounting-software-uae
+        destination: /solutions/accounting-software-uae/index.html
+      - type: rewrite
+        source: /solutions/vat-software-uae
+        destination: /solutions/vat-software-uae/index.html
+      - type: rewrite
+        source: /solutions/distribution-software-uae
+        destination: /solutions/distribution-software-uae/index.html
+      - type: rewrite
         source: /solutions/erp-software-sri-lanka
         destination: /solutions/erp-software-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/accounting-software-sri-lanka
+        destination: /solutions/accounting-software-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/manufacturing-erp-sri-lanka
+        destination: /solutions/manufacturing-erp-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/distribution-software-sri-lanka
+        destination: /solutions/distribution-software-sri-lanka/index.html
       - type: rewrite
         source: /solutions/pos-system
         destination: /solutions/pos-system/index.html
@@ -157,6 +175,15 @@ services:
       - type: rewrite
         source: /solutions/erp-software-bahrain
         destination: /solutions/erp-software-bahrain/index.html
+      - type: rewrite
+        source: /solutions/erp-software-dubai
+        destination: /solutions/erp-software-dubai/index.html
+      - type: rewrite
+        source: /solutions/erp-software-saudi-arabia
+        destination: /solutions/erp-software-saudi-arabia/index.html
+      - type: rewrite
+        source: /solutions/erp-software-maldives
+        destination: /solutions/erp-software-maldives/index.html
       - type: rewrite
         source: /solutions/odoo-alternative
         destination: /solutions/odoo-alternative/index.html

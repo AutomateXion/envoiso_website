@@ -1100,7 +1100,7 @@
         },
         {
           "q": "How much does the POS system cost?",
-          "a": "The POS is included in every XionERP plan, priced per user. There is no separate POS licence. See the pricing page for prices in OMR, QAR, LKR and USD."
+          "a": "The POS is included in every XionERP plan, priced by the number of users. There is no separate POS licence. See the pricing page for prices in OMR, QAR, LKR and USD."
         },
         {
           "q": "Can cashiers give discounts?",
@@ -2184,7 +2184,7 @@
         },
         {
           "q": "How much does XionERP cost in Oman?",
-          "a": "Plans are priced per user in OMR and every plan includes every module. You can start with a 30-day free trial with no credit card."
+          "a": "Plans are priced by the number of users in OMR and every plan includes every module. You can start with a 30-day free trial with no credit card."
         },
         {
           "q": "Do you serve businesses outside the capital?",
@@ -2197,6 +2197,26 @@
         {
           "q": "Do you have VAT software for Oman?",
           "a": "Yes. VAT at 5% is applied on sales and purchases and the VAT return report totals output and input VAT. See our VAT software for Oman page for the details."
+        },
+        {
+          "q": "Does XionERP export the WPS SIF file for Oman?",
+          "a": "Yes. A WPS SIF export for Oman's Wage Protection System is available from payroll, alongside the bank file."
+        },
+        {
+          "q": "Can XionERP track post-dated cheques in Oman?",
+          "a": "Yes. Received and issued cheques, including post-dated ones, are tracked until they clear, bounce or are passed on."
+        },
+        {
+          "q": "Is XionERP made for Omani companies?",
+          "a": "It is built by a company operating in Oman and used by Omani businesses, with OMR to three decimals, 5% VAT, Arabic-ready invoices and e-invoice files."
+        },
+        {
+          "q": "Can I run several branches or companies in Oman?",
+          "a": "Yes. Several branches and warehouses share one stock, and several companies can sit under one login with group reports."
+        },
+        {
+          "q": "Does XionERP include POS?",
+          "a": "Yes. Tills, bills, loyalty points, gift vouchers and a day report are included."
         }
       ],
       "related": [
@@ -2204,9 +2224,31 @@
         "vat-software-oman",
         "e-invoicing-software",
         "hr-payroll-and-recruitment",
-        "erp-software-uae"
+        "erp-software-uae",
+        "erp-software-saudi-arabia",
+        "pos-system",
+        "payroll-software",
+        "tally-alternative"
       ],
       "sections": [
+        {
+          "heading": "One ERP system instead of five tools",
+          "paragraphs": [
+            "Many Omani companies keep accounts in one package, stock in a spreadsheet and payroll in another file. XionERP puts them in one cloud system, made by a company operating in Oman, so an invoice, a stock movement and a ledger entry are one record. Every plan includes every module."
+          ]
+        },
+        {
+          "heading": "Who uses it in Oman",
+          "paragraphs": [
+            "Trading and distribution companies, retailers, contractors' stores, electronics and IT dealers, FMCG suppliers and service companies run XionERP in Muscat, Sohar, Salalah and across Oman. Accounts are in OMR to three decimals, VAT is at 5%, and payroll gives the bank file and the WPS SIF export for Oman."
+          ]
+        },
+        {
+          "heading": "Payroll, WPS and leavers in Oman",
+          "paragraphs": [
+            "A pay run makes the payslips for the month, posts the wages and gives a bank file, and Oman's Wage Protection System SIF file can be exported. Statutory contributions can be switched on or off by Employment Type, and final settlement and gratuity for leavers are worked out in the same system. Confirm current statutory rates with the authorities."
+          ]
+        },
         {
           "heading": "What a month looks like for an Omani business",
           "steps": [
@@ -2304,7 +2346,7 @@
         },
         {
           "q": "How do I try XionERP?",
-          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced per user in QAR."
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users in QAR."
         },
         {
           "q": "Do you serve businesses outside Doha?",
@@ -2317,6 +2359,22 @@
         {
           "q": "What ERP solutions does XionERP provide in Qatar?",
           "a": "Accounting in QAR, inventory across showrooms and warehouses, point of sale, purchasing, field sales, service and rental contracts, HR and payroll, with WhatsApp invoices and reminders."
+        },
+        {
+          "q": "Does Qatar have VAT in XionERP?",
+          "a": "Qatar has no VAT in force and no start date has been announced, so new Qatari companies start without one. The rate can be set in Company Settings if the rules change."
+        },
+        {
+          "q": "Can XionERP handle payroll and a WPS bank file in Qatar?",
+          "a": "A pay run makes the payslips for one month and one country, posts the wages to the books and gives you a bank (WPS) file."
+        },
+        {
+          "q": "Can XionERP run service and rental contracts in Qatar?",
+          "a": "Yes. Service calls, AMC contracts, rental and technician jobs are included."
+        },
+        {
+          "q": "Is there Arabic support?",
+          "a": "Documents show your company name in Arabic beside the English name, and the online store has an Arabic, right-to-left version."
         }
       ],
       "related": [
@@ -2324,9 +2382,32 @@
         "field-sales-and-crm",
         "accounting-and-e-invoicing",
         "crm-software",
-        "erp-software-bahrain"
+        "erp-software-bahrain",
+        "erp-software-saudi-arabia",
+        "pos-system",
+        "payroll-software",
+        "service-and-rental-management",
+        "tally-alternative"
       ],
       "sections": [
+        {
+          "heading": "One ERP system instead of five tools",
+          "paragraphs": [
+            "Many Qatari trading and service companies run accounts, stock, payroll and sales in separate files. XionERP puts them in one cloud system, so an invoice, a stock movement and a ledger entry are the same record. Every plan includes every module."
+          ]
+        },
+        {
+          "heading": "Who uses it in Qatar",
+          "paragraphs": [
+            "Trading, retail and service companies use XionERP in Doha and across Qatar: showrooms and stores on one stock, field sales teams on the phone, service departments with AMC and rental contracts, and head office on the same ledger. Accounts are kept in Qatari riyal with multi-currency for imports."
+          ]
+        },
+        {
+          "heading": "Tax in Qatar",
+          "paragraphs": [
+            "Qatar has no VAT in force and no start date has been announced, so new Qatari companies start with no VAT rate. If VAT or another tax is introduced, set the rate in Company Settings and each line can be standard-rated, zero-rated or exempt. Confirm current rules with the General Tax Authority."
+          ]
+        },
         {
           "heading": "Reconciling the way Qatari businesses actually get paid",
           "steps": [
@@ -2416,7 +2497,7 @@
         },
         {
           "q": "Is XionERP ready for UAE e-invoicing?",
-          "a": "XionERP already generates structured e-invoices in UBL 2.1 format on the Peppol model used in the GCC, so it is ready to adapt to the UAE's e-invoicing requirements."
+          "a": "Partly. XionERP makes structured e-invoice files in UBL 2.1 format, but sending them to an accredited service provider is not built yet. The UAE rollout starts on 1 January 2027, so talk to us about your timeline."
         },
         {
           "q": "Can I track serial numbers?",
@@ -2429,23 +2510,783 @@
         {
           "q": "Which emirates do you serve?",
           "a": "All of them. XionERP is cloud software, so businesses in Dubai, Abu Dhabi, Sharjah, Ajman and the other emirates use it from a browser or phone, with each branch and warehouse in one system."
+        },
+        {
+          "q": "Do you have a page for Dubai?",
+          "a": "Yes. See ERP software in Dubai for how Dubai trading and retail companies use XionERP."
+        },
+        {
+          "q": "Does XionERP handle UAE corporate tax?",
+          "a": "XionERP does not have a corporate tax filing module. Your accountant works from the trial balance, profit and loss and balance sheet, which come straight from the ledger."
+        },
+        {
+          "q": "Can XionERP track post-dated cheques in the UAE?",
+          "a": "Yes. Received and issued cheques, including post-dated ones, are tracked until they clear, bounce or are passed on."
+        },
+        {
+          "q": "Is there an ERP for UAE trading companies?",
+          "a": "Yes. Quotations, orders, delivery notes, invoices, purchasing, multi-currency imports, stock by showroom and warehouse, serial numbers and field sales run in one system."
+        },
+        {
+          "q": "Does XionERP include POS for UAE showrooms?",
+          "a": "Yes. Tills, bills, loyalty points, gift vouchers and a day report are included, and sales post to stock and the ledger."
+        },
+        {
+          "q": "Can I run several branches or companies?",
+          "a": "Yes. Several showrooms and warehouses share one stock, and several companies can sit under one login with group reports."
         }
       ],
       "related": [
         "accounting-and-e-invoicing",
         "inventory-and-warehouse-management",
         "field-sales-and-crm",
-        "erp-software-kuwait"
+        "erp-software-kuwait",
+        "erp-software-dubai",
+        "accounting-software-uae",
+        "vat-software-uae",
+        "distribution-software-uae",
+        "pos-system",
+        "tally-alternative"
+      ],
+      "sections": [
+        {
+          "heading": "One ERP system instead of five tools",
+          "paragraphs": [
+            "Many UAE trading companies keep accounts in one package, stock in a spreadsheet, payroll in another file and customer chats in WhatsApp. XionERP puts them in one cloud system, so an invoice, a stock movement and a ledger entry are one record rather than three copies that must be matched at month end.",
+            "The modules are accounting and banking, sales and CRM, purchasing and imports, inventory and warehouse, point of sale, field and van sales, HR and payroll, service and rental, projects and assets, an online store, and WhatsApp and social media. Every plan includes every module."
+          ]
+        },
+        {
+          "heading": "Who uses it in the UAE",
+          "paragraphs": [
+            "XionERP fits trading and distribution companies, electronics and IT dealers, retailers and fashion businesses with showrooms, auto parts and accessories sellers, FMCG suppliers and service companies. Showrooms in several emirates see the same stock and the same ledger, and the owner sees the figures on a phone."
+          ]
+        },
+        {
+          "heading": "Cheques, currencies and cash in the UAE",
+          "paragraphs": [
+            "Post-dated cheques are a normal part of UAE trade, so received and issued cheques are tracked until they clear, bounce or are passed on. You can buy in USD or other currencies and sell in AED, with exchange gain and loss posted automatically, and card payments are reconciled against the settlement."
+          ]
+        },
+        {
+          "heading": "E-invoicing in the UAE: dates to know",
+          "paragraphs": [
+            "The UAE Ministry of Finance is introducing mandatory e-invoicing through accredited service providers on the Peppol network. Businesses with annual revenue of AED 50 million or more are due to implement it from 1 January 2027, and smaller businesses from 1 July 2027. PDFs and scanned copies will no longer count as e-invoices.",
+            "XionERP already makes structured e-invoice files in UBL 2.1 format for Oman's scheme. Sending files to an accredited service provider is not built yet, so check your timeline with us before you decide. Dates are set by the Ministry of Finance and can change, so confirm them with your tax adviser."
+          ]
+        },
+        {
+          "heading": "What a month looks like for a UAE business",
+          "steps": [
+            [
+              "Set the company once",
+              "Company Settings holds the name, TRN, authorised signatory and Arabic name that every document prints, and the VAT rate. New UAE companies start at 5%."
+            ],
+            [
+              "Invoice with VAT",
+              "Each line carries 5%, zero-rated or exempt. A sale of 1,000.00 plus 5% VAT comes to 1,050.00 AED, and the customer's TRN prints on the tax invoice."
+            ],
+            [
+              "Buy and sell in other currencies",
+              "Import from a supplier in USD and sell in AED. Exchange gain and loss post by themselves when the bill is paid."
+            ],
+            [
+              "Keep stock right across stores",
+              "Goods received, delivery notes and serial numbers move stock in every warehouse and showroom, so the count matches the shelf."
+            ],
+            [
+              "Pay the team",
+              "A pay run makes the payslips for one month, posts the wages and gives a bank file with each employee's IBAN and net pay."
+            ],
+            [
+              "File the VAT return",
+              "The VAT return report totals output and input VAT for the period straight from your invoices and bills."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "accounting-software-uae",
+      "kind": "country",
+      "title": "Accounting Software in the UAE | AED, VAT, PDC Cheques | XionERP",
+      "description": "Cloud accounting software for the UAE: AED books, 5% VAT with TRN, post-dated cheques, bank and card reconciliation and financial statements with stock and sales.",
+      "eyebrow": "Accounting software in the UAE",
+      "h1": "Cloud accounting software for UAE businesses",
+      "intro": "XionERP keeps your books in dirhams with 5% VAT, your TRN on every tax invoice, post-dated cheques, bank and card reconciliation, multi-currency for imports and the financial statements, in the same cloud system as sales, stock and payroll.",
+      "groups": [
+        {
+          "heading": "Books in AED",
+          "blurb": "The ledger every other module posts to.",
+          "items": [
+            "Chart of accounts and general ledger",
+            "Journal, payment and contra vouchers",
+            "Financial years and opening balances",
+            "Several companies under one login"
+          ]
+        },
+        {
+          "heading": "VAT and currency",
+          "blurb": "Dirhams at home, other currencies for trade.",
+          "items": [
+            "5% VAT, zero-rated and exempt lines",
+            "TRN printed on tax invoices",
+            "Multi-currency with exchange rates",
+            "Exchange gain and loss posted for you"
+          ]
+        },
+        {
+          "heading": "Banks and cheques",
+          "blurb": "How UAE trade gets paid.",
+          "items": [
+            "Received and issued cheques",
+            "Post-dated cheques tracked until they clear, bounce or pass on",
+            "Bank reconciliation with statement setup",
+            "Card and payment reconciliation with settlement rules"
+          ]
+        },
+        {
+          "heading": "Statements and checks",
+          "blurb": "Figures that match the screens.",
+          "items": [
+            "Trial balance and profit and loss",
+            "Balance sheet and cash flow",
+            "Day book and daily closing report",
+            "Accounting Health and Missing Entries checks"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP accounting software for the UAE?",
+          "a": "Yes. Books are kept in AED, VAT is built in at 5%, your TRN prints on tax invoices, cheques and post-dated cheques are tracked, and the accounts sit in the same system as sales, stock and payroll."
+        },
+        {
+          "q": "Does it handle post-dated cheques?",
+          "a": "Yes. Received and issued cheques, including post-dated ones, are tracked until they clear, bounce or are passed on."
+        },
+        {
+          "q": "Does it prepare corporate tax returns?",
+          "a": "No. There is no corporate tax filing module. The trial balance and financial statements give your accountant the figures."
+        },
+        {
+          "q": "Can I keep books in dirhams and trade in dollars?",
+          "a": "Yes. Exchange differences post automatically."
+        },
+        {
+          "q": "Can it do bank and card reconciliation?",
+          "a": "Yes. Bank and card reconciliation are included, with statement setup and settlement rules."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "Plans are priced by the number of users and every plan includes every module. Start a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "vat-software-uae",
+        "accounting-and-e-invoicing",
+        "tally-alternative"
+      ],
+      "sections": [
+        {
+          "heading": "Accounts that do not need re-keying",
+          "paragraphs": [
+            "A sales invoice, a supplier bill, a receipt and a stock movement all post to the ledger when they are saved, so the trial balance is the sum of what your team has done. There is no month-end job of copying figures from a sales package into an accounts package."
+          ]
+        },
+        {
+          "heading": "VAT, cheques and corporate tax",
+          "paragraphs": [
+            "VAT is applied at 5% on each line, with zero-rated and exempt lines, and the VAT return report totals output and input VAT for the period. Post-dated cheques are tracked until they clear, bounce or are passed on.",
+            "XionERP does not have a corporate tax filing module. Your accountant works from the trial balance, profit and loss and balance sheet, which come straight from the ledger. Confirm your filing requirements with your tax adviser."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vat-software-uae",
+      "kind": "country",
+      "title": "VAT Software for the UAE | 5% VAT, TRN, VAT Return | XionERP",
+      "description": "VAT software for the UAE: 5% VAT on every line, TRN on tax invoices, zero-rated and exempt supplies, a VAT return report and e-invoice files, in one cloud ERP.",
+      "eyebrow": "VAT software for the UAE",
+      "h1": "VAT software for UAE businesses",
+      "intro": "XionERP applies 5% VAT as you raise sales invoices and enter purchase bills, so the VAT return report comes straight from the ledger instead of a spreadsheet. Every tax invoice carries your TRN, and structured e-invoice files are produced from the same invoice.",
+      "groups": [
+        {
+          "heading": "VAT as you work",
+          "blurb": "Tax on every line.",
+          "items": [
+            "5% VAT on sales and purchases",
+            "Standard-rated, zero-rated and exempt lines",
+            "TRN printed on every tax invoice",
+            "Credit notes for returns"
+          ]
+        },
+        {
+          "heading": "VAT return",
+          "blurb": "From the ledger.",
+          "items": [
+            "VAT return report for the period",
+            "Output and input VAT totalled",
+            "Ledger and invoices agree",
+            "Arabic name beside the English name on bilingual documents"
+          ]
+        },
+        {
+          "heading": "E-invoicing",
+          "blurb": "Honest scope.",
+          "items": [
+            "Structured e-invoice files in UBL 2.1 format",
+            "Files can be viewed and downloaded per invoice",
+            "Sending to an accredited service provider is not built yet",
+            "Talk to us about your timing"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can XionERP prepare my UAE VAT return?",
+          "a": "It produces a VAT return report that totals output and input VAT for the period from your invoices and bills."
+        },
+        {
+          "q": "Does the TRN appear on every invoice?",
+          "a": "Yes. Your TRN prints on every tax invoice."
+        },
+        {
+          "q": "Is XionERP ready for UAE e-invoicing?",
+          "a": "Partly. It makes e-invoice files in UBL 2.1 format, but sending them to an accredited service provider is not built yet."
+        },
+        {
+          "q": "Does it handle zero-rated and exempt supplies?",
+          "a": "Yes. Each line can be standard-rated, zero-rated or exempt."
+        },
+        {
+          "q": "Is VAT software included in the ERP price?",
+          "a": "Yes. Every plan includes every module. Start a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "accounting-software-uae",
+        "e-invoicing-software",
+        "accounting-and-e-invoicing"
+      ],
+      "sections": [
+        {
+          "heading": "E-invoicing in the UAE: where we stand",
+          "paragraphs": [
+            "The UAE is introducing mandatory e-invoicing through accredited service providers on the Peppol network. XionERP makes structured e-invoice files in UBL 2.1 format, but sending them to an accredited service provider is not built yet, so plan to submit through your provider's own channel and talk to us about timing. Check the dates that apply to your revenue band with the Ministry of Finance."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "distribution-software-uae",
+      "kind": "country",
+      "title": "Trading & Distribution Software in the UAE | ERP | XionERP",
+      "description": "Cloud ERP for UAE trading and distribution: field and van sales, warehouse bins, serial numbers, PDC cheques, multi-currency imports and WhatsApp invoices.",
+      "eyebrow": "Distribution software in the UAE",
+      "h1": "Trading and distribution software for the UAE",
+      "intro": "XionERP runs a UAE trading or distribution company from the warehouse to the showroom to the van: imports in other currencies, stock by warehouse and bin, field and van sales with live stock, post-dated cheques and WhatsApp invoices, all on one ledger.",
+      "groups": [
+        {
+          "heading": "Buying and importing",
+          "blurb": "Bring goods in right.",
+          "items": [
+            "Purchase orders and goods receipts",
+            "Landed cost with import cost types",
+            "Letters of credit with reminders",
+            "Supplier statements"
+          ]
+        },
+        {
+          "heading": "Warehouse",
+          "blurb": "Pick it right the first time.",
+          "items": [
+            "Bins, pick lists and pick waves",
+            "Cycle counts and stock holds",
+            "Transfers with stock in transit",
+            "Serial numbers from supplier to customer"
+          ]
+        },
+        {
+          "heading": "Selling",
+          "blurb": "Showroom, van and phone.",
+          "items": [
+            "Field sales and van sales with live stock",
+            "Quotations, orders, delivery notes and invoices",
+            "Point of sale for showrooms",
+            "WhatsApp invoices and reminders"
+          ]
+        },
+        {
+          "heading": "Getting paid",
+          "blurb": "Cheques and cash.",
+          "items": [
+            "Record collections and chase overdue",
+            "Post-dated cheques tracked until cleared",
+            "Customer statements",
+            "Bank and card reconciliation"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is there ERP software for UAE trading companies?",
+          "a": "Yes. Purchasing, imports, stock by warehouse and bin, serial numbers, sales, field sales and accounts run in one system."
+        },
+        {
+          "q": "Can XionERP run van sales in the UAE?",
+          "a": "Yes. Vans are loaded, sell on the road and are settled at the end of the day."
+        },
+        {
+          "q": "Does it handle imports in other currencies?",
+          "a": "Yes. You can buy in USD or other currencies and sell in AED, with exchange differences posted for you."
+        },
+        {
+          "q": "Can it track post-dated cheques?",
+          "a": "Yes. Received and issued cheques are tracked until they clear, bounce or are passed on."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. Start a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "erp-software-dubai",
+        "van-sales-software",
+        "erp-for-trading-and-distribution"
+      ],
+      "sections": [
+        {
+          "heading": "A day for a UAE distributor",
+          "paragraphs": [
+            "Goods arrive and are received into bins. Orders are picked by wave, delivered, and invoiced with VAT. Salespeople and vans sell with live stock and the customer's last price, collections are recorded, and post-dated cheques are tracked until they clear. The owner sees sales, stock and collections on the dashboard the same day."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "erp-software-dubai",
+      "kind": "country",
+      "title": "ERP Software in Dubai | Cloud ERP System | XionERP",
+      "description": "Cloud ERP system and ERP software for Dubai businesses: 5% VAT with TRN on tax invoices, accounting in AED with multi-currency, inventory, serial numbers, POS, CRM, HR and payroll.",
+      "eyebrow": "ERP software in Dubai",
+      "h1": "Cloud ERP system and software for businesses in Dubai",
+      "intro": "Dubai companies buy in one currency, sell in another and keep stock in several places. XionERP is a cloud ERP system that keeps the books in AED, applies 5% VAT on every line and prints your TRN on tax invoices, while stock, sales, POS, HR and payroll run on the same data.",
+      "groups": [
+        {
+          "heading": "Dubai trading",
+          "blurb": "Built for companies that import, distribute and sell.",
+          "items": [
+            "Buy in USD, sell in AED, with exchange gain and loss posted for you",
+            "Inventory across warehouses, showrooms and shops",
+            "Serial numbers from goods received to delivery note",
+            "Purchase orders and supplier bills",
+            "Proforma invoices and credit notes",
+            "Customer statements and receipts"
+          ]
+        },
+        {
+          "heading": "VAT and tax invoices",
+          "blurb": "The way the Federal Tax Authority expects them.",
+          "items": [
+            "5% VAT, zero-rated and exempt lines",
+            "TRN on every tax invoice",
+            "VAT return report",
+            "Bank reconciliation and cheques",
+            "Profit and loss, balance sheet, cash flow"
+          ]
+        },
+        {
+          "heading": "Selling and people",
+          "blurb": "One system from the shop floor to payroll.",
+          "items": [
+            "Point of sale for showrooms",
+            "CRM and field sales",
+            "WhatsApp invoices and reminders",
+            "HR, attendance and payroll"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "One ERP system for a Dubai business",
+          "paragraphs": [
+            "Dubai companies often run showrooms, a warehouse in Jebel Ali or Al Quoz and a sales team on the road. XionERP keeps them on one stock and one ledger, with 5% VAT on every line, AED books and multi-currency for imports.",
+            "Quotations, orders, delivery notes, invoices, purchasing, point of sale, field sales, HR and payroll, and WhatsApp invoices all work in the same cloud system, and every plan includes every module."
+          ]
+        },
+        {
+          "heading": "Who uses it in Dubai",
+          "paragraphs": [
+            "Trading companies, electronics and IT dealers, auto accessories sellers, retailers and distributors use XionERP in Dubai, from a browser or a phone. Customers include a Dubai auto accessories company and a Dubai computer trading company."
+          ]
+        },
+        {
+          "heading": "E-invoicing in the UAE: dates to know",
+          "paragraphs": [
+            "Dubai companies come under the UAE Ministry of Finance's e-invoicing programme. Businesses with annual revenue of AED 50 million or more are due to implement it from 1 January 2027, and smaller businesses from 1 July 2027. Invoices are exchanged as structured files through an accredited service provider on the Peppol network.",
+            "XionERP already makes structured e-invoice files in UBL 2.1 format for Oman's scheme. Sending files to an accredited service provider is not built yet, so check your timeline with us before you decide. Dates are set by the Ministry of Finance and can change, so confirm them with your tax adviser."
+          ]
+        },
+        {
+          "heading": "What a month looks like for a Dubai trading company",
+          "steps": [
+            [
+              "Raise the purchase order",
+              "Order from a supplier in USD. The goods received note adds the stock and the supplier bill posts in AED at that day's rate."
+            ],
+            [
+              "Sell from the showroom or the warehouse",
+              "Point of sale or a sales invoice takes the item, applies 5% VAT and prints your TRN. A sale of 1,000.00 plus VAT comes to 1,050.00 AED."
+            ],
+            [
+              "Track serial numbers",
+              "Each unit's serial number is captured on goods received and on the delivery note, so a returned unit traces back to its supplier."
+            ],
+            [
+              "Collect and reconcile",
+              "Receipts and cheques post to the right bank, and bank reconciliation shows what is still to clear."
+            ],
+            [
+              "File the VAT return",
+              "The VAT return report totals output and input VAT for the period straight from your invoices and bills."
+            ]
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is there cloud ERP software for Dubai businesses?",
+          "a": "Yes. XionERP is a cloud ERP system used from a browser or phone, with accounts in AED, 5% VAT, inventory, POS, CRM, HR and payroll in one system."
+        },
+        {
+          "q": "Does XionERP print my TRN on tax invoices?",
+          "a": "Yes. Your TRN is set once in Company Settings and prints on every tax invoice, with the customer's TRN beside it when they have one."
+        },
+        {
+          "q": "Can I buy in USD and keep my books in AED?",
+          "a": "Yes. Bills and invoices can be in USD or other currencies while the ledger stays in AED, and exchange differences post automatically."
+        },
+        {
+          "q": "Is XionERP ready for UAE e-invoicing?",
+          "a": "Partly. XionERP makes structured e-invoice files in UBL 2.1 format, but sending them to an accredited service provider is not built yet. The UAE rollout starts on 1 January 2027, so talk to us about your timeline."
+        },
+        {
+          "q": "Can I run several shops and warehouses?",
+          "a": "Yes. Each shop and warehouse holds its own stock and sales inside one company, and reports show them together or one by one."
+        },
+        {
+          "q": "How do I try XionERP in Dubai?",
+          "a": "Start a 30-day free trial with no credit card, or contact us for a demo. Every plan includes every module."
+        },
+        {
+          "q": "Does XionERP work for free zone companies in Dubai?",
+          "a": "XionERP is cloud software and works for any Dubai company. Set your company name, TRN and VAT treatment in Company Settings, and confirm your own free zone VAT position with your tax adviser."
+        },
+        {
+          "q": "Can XionERP print Arabic on documents?",
+          "a": "Yes. Your company name in Arabic prints beside the English name on bilingual documents."
+        },
+        {
+          "q": "Can I track serial numbers?",
+          "a": "Yes. Serial numbers are captured on goods received and delivery notes, so you can trace every unit from supplier to customer."
+        },
+        {
+          "q": "Can I sell in dirhams and buy in dollars?",
+          "a": "Yes. Exchange gain and loss post automatically when the bill is paid."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "inventory-and-warehouse-management",
+        "pos-system",
+        "accounting-and-e-invoicing",
+        "erp-software-oman",
+        "accounting-software-uae",
+        "vat-software-uae",
+        "distribution-software-uae"
+      ]
+    },
+    {
+      "slug": "erp-software-saudi-arabia",
+      "kind": "country",
+      "title": "ERP Software in Saudi Arabia | Cloud ERP System | XionERP",
+      "description": "Cloud ERP system and ERP software for businesses in Saudi Arabia: 15% VAT, accounting in SAR with multi-currency, inventory, POS, CRM, HR and payroll in one system.",
+      "eyebrow": "ERP software in Saudi Arabia",
+      "h1": "Cloud ERP system and software for businesses in Saudi Arabia",
+      "intro": "XionERP gives trading, retail and service companies in Saudi Arabia one cloud system for accounts, VAT, stock, sales and staff. VAT is worked out at 15% on every line, the books are kept in SAR with multi-currency for imports, and every branch and warehouse sits in one company.",
+      "groups": [
+        {
+          "heading": "VAT in Saudi Arabia",
+          "blurb": "Tax invoices with the standard rate worked out for you.",
+          "items": [
+            "15% VAT, zero-rated and exempt lines",
+            "Tax rate set by product category",
+            "VAT registration number on every tax invoice",
+            "VAT return report",
+            "Credit notes and proforma invoices"
+          ]
+        },
+        {
+          "heading": "Finance in SAR",
+          "blurb": "One ledger for every branch and currency.",
+          "items": [
+            "Chart of accounts and general ledger",
+            "Accounting in SAR with multi-currency",
+            "Exchange gain and loss",
+            "Bank reconciliation and cheques",
+            "Profit and loss, balance sheet, cash flow"
+          ]
+        },
+        {
+          "heading": "Operations",
+          "blurb": "Stock, sales and staff on the same data.",
+          "items": [
+            "Inventory across warehouses and branches",
+            "Purchase orders and goods received",
+            "Point of sale",
+            "CRM and field sales",
+            "HR, attendance and payroll",
+            "WhatsApp invoices and reminders"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "One ERP system instead of five tools",
+          "paragraphs": [
+            "Saudi companies often keep accounts, stock, payroll and sales in separate files. XionERP puts them in one cloud system, so an invoice, a stock movement and a ledger entry are one record. Every plan includes every module."
+          ]
+        },
+        {
+          "heading": "Who uses it in Saudi Arabia",
+          "paragraphs": [
+            "XionERP fits trading, retail and service companies with several branches and warehouses in one company, with the books in SAR, 15% VAT on each line, bilingual documents and multi-currency for imports. Cloud access means teams in Riyadh, Jeddah and Dammam work on the same data."
+          ]
+        },
+        {
+          "heading": "What to check before you choose",
+          "paragraphs": [
+            "Ask any ERP supplier whether it connects to Fatoora, and in which wave your company falls. We say plainly where we stand: XionERP does not connect to Fatoora yet. If your company is not yet in an integration wave, XionERP covers VAT, SAR books, stock, sales, purchasing and payroll today."
+          ]
+        },
+        {
+          "heading": "E-invoicing in Saudi Arabia: check this first",
+          "paragraphs": [
+            "Saudi Arabia requires e-invoicing in two phases. The second, the integration phase, connects your invoicing system to the Zakat, Tax and Customs Authority's Fatoora platform, and it is rolled out in waves by turnover. The 25th wave covers taxpayers with taxable turnover above SAR 187,500 in any of 2022 to 2025, and its integration deadline is 1 February 2027.",
+            "XionERP makes structured e-invoice files in UBL 2.1 format for Oman's scheme, but it does not yet connect to Fatoora. If your company falls in a wave of the integration phase, talk to us before you choose, so we can tell you plainly where we stand."
+          ]
+        },
+        {
+          "heading": "What a month looks like for a Saudi business",
+          "steps": [
+            [
+              "Set the company once",
+              "Company Settings holds the name, VAT registration number, authorised signatory and Arabic name that every document prints. New Saudi companies start at 15% VAT."
+            ],
+            [
+              "Invoice with VAT",
+              "A sale of 1,000.00 plus 15% VAT comes to 1,150.00 SAR. Products can carry their own rate by category, for example standard-rated food."
+            ],
+            [
+              "Buy from abroad",
+              "Import from a supplier in USD or AED and sell in SAR. Exchange gain and loss post by themselves."
+            ],
+            [
+              "Keep stock right across branches",
+              "Goods received, delivery notes and POS sales move stock in the right branch or warehouse."
+            ],
+            [
+              "Pay the team",
+              "A pay run makes the payslips for one month, posts the wages and gives a bank file with each employee's IBAN and net pay."
+            ],
+            [
+              "File the VAT return",
+              "The VAT return report totals output and input VAT for the period straight from your invoices and bills."
+            ]
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP support Saudi VAT at 15%?",
+          "a": "Yes. New Saudi companies start at 15%, and each line can be standard-rated, zero-rated or exempt. The VAT return report totals output and input VAT for the period."
+        },
+        {
+          "q": "Can I keep my books in Saudi riyals?",
+          "a": "Yes. Your accounts can be kept in SAR, and you can buy and sell in USD, AED or other currencies with exchange differences posted automatically."
+        },
+        {
+          "q": "Does XionERP connect to ZATCA's Fatoora platform?",
+          "a": "Not yet. XionERP makes structured e-invoice files in UBL 2.1 format, but sending them to Fatoora is not built. If your company falls in a wave of the integration phase, talk to us before you choose."
+        },
+        {
+          "q": "Can invoices show Arabic?",
+          "a": "Yes. Your company name in Arabic prints beside the English name on bilingual documents."
+        },
+        {
+          "q": "Can I run several branches?",
+          "a": "Yes. Each branch and warehouse holds its own stock and sales inside one company, and reports show them together or one by one."
+        },
+        {
+          "q": "Which cities do you serve?",
+          "a": "XionERP is cloud software, so businesses in Riyadh, Jeddah, Dammam, Khobar, Makkah and Madinah use it from a browser or phone, and we train and support teams online."
+        },
+        {
+          "q": "How do I try XionERP in Saudi Arabia?",
+          "a": "Start a 30-day free trial with no credit card, or contact us for a demo. Every plan includes every module."
+        },
+        {
+          "q": "Is XionERP suitable for Saudi companies not yet in an e-invoicing wave?",
+          "a": "Yes. VAT at 15%, SAR books, stock, sales, purchasing and payroll work today. Check your wave with ZATCA and talk to us about timing."
+        },
+        {
+          "q": "Does XionERP cover GOSI and Saudi payroll?",
+          "a": "Payroll covers pay runs, deductions, loans, final settlement and a bank file. Statutory contributions can be switched on or off by Employment Type, and rates are set by you, so confirm current rates with the authorities."
+        },
+        {
+          "q": "Can I run several branches?",
+          "a": "Yes. Each branch and warehouse holds its own stock and sales inside one company."
+        },
+        {
+          "q": "Is there POS for Saudi shops?",
+          "a": "Yes. Tills, bills, loyalty points, gift vouchers and a day report are included."
+        }
+      ],
+      "related": [
+        "accounting-and-e-invoicing",
+        "inventory-and-warehouse-management",
+        "pos-system",
+        "erp-software-uae",
+        "erp-software-bahrain",
+        "tally-alternative",
+        "payroll-software"
+      ]
+    },
+    {
+      "slug": "erp-software-maldives",
+      "kind": "country",
+      "title": "ERP Software in the Maldives | Cloud ERP System | XionERP",
+      "description": "Cloud ERP system and ERP software for businesses in the Maldives: GST invoicing, accounting in MVR and USD, inventory across stores, POS, HR and payroll in one system.",
+      "eyebrow": "ERP software in the Maldives",
+      "h1": "Cloud ERP system and software for businesses in the Maldives",
+      "intro": "Maldivian businesses often sell in rufiyaa, buy in dollars and keep stock in more than one place. XionERP is a cloud ERP system that keeps your accounts with multi-currency, puts your tax registration number on every tax invoice and lets you set the GST rate once in Company Settings.",
+      "groups": [
+        {
+          "heading": "GST and tax invoices",
+          "blurb": "Set the rate once and every invoice carries it.",
+          "items": [
+            "GST rate set in Company Settings, such as the general 8% rate",
+            "Zero-rated and exempt lines",
+            "TIN on every tax invoice",
+            "Tax report totalling output and input tax",
+            "Credit notes and proforma invoices"
+          ]
+        },
+        {
+          "heading": "Finance with MVR and USD",
+          "blurb": "Sell in one currency, buy in another.",
+          "items": [
+            "Chart of accounts and general ledger",
+            "Multi-currency with exchange gain and loss",
+            "Invoices in MVR or USD",
+            "Bank reconciliation and cheques",
+            "Profit and loss, balance sheet, cash flow"
+          ]
+        },
+        {
+          "heading": "Stock, sales and staff",
+          "blurb": "One system across shops, stores and islands.",
+          "items": [
+            "Inventory across stores and warehouses",
+            "Purchase orders and goods received",
+            "Point of sale",
+            "Quotations and customer statements",
+            "HR, attendance and payroll",
+            "WhatsApp invoices and reminders"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "GST in the Maldives: what to know",
+          "paragraphs": [
+            "The Maldives charges Goods and Services Tax at a general rate of 8%, with a higher tourism rate of 17% for tourism suppliers. Registered businesses show their TIN on tax invoices, receipts and credit notes, and tourism suppliers and importers register with the Maldives Inland Revenue Authority whatever their turnover.",
+            "In XionERP you set whether you charge tax, and at what rate, in Company Settings, and the TIN prints on every tax invoice. Rates and thresholds change, so confirm the current figures with MIRA or your tax adviser."
+          ]
+        },
+        {
+          "heading": "What a month looks like for a Maldivian business",
+          "steps": [
+            [
+              "Set the company once",
+              "Company Settings holds the name, TIN, authorised signatory and the tax rate that every document uses."
+            ],
+            [
+              "Invoice in MVR or USD",
+              "Raise the invoice in the currency your customer pays in. The ledger keeps one base currency and posts exchange gain and loss when the payment arrives."
+            ],
+            [
+              "Buy and stock",
+              "Order from a supplier abroad, receive the goods into the right store, and see stock by store at any time."
+            ],
+            [
+              "Sell from the shop",
+              "Point of sale takes the item, applies your tax rate and prints a receipt."
+            ],
+            [
+              "Pay the team",
+              "A pay run makes the payslips for one month, posts the wages and gives a bank file with each employee's IBAN and net pay."
+            ]
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is there cloud ERP software for businesses in the Maldives?",
+          "a": "Yes. XionERP is a cloud ERP system used from a browser or phone, with accounts, tax invoices, inventory, POS, HR and payroll in one system."
+        },
+        {
+          "q": "Can XionERP handle GST in the Maldives?",
+          "a": "Yes. You set whether you charge tax and at what rate in Company Settings, lines can be standard-rated, zero-rated or exempt, and a tax report totals output and input tax for the period."
+        },
+        {
+          "q": "Does it print my TIN on invoices?",
+          "a": "Yes. Your tax registration number is set once in Company Settings and prints on every tax invoice."
+        },
+        {
+          "q": "Can I invoice in USD and keep my books in rufiyaa?",
+          "a": "Yes. Invoices can be in MVR, USD or other currencies, and exchange gain and loss post automatically."
+        },
+        {
+          "q": "Can I keep stock in several stores?",
+          "a": "Yes. Each store or warehouse holds its own stock inside one company, and reports show them together or one by one."
+        },
+        {
+          "q": "How do I try XionERP in the Maldives?",
+          "a": "Start a 30-day free trial with no credit card, or contact us for a demo. Every plan includes every module. We train and support teams online."
+        }
+      ],
+      "related": [
+        "accounting-and-e-invoicing",
+        "inventory-and-warehouse-management",
+        "pos-system",
+        "erp-software-sri-lanka",
+        "erp-software-uae"
       ]
     },
     {
       "slug": "erp-software-sri-lanka",
       "kind": "country",
       "title": "ERP Software in Sri Lanka | Cloud ERP System | XionERP",
-      "description": "Cloud ERP software for Sri Lankan businesses: accounting in LKR, VAT, inventory, manufacturing, van sales, POS, HR and payroll. Local team in Colombo.",
+      "description": "Cloud ERP in Sri Lanka: accounting in LKR, 18% VAT, EPF and ETF payroll, inventory, manufacturing, van sales and POS in one ERP system. Built by a team in Sri Lanka.",
       "eyebrow": "ERP software in Sri Lanka",
       "h1": "Cloud ERP software for businesses in Sri Lanka",
-      "intro": "XionERP is built by an engineering team in Sri Lanka and runs manufacturers, distributors and retailers across the island. Accounting works in rupees with multi-currency for imports, and manufacturing, distribution, van sales, POS, HR and payroll all run in the same cloud system, with local support from Colombo.",
+      "intro": "XionERP is a cloud ERP system built by an engineering team in Sri Lanka. Accounting runs in rupees with multi-currency for imports, and sales, purchasing, inventory, manufacturing, van sales, POS, HR and payroll work in the same system, with local support from Colombo. Every plan includes every module.",
       "groups": [
         {
           "heading": "Finance in LKR",
@@ -2460,7 +3301,19 @@
           ]
         },
         {
-          "heading": "ERP for manufacturing and distribution in Sri Lanka",
+          "heading": "Sales, purchasing and stock",
+          "blurb": "From quotation to delivery, and from order to goods receipt.",
+          "items": [
+            "Quotations, orders, delivery notes and invoices",
+            "Purchase orders, goods receipts and landed cost",
+            "Letters of credit for imports",
+            "Stock by shop and warehouse",
+            "Serial numbers and warranty",
+            "Bins, pick lists and cycle counts"
+          ]
+        },
+        {
+          "heading": "Manufacturing and distribution in Sri Lanka",
           "blurb": "From raw material to the shop shelf.",
           "items": [
             "Recipes and multi-level bills of materials",
@@ -2472,14 +3325,15 @@
           ]
         },
         {
-          "heading": "Retail and people",
-          "blurb": "Shops and staff on the same data.",
+          "heading": "Retail, people and customers",
+          "blurb": "Shops, staff and customers on the same data.",
           "items": [
-            "Point of sale",
-            "Inventory across shops and warehouses",
+            "Point of sale and loyalty",
             "Online store connected to stock",
-            "HR, attendance and payroll",
-            "WhatsApp invoices and reminders"
+            "HR, attendance and payroll with EPF and ETF",
+            "CRM, leads and support tickets",
+            "WhatsApp invoices and reminders",
+            "CEO dashboard and group reports"
           ]
         }
       ],
@@ -2502,7 +3356,7 @@
         },
         {
           "q": "How much does XionERP cost in Sri Lanka?",
-          "a": "Plans are priced per user in LKR and every plan includes every module. Start a 30-day free trial with no credit card."
+          "a": "Plans are priced in LKR by the number of users, from a one-user Solo plan up to a fifteen-user Enterprise plan, and every plan includes every module. See the pricing page, or start a 30-day free trial with no credit card."
         },
         {
           "q": "Do you serve businesses outside Colombo?",
@@ -2515,14 +3369,465 @@
         {
           "q": "What accounting software does XionERP include in Sri Lanka?",
           "a": "Accounting in LKR with multi-currency for imports, VAT on sales and purchases, cheques and post-dated cheques, bank reconciliation, and profit and loss, balance sheet and cash flow reports, all in the same system as stock and sales."
+        },
+        {
+          "q": "Does XionERP support 18% VAT in Sri Lanka?",
+          "a": "Yes. New Sri Lankan companies start at 18%, each line can be standard-rated, zero-rated or exempt, and the VAT report totals output and input VAT for the period."
+        },
+        {
+          "q": "Does payroll handle EPF and ETF?",
+          "a": "Yes. The employee EPF contribution of 8% is set up as a deduction for Sri Lankan staff, and ETF and other items can be added in Payroll Components. Check current statutory rates with the authorities."
+        },
+        {
+          "q": "Can XionERP track post-dated cheques?",
+          "a": "Yes. Received and issued cheques, including post-dated ones, are tracked until they clear, bounce or are passed on."
+        },
+        {
+          "q": "Is XionERP a good ERP in Sri Lanka for manufacturers and distributors?",
+          "a": "XionERP is built by an engineering team in Sri Lanka and covers recipes, work orders, batch numbers, van sales and distributor price claims in the same cloud system as the accounts, with every module in every plan."
+        },
+        {
+          "q": "Can XionERP replace Excel and separate accounting packages?",
+          "a": "Yes. Accounts, stock, sales, purchasing, payroll and more run in one system, and items, customers and accounts can be imported so you do not start from zero."
+        },
+        {
+          "q": "Is there a mobile app for Sri Lanka?",
+          "a": "Yes. A phone app covers field sales, warehouse scanning and HR, and the full system works from a phone browser. Van sales teams use it on the road."
+        },
+        {
+          "q": "Can I run several branches or companies?",
+          "a": "Yes. Several shops and warehouses share one stock, and several companies can sit under one login with group reports across them."
+        },
+        {
+          "q": "Does XionERP track serial numbers and warranty?",
+          "a": "Yes. Serial numbers are traced from supplier to customer, and warranty returns and supplier claims are handled in the same system."
+        },
+        {
+          "q": "Does XionERP include point of sale for Sri Lankan shops?",
+          "a": "Yes. Tills, bills, loyalty points, gift vouchers and a day report are included, and sales post to stock and the ledger."
+        },
+        {
+          "q": "How do I start with XionERP in Sri Lanka?",
+          "a": "Start a free 30-day trial at xionerp.com with no credit card, or call +94 761 949294 or message us on WhatsApp, and we will help set up your company."
         }
       ],
       "related": [
-        "manufacturing-erp",
-        "field-sales-and-crm",
-        "hr-payroll-and-recruitment",
+        "accounting-software-sri-lanka",
+        "manufacturing-erp-sri-lanka",
+        "distribution-software-sri-lanka",
+        "payroll-software",
+        "pos-system",
+        "tally-alternative",
+        "erp-software-maldives"
+      ],
+      "sections": [
+        {
+          "heading": "One ERP system instead of five tools",
+          "paragraphs": [
+            "Many Sri Lankan businesses run accounts in one package, stock in a spreadsheet, payroll in another file and sales on paper or WhatsApp. XionERP puts them in one cloud system, so an invoice, a stock movement and a ledger entry are the same record rather than three copies that must be matched at month end.",
+            "The modules are accounting and banking, sales and CRM, purchasing and imports, inventory and warehouse, manufacturing, point of sale, field and van sales, HR and payroll, service and rental, projects and assets, an online store, and WhatsApp and social media. You switch on what you need, and every plan includes all of them."
+          ]
+        },
+        {
+          "heading": "Tax and payroll in Sri Lanka",
+          "paragraphs": [
+            "VAT in Sri Lanka has been 18% since January 2024. New Sri Lankan companies in XionERP start at 18%, each line can be standard-rated, zero-rated or exempt, and the VAT report totals output and input VAT for the period.",
+            "Payroll comes with Sri Lankan components: the employee's EPF contribution of 8% is set up as a deduction for Sri Lankan staff, and ETF and other statutory items can be added. Gratuity follows Sri Lanka's five-year minimum rule. Statutory rates change, so confirm current EPF and ETF rates with the authorities and update them in Payroll Components."
+          ]
+        },
+        {
+          "heading": "Who uses it in Sri Lanka",
+          "paragraphs": [
+            "XionERP fits manufacturers that need recipes, work orders and batch numbers, distributors that run vans and a dealer network, retailers and fashion businesses with several shops, electronics and IT traders that track serial numbers and warranty, and service companies that run AMC contracts and technician jobs. Head office and branches see the same stock and the same ledger, and the owner sees the figures on the CEO dashboard from a phone."
+          ]
+        },
+        {
+          "heading": "What a month looks like for a Sri Lankan business",
+          "steps": [
+            [
+              "Set the company once",
+              "Company Settings holds the name, tax registration number and authorised signatory that every document prints, and the VAT rate."
+            ],
+            [
+              "Invoice in rupees",
+              "A sale of 10,000.00 plus 18% VAT comes to 11,800.00 LKR. Import from a supplier in USD and exchange gain and loss post by themselves."
+            ],
+            [
+              "Handle cheques the Sri Lankan way",
+              "Received cheques and post-dated cheques are tracked until they clear, bounce or are passed on to a supplier."
+            ],
+            [
+              "Sell on the road",
+              "Van sales load the van, record each sale and settle the day's cash and stock when the van returns."
+            ],
+            [
+              "Make and count stock",
+              "Recipes, work orders and batch numbers take raw material to finished goods, with stock by shop and warehouse."
+            ],
+            [
+              "Run payroll",
+              "A pay run makes the payslips for the month, takes the EPF deduction, posts the wages and gives a bank file."
+            ]
+          ]
+        },
+        {
+          "heading": "Starting with XionERP",
+          "paragraphs": [
+            "Start a 30-day free trial with no credit card and every module open. Items, customers and accounts can be imported, permissions are set by user group down to the field, and our team in Sri Lanka can help set up your company, your tax and your opening balances."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "accounting-software-sri-lanka",
+      "kind": "country",
+      "title": "Accounting Software in Sri Lanka | LKR, VAT, Cheques | XionERP",
+      "description": "Cloud accounting software for Sri Lanka: books in LKR, 18% VAT, post-dated cheques, bank reconciliation and financial statements, in the same system as stock and sales.",
+      "eyebrow": "Accounting software in Sri Lanka",
+      "h1": "Cloud accounting software for Sri Lankan businesses",
+      "intro": "XionERP keeps your books in Sri Lankan rupees, with VAT, cheques and post-dated cheques, bank reconciliation, multi-currency for imports and the financial statements, in the same cloud system as sales, stock and payroll. Every invoice and bill posts to the ledger as it is made.",
+      "groups": [
+        {
+          "heading": "Books in LKR",
+          "blurb": "The ledger every other module posts to.",
+          "items": [
+            "Chart of accounts and general ledger",
+            "Journal, payment and contra vouchers",
+            "Financial years and opening balances",
+            "Several companies under one login"
+          ]
+        },
+        {
+          "heading": "Tax and currency",
+          "blurb": "Rupees at home, other currencies for imports.",
+          "items": [
+            "VAT on sales and purchases at 18%",
+            "Standard-rated, zero-rated and exempt lines",
+            "Multi-currency with exchange rates",
+            "Exchange gain and loss posted for you"
+          ]
+        },
+        {
+          "heading": "Banks and cheques",
+          "blurb": "The Sri Lankan way of getting paid.",
+          "items": [
+            "Received and issued cheques",
+            "Post-dated cheques tracked until they clear, bounce or pass on",
+            "Bank reconciliation with statement setup",
+            "Card and payment reconciliation"
+          ]
+        },
+        {
+          "heading": "Statements and checks",
+          "blurb": "Figures that match the screens.",
+          "items": [
+            "Trial balance and profit and loss",
+            "Balance sheet and cash flow",
+            "Day book and daily closing report",
+            "Accounting Health and Missing Entries checks"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP accounting software for Sri Lanka?",
+          "a": "Yes. Books are kept in LKR, VAT is built in at 18%, cheques and post-dated cheques are tracked, and the accounts sit in the same system as sales, stock and payroll."
+        },
+        {
+          "q": "Does it handle post-dated cheques?",
+          "a": "Yes. Received and issued cheques, including post-dated ones, are tracked until they clear, bounce or are passed on."
+        },
+        {
+          "q": "Can I keep books in rupees and trade in dollars?",
+          "a": "Yes. You can buy and sell in USD or other currencies, and exchange differences post automatically."
+        },
+        {
+          "q": "Can it do bank reconciliation?",
+          "a": "Yes. Bank and card reconciliation are included, with statement setup and settlement rules."
+        },
+        {
+          "q": "Can I run more than one company?",
+          "a": "Yes. Several companies can sit under one login, with group reports across them."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "Plans are priced in LKR by the number of users, and every plan includes every module. Start a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "erp-software-sri-lanka",
         "accounting-and-e-invoicing",
-        "payroll-software"
+        "payroll-software",
+        "tally-alternative"
+      ],
+      "sections": [
+        {
+          "heading": "Accounts that do not need re-keying",
+          "paragraphs": [
+            "A sales invoice, a supplier bill, a receipt and a stock movement all post to the ledger when they are saved, so the trial balance is always the sum of what your team has done. There is no month-end job of copying figures from a sales package into an accounts package.",
+            "The ledger is kept in rupees. Buy from a supplier in USD and the bill, the payment and the exchange gain or loss all post by themselves."
+          ]
+        },
+        {
+          "heading": "VAT and cheques",
+          "paragraphs": [
+            "VAT in Sri Lanka has been 18% since January 2024. New Sri Lankan companies start at 18%, each line can be standard-rated, zero-rated or exempt, and the VAT report totals output and input VAT for the period. Confirm your own filing requirements with your tax adviser.",
+            "Cheques, including post-dated ones, are tracked from receipt until they clear, bounce or are passed on to a supplier, so you can see what is due to come in and what is committed to go out."
+          ]
+        },
+        {
+          "heading": "A month on XionERP accounting",
+          "steps": [
+            [
+              "Record the day",
+              "Invoices, bills, receipts and payments post as the team works."
+            ],
+            [
+              "Match the bank",
+              "Reconcile the bank and card accounts against the statements."
+            ],
+            [
+              "Check the books",
+              "Accounting Health and Missing Entries point out anything unposted."
+            ],
+            [
+              "Read the statements",
+              "Trial balance, profit and loss, balance sheet and cash flow are ready without exports."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "manufacturing-erp-sri-lanka",
+      "kind": "country",
+      "title": "Manufacturing ERP in Sri Lanka | BOM, Costing, Batches | XionERP",
+      "description": "Cloud manufacturing ERP for Sri Lanka: recipes and multi-level BOMs, production orders, batch numbers and costing on the same stock and ledger, in LKR.",
+      "eyebrow": "Manufacturing ERP in Sri Lanka",
+      "h1": "Manufacturing ERP for Sri Lankan factories",
+      "intro": "XionERP takes a Sri Lankan manufacturer from recipe to finished goods: multi-level bills of materials, production plans and orders, batch numbers, wastage and costing, flowing straight into the same stock and ledger as sales, purchasing and payroll.",
+      "groups": [
+        {
+          "heading": "Plan",
+          "blurb": "What to make and what it needs.",
+          "items": [
+            "Recipes and multi-level bills of materials",
+            "Production plan",
+            "Production orders with materials worked out",
+            "Batch numbers end to end"
+          ]
+        },
+        {
+          "heading": "Make",
+          "blurb": "The factory floor.",
+          "items": [
+            "Shop floor and hourly production",
+            "Line quality checks",
+            "Cut orders and sewing floor for garments",
+            "Piece work and monthly pay for home workers"
+          ]
+        },
+        {
+          "heading": "Outside work",
+          "blurb": "When others make part of it.",
+          "items": [
+            "Outside workers and subcontract",
+            "Wastage tracked against the recipe",
+            "Materials issued and finished goods received",
+            "Stock by store and warehouse"
+          ]
+        },
+        {
+          "heading": "Cost and sell",
+          "blurb": "Know what each batch cost.",
+          "items": [
+            "Costing for each production order",
+            "Sales and van sales from the same stock",
+            "Purchasing and landed cost for imported material",
+            "Production reports"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP support manufacturing in Sri Lanka?",
+          "a": "Yes. It covers multi-level BOMs, production orders, batch numbers, wastage, outside workers and production costing in the same cloud system as the accounts."
+        },
+        {
+          "q": "Can it handle garment production?",
+          "a": "Yes. Cut orders, a sewing floor with a QR coupon for each operation, piece work and subcontract are included."
+        },
+        {
+          "q": "Are batch numbers tracked?",
+          "a": "Yes. Batch numbers run from material to finished goods."
+        },
+        {
+          "q": "Does it cost production?",
+          "a": "Yes. Each production order is costed for material, labour and overhead."
+        },
+        {
+          "q": "Is manufacturing an add-on?",
+          "a": "No. Every plan includes every module."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. Start a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "erp-software-sri-lanka",
+        "manufacturing-erp",
+        "inventory-and-warehouse-management",
+        "erp-for-fmcg-manufacturing"
+      ],
+      "sections": [
+        {
+          "heading": "From recipe to finished goods",
+          "steps": [
+            [
+              "Write the bill of materials",
+              "The recipe lists the stages, the materials each stage uses, labour and overheads, and expected wastage."
+            ],
+            [
+              "Raise a production order",
+              "Materials needed are worked out from the recipe and the quantity."
+            ],
+            [
+              "Issue materials and run the stages",
+              "Materials move to the factory floor and each stage is recorded."
+            ],
+            [
+              "Receive finished goods",
+              "Stock and cost post together, with a batch number on the goods."
+            ],
+            [
+              "Sell",
+              "The same stock is sold through invoices, shops or vans."
+            ]
+          ]
+        },
+        {
+          "heading": "Garments, home workers and subcontract",
+          "paragraphs": [
+            "For garment makers XionERP covers cut orders and a sewing floor where a QR coupon scanned for each operation records the work on every bundle, and piece work with monthly pay for home workers. Outside workers and subcontract are handled in the same system, so what leaves the factory and what comes back is counted."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "distribution-software-sri-lanka",
+      "kind": "country",
+      "title": "Distribution & Van Sales Software in Sri Lanka | XionERP",
+      "description": "Cloud distribution ERP for Sri Lanka: van sales, field sales, distributor network, price claims, collections and warehouse in one system, with live stock.",
+      "eyebrow": "Distribution software in Sri Lanka",
+      "h1": "Distribution and van sales software for Sri Lanka",
+      "intro": "XionERP runs a Sri Lankan distributor from the warehouse to the van to the shop: van sales with daily settlement, field sales on the phone with live stock, a distributor network with price claims, collections and a warehouse that picks and counts by bin.",
+      "groups": [
+        {
+          "heading": "Van and field sales",
+          "blurb": "Sell where the customer is.",
+          "items": [
+            "Orders, bills and collections on the phone",
+            "Live stock and last price at the customer",
+            "Load, unload and settle each van every day",
+            "Visits, targets and customer snapshot"
+          ]
+        },
+        {
+          "heading": "Distributor network",
+          "blurb": "Dealers, prices and claims.",
+          "items": [
+            "Distributor network",
+            "Price claims",
+            "Sales targets by person and team",
+            "Customer commission"
+          ]
+        },
+        {
+          "heading": "Warehouse",
+          "blurb": "Pick it right the first time.",
+          "items": [
+            "Bins, pick lists and pick waves",
+            "Cycle counts and stock holds",
+            "Transfers with stock in transit",
+            "Drivers and rounds on one Warehouse Board"
+          ]
+        },
+        {
+          "heading": "Money",
+          "blurb": "Get paid and see it.",
+          "items": [
+            "Record collections and chase overdue",
+            "Cheques and post-dated cheques",
+            "Customer statements",
+            "CEO dashboard and analytics"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can XionERP run van sales in Sri Lanka?",
+          "a": "Yes. Vans are loaded, sell on the road and are settled at the end of the day."
+        },
+        {
+          "q": "Is there a field sales app?",
+          "a": "Yes. A phone app covers visits, orders, bills and collections with live stock."
+        },
+        {
+          "q": "Does it manage a distributor network?",
+          "a": "Yes. Distributor networks and price claims are included."
+        },
+        {
+          "q": "Does it track cheques?",
+          "a": "Yes. Received cheques and post-dated cheques are tracked until they clear."
+        },
+        {
+          "q": "Does it include a warehouse module?",
+          "a": "Yes. Bins, pick lists, pick waves, cycle counts and a Warehouse Board for drivers and rounds are included."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. Start a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "erp-software-sri-lanka",
+        "van-sales-software",
+        "field-sales-and-crm",
+        "erp-for-trading-and-distribution"
+      ],
+      "sections": [
+        {
+          "heading": "A day for a distributor",
+          "steps": [
+            [
+              "Load the van",
+              "Stock moves from the warehouse to the van."
+            ],
+            [
+              "Sell on the road",
+              "Orders and bills are made on the phone with live stock and the customer's last price."
+            ],
+            [
+              "Collect",
+              "Cash and cheques are recorded at the customer."
+            ],
+            [
+              "Settle the day",
+              "Cash and stock are settled when the van returns."
+            ],
+            [
+              "See the numbers",
+              "Targets, collections and stock show on the dashboard the same day."
+            ]
+          ]
+        },
+        {
+          "heading": "Dealers and claims",
+          "paragraphs": [
+            "A distributor network with price claims runs in the same system as the accounts, so what a dealer is owed, and what you claim back, is recorded where the invoices are."
+          ]
+        }
       ]
     },
     {
@@ -2590,6 +3895,10 @@
         {
           "q": "Can XionERP replace separate accounting and CRM software in Kuwait?",
           "a": "Yes. Accounts, stock, sales, CRM, HR and payroll run in one system, so a quotation, its delivery and its invoice stay linked to the same customer record and ledger."
+        },
+        {
+          "q": "What if Kuwait introduces VAT?",
+          "a": "A company can switch VAT on and set the rate in Company Settings, so when a rate applies you set it once and every new invoice carries it."
         }
       ],
       "related": [
@@ -2597,7 +3906,39 @@
         "pos-system",
         "crm-software",
         "accounting-and-e-invoicing",
-        "erp-software-bahrain"
+        "erp-software-bahrain",
+        "erp-software-saudi-arabia"
+      ],
+      "sections": [
+        {
+          "heading": "What a month looks like for a Kuwaiti business",
+          "steps": [
+            [
+              "Set the company once",
+              "Company Settings holds the name, authorised signatory and Arabic name that every document prints. Kuwait has no VAT, so new Kuwaiti companies start with VAT off."
+            ],
+            [
+              "Invoice in KWD to three decimals",
+              "A sale of 54.000 stays 54.000 with no tax added. Amounts, the ledger and the trial balance all show three decimals."
+            ],
+            [
+              "Buy from abroad",
+              "Import from a supplier in USD or AED and sell in KWD. Exchange gain and loss post by themselves."
+            ],
+            [
+              "Keep stock right across branches",
+              "Every sale, delivery note and goods received moves stock in the right branch or warehouse."
+            ],
+            [
+              "Pay the team",
+              "A pay run makes the payslips for one month, posts the wages and gives a bank file with each employee's IBAN and net pay."
+            ],
+            [
+              "Read the month",
+              "Profit and loss, balance sheet and cash flow come from the same entries your team posted all month."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -2656,13 +3997,90 @@
         {
           "q": "How do I try XionERP?",
           "a": "Start a 30-day free trial with no credit card, or contact us for a demo on your own data. Every plan includes every module."
+        },
+        {
+          "q": "Do you serve all of Bahrain?",
+          "a": "Yes. XionERP is cloud software, so businesses in Manama, Muharraq, Riffa, Isa Town and across Bahrain use it from a browser or phone."
+        },
+        {
+          "q": "Can XionERP handle three-decimal dinar amounts?",
+          "a": "Yes. Bahraini dinar is kept to three decimals through the ledger, invoices and reports."
+        },
+        {
+          "q": "Does XionERP include payroll for Bahrain?",
+          "a": "A pay run makes the payslips for one month, posts the wages to the books and gives you a bank file. Statutory contributions can be switched on or off by Employment Type, and rates are set by you, so confirm current rates with the authorities."
+        },
+        {
+          "q": "Does XionERP have POS for Bahraini shops?",
+          "a": "Yes. Tills, bills, loyalty points, gift vouchers and a day report are included."
+        },
+        {
+          "q": "Can I track post-dated cheques?",
+          "a": "Yes. Received and issued cheques, including post-dated ones, are tracked until they clear, bounce or are passed on."
+        },
+        {
+          "q": "Is XionERP ready for e-invoicing in Bahrain?",
+          "a": "XionERP makes structured e-invoice files in UBL 2.1 format, so it is ready to adapt, but check what Bahrain requires of your business and talk to us about timing."
         }
       ],
       "related": [
         "accounting-and-e-invoicing",
         "pos-system",
         "inventory-and-warehouse-management",
-        "erp-software-kuwait"
+        "erp-software-kuwait",
+        "erp-software-saudi-arabia",
+        "payroll-software",
+        "tally-alternative",
+        "vat-software-oman"
+      ],
+      "sections": [
+        {
+          "heading": "One ERP system instead of five tools",
+          "paragraphs": [
+            "Bahraini companies often keep accounts, stock, payroll and sales in separate files. XionERP puts them in one cloud system, so an invoice, a stock movement and a ledger entry are one record. Every plan includes every module."
+          ]
+        },
+        {
+          "heading": "Tax and currency in Bahrain",
+          "paragraphs": [
+            "VAT in Bahrain is 10%. New Bahraini companies start at 10%, each line can be standard-rated, zero-rated or exempt, and the VAT return report totals output and input VAT for the period. Amounts, the ledger and the trial balance work in Bahraini dinar to three decimals, and you can trade in USD or other currencies with exchange differences posted for you. Confirm your filing requirements with the National Bureau for Revenue."
+          ]
+        },
+        {
+          "heading": "Who uses it in Bahrain",
+          "paragraphs": [
+            "Trading, retail and service companies use XionERP in Manama, Muharraq, Riffa and across Bahrain, with stock across showrooms and warehouses, point of sale, field sales, HR and payroll, and WhatsApp invoices, all on one ledger."
+          ]
+        },
+        {
+          "heading": "What a month looks like for a Bahraini business",
+          "steps": [
+            [
+              "Set the company once",
+              "Company Settings holds the name, VAT account number, authorised signatory and Arabic name that every document prints. New Bahraini companies start at 10% VAT."
+            ],
+            [
+              "Invoice with VAT",
+              "Each line carries 10%, zero-rated or exempt. A sale of 54.000 plus 10% VAT comes to 59.400 BHD, shown to three decimals."
+            ],
+            [
+              "Buy from abroad",
+              "Import from a supplier in USD or AED and sell in BHD. Exchange gain and loss post by themselves."
+            ],
+            [
+              "Keep stock right",
+              "Goods received, delivery notes and POS sales move stock in every branch and warehouse."
+            ],
+            [
+              "Pay the team",
+              "A pay run makes the payslips for one month, posts the wages and gives a bank file with each employee's IBAN and net pay."
+            ],
+            [
+              "File the VAT return",
+              "The VAT return report totals output and input VAT for the period straight from your invoices and bills."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -3030,7 +4448,7 @@
         },
         {
           "q": "Is XionERP more expensive?",
-          "a": "Plans are priced per user and include every module. See the pricing page for OMR, QAR, LKR and USD prices."
+          "a": "Plans are priced by the number of users and include every module. See the pricing page for OMR, QAR, LKR and USD prices."
         },
         {
           "q": "How do I try it?",
@@ -3137,7 +4555,7 @@
         },
         {
           "q": "Is VAT software included in the ERP price?",
-          "a": "Yes. Plans are priced per user and every plan includes every module. You can start with a 30-day free trial with no credit card."
+          "a": "Yes. Plans are priced by the number of users and every plan includes every module. You can start with a 30-day free trial with no credit card."
         }
       ],
       "related": [
