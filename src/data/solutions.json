@@ -116,7 +116,10 @@
       "related": [
         "accounting-and-e-invoicing",
         "inventory-and-warehouse-management",
-        "ai-enabled-cloud-erp"
+        "ai-enabled-cloud-erp",
+        "cloud-erp-system",
+        "erp-software",
+        "cloud-erp-solutions"
       ]
     },
     {
@@ -4562,6 +4565,440 @@
         "erp-software-oman",
         "e-invoicing-software",
         "accounting-and-e-invoicing"
+      ]
+    },
+    {
+      "slug": "cloud-erp-solutions",
+      "kind": "module",
+      "title": "Cloud ERP Solutions for the GCC & Sri Lanka | XionERP",
+      "description": "Cloud ERP solutions for finance, stock, sales, HR, production and e-invoicing on one platform, for businesses in Oman, Qatar, the UAE, Saudi Arabia, Bahrain and Sri Lanka.",
+      "eyebrow": "Cloud ERP solutions",
+      "h1": "Cloud ERP solutions for GCC and Sri Lankan businesses",
+      "intro": "Cloud ERP solutions give a growing company one place to run finance, stock, sales, people and production, from a browser, with nothing to install on a server. XionERP offers these solutions as one cloud ERP system for businesses in Oman, Qatar, the UAE, Saudi Arabia, Bahrain, Kuwait and Sri Lanka. Every plan includes every module, so you pick the solutions you need now and switch on the rest later.",
+      "groups": [
+        {
+          "heading": "Finance and tax",
+          "blurb": "Books that follow local tax rules.",
+          "items": [
+            "General ledger, journals and trial balance",
+            "Customer and supplier accounts, receipts and payments",
+            "Bank and cash accounts with bank reconciliation",
+            "VAT on every line, with VAT return and e-invoice files where your country uses them"
+          ]
+        },
+        {
+          "heading": "Stock and supply",
+          "blurb": "Know what you hold and where.",
+          "items": [
+            "Stock by warehouse and branch",
+            "Purchase orders, goods received and supplier bills",
+            "Serial numbers and batches",
+            "Delivery notes and stock transfers"
+          ]
+        },
+        {
+          "heading": "Sales and customers",
+          "blurb": "From first call to cash.",
+          "items": [
+            "Quotations, sales orders and invoices",
+            "CRM with leads and pipeline",
+            "Field sales and van sales on the phone",
+            "POS for shops and showrooms"
+          ]
+        },
+        {
+          "heading": "People",
+          "blurb": "HR and payroll in the same system.",
+          "items": [
+            "Employee records, attendance and leave",
+            "Payroll with statutory contributions switched on by Employment Type",
+            "Bank salary files",
+            "Recruitment from vacancy to onboarding"
+          ]
+        },
+        {
+          "heading": "Production and service",
+          "blurb": "For makers and service companies.",
+          "items": [
+            "Bills of material and costing",
+            "Production orders",
+            "AMC, service and rental contracts"
+          ]
+        },
+        {
+          "heading": "Online and messaging",
+          "blurb": "Sell and talk to customers where they are.",
+          "items": [
+            "WhatsApp messaging",
+            "Webstore for an online shop",
+            "Connect for sales channels",
+            "Optional AI assistant and Claude connector"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What makes a solution a cloud ERP solution",
+          "paragraphs": [
+            "A cloud ERP solution runs on the supplier's servers and you open it in a web browser. There is no server to buy, patch or back up in your office, new users are added in minutes, and everyone works on the same current data whether they are at head office, in a warehouse or on the road. The trade-off to check with any supplier is what is included in the price and what is sold as an add-on."
+          ]
+        },
+        {
+          "heading": "One platform, not a bundle of separate tools",
+          "paragraphs": [
+            "Many companies end up with accounting in one package, stock in a spreadsheet and sales in a chat app. Each hand-off is a place for numbers to disagree. In XionERP the solutions share one set of customers, items and accounts, so an invoice updates stock and the ledger in the same step."
+          ]
+        },
+        {
+          "heading": "How pricing works",
+          "paragraphs": [
+            "Plans are priced by the number of users, and every plan includes every module. That means you are not charged extra to open HR, manufacturing or POS. The AI assistant and Claude connector are optional add-ons, and Webstore and Connect are separate products. Start a 30-day free trial with no credit card and every module open."
+          ]
+        },
+        {
+          "heading": "Cloud ERP solutions by country",
+          "paragraphs": [
+            "The same platform is set up for each market: 5% VAT in the UAE and Oman, 15% in Saudi Arabia, 10% in Bahrain and 18% in Sri Lanka, with no VAT in Qatar at the time of writing. See the country pages for local details on tax, payroll and documents."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What are cloud ERP solutions?",
+          "a": "Cloud ERP solutions are business applications for finance, stock, sales, HR and production that run on the supplier's servers and are used in a web browser, sharing one set of data."
+        },
+        {
+          "q": "Are all modules included in the price?",
+          "a": "Every XionERP plan includes every ERP module, and plans differ by number of users. The AI assistant and Claude connector are optional add-ons, and Webstore and Connect are separate products."
+        },
+        {
+          "q": "Do I need my own server?",
+          "a": "No. XionERP is cloud software that you open in a browser."
+        },
+        {
+          "q": "Can I try it before paying?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        },
+        {
+          "q": "Which countries does XionERP support?",
+          "a": "Oman, Qatar, the UAE, Saudi Arabia, Bahrain, Kuwait, Sri Lanka and the Maldives, each with local tax and currency set-up."
+        }
+      ],
+      "related": [
+        "cloud-erp-system",
+        "erp-solutions",
+        "erp-software",
+        "what-is-an-erp-system",
+        "ai-enabled-cloud-erp",
+        "erp-software-uae"
+      ]
+    },
+    {
+      "slug": "cloud-erp-system",
+      "kind": "module",
+      "title": "Cloud ERP System: How It Works for Your Business | XionERP",
+      "description": "What a cloud ERP system does day to day: order to cash, purchase to pay, stock, payroll and reports in one browser-based system for the GCC and Sri Lanka.",
+      "eyebrow": "Cloud ERP system",
+      "h1": "What a cloud ERP system does, day to day",
+      "intro": "A cloud ERP system is the single system your team opens every morning to quote, sell, buy, receive stock, pay staff and read the numbers. XionERP is a cloud ERP system for trading, retail, distribution and service companies in the GCC and Sri Lanka. This page walks through how a day looks inside one, so you can judge whether it fits how you work.",
+      "groups": [
+        {
+          "heading": "Order to cash",
+          "blurb": "From a customer enquiry to money in the bank.",
+          "items": [
+            "Quotation and sales order",
+            "Delivery note and tax invoice",
+            "Receipt against the invoice",
+            "Customer statement and ageing"
+          ]
+        },
+        {
+          "heading": "Purchase to pay",
+          "blurb": "From a supplier order to a paid bill.",
+          "items": [
+            "Purchase order and goods received",
+            "Supplier bill with VAT",
+            "Payment and bank reconciliation",
+            "Supplier ageing"
+          ]
+        },
+        {
+          "heading": "Stock and warehouses",
+          "blurb": "One count, many places.",
+          "items": [
+            "Stock by warehouse and branch",
+            "Transfers between locations",
+            "Serial numbers and batches",
+            "Reorder visibility"
+          ]
+        },
+        {
+          "heading": "Reports and control",
+          "blurb": "Numbers you can trace.",
+          "items": [
+            "Profit and loss, balance sheet and cash flow",
+            "VAT return",
+            "Permissions by user group, down to the field",
+            "Audit trail of who did what"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The same record, seen by every team",
+          "paragraphs": [
+            "When sales raises an invoice, stock goes down and the ledger is posted in the same step, so the warehouse, the accountant and the manager read one number. That is the core idea of a cloud ERP system: one record, many views."
+          ]
+        },
+        {
+          "heading": "Who does what",
+          "paragraphs": [
+            "Each person gets a login and a user group that decides what they can see and change, down to individual fields. A storekeeper can receive goods without seeing salaries, and a salesperson can raise quotations without touching the ledger."
+          ]
+        },
+        {
+          "heading": "Getting started",
+          "paragraphs": [
+            "Items, customers and accounts can be imported from your spreadsheets, and our team can help set up your company, your tax and your opening balances. Because it runs in the browser, there is nothing to install on your computers. Start a 30-day free trial with no credit card and every module open."
+          ]
+        },
+        {
+          "heading": "Phones, branches and companies",
+          "paragraphs": [
+            "Field sales and van sales run on the phone. Several branches and warehouses sit inside one company, and several companies can sit under one login with group reports."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a cloud ERP system?",
+          "a": "A cloud ERP system is business software, hosted by the supplier, that runs accounting, sales, purchasing, stock, HR and production in one system you use in a web browser."
+        },
+        {
+          "q": "How is a cloud ERP system different from accounting software?",
+          "a": "Accounting software records money. A cloud ERP system also runs the operations behind it, such as stock, purchasing, sales and payroll, and posts them to the ledger automatically."
+        },
+        {
+          "q": "How long does it take to start?",
+          "a": "You can open a trial in minutes. Setting up your company, tax, items and opening balances takes longer, and our team can help."
+        },
+        {
+          "q": "Can staff use it on their phones?",
+          "a": "Yes. Field sales and van sales run on the phone."
+        },
+        {
+          "q": "Can I control who sees what?",
+          "a": "Yes. Permissions are set by user group, down to the field."
+        }
+      ],
+      "related": [
+        "cloud-erp-solutions",
+        "what-is-an-erp-system",
+        "erp-software",
+        "inventory-and-warehouse-management",
+        "accounting-and-e-invoicing"
+      ]
+    },
+    {
+      "slug": "erp-solutions",
+      "kind": "module",
+      "title": "ERP Solutions for Trading, Retail & Manufacturing | XionERP",
+      "description": "ERP solutions by business type: trading and distribution, retail and fashion, IT and electronics, FMCG and manufacturing. One cloud ERP for the GCC and Sri Lanka.",
+      "eyebrow": "ERP solutions",
+      "h1": "ERP solutions for trading, retail, distribution and manufacturing",
+      "intro": "The right ERP solution depends on how your business makes money. A trader needs stock, credit and imports under control, a shop needs fast billing, and a maker needs bills of material and costing. XionERP covers all of these in one cloud ERP system for businesses in the GCC and Sri Lanka, so you start from the part that matters most and add the rest without changing software.",
+      "groups": [
+        {
+          "heading": "Trading and distribution",
+          "blurb": "Buy, store, sell on credit.",
+          "items": [
+            "Quotations, orders, delivery notes and invoices",
+            "Purchasing with multi-currency imports",
+            "Field sales and van sales",
+            "Customer credit and ageing"
+          ]
+        },
+        {
+          "heading": "Retail and fashion",
+          "blurb": "Shops, showrooms and online.",
+          "items": [
+            "POS with loyalty points and gift vouchers",
+            "Stock by branch",
+            "Sizes and colours for fashion items",
+            "Webstore for an online shop"
+          ]
+        },
+        {
+          "heading": "Electronics and IT trading",
+          "blurb": "Track every unit.",
+          "items": [
+            "Serial numbers from supplier to customer",
+            "Purchase and sales by item",
+            "Service and AMC contracts",
+            "Stock by showroom and warehouse"
+          ]
+        },
+        {
+          "heading": "FMCG and manufacturing",
+          "blurb": "Make it, cost it, ship it.",
+          "items": [
+            "Bills of material and recipes",
+            "Production orders and costing",
+            "Batches",
+            "Raw material and finished goods stock"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Start with the problem you feel most",
+          "paragraphs": [
+            "If stock never matches the count, begin with inventory and warehouses. If invoices and VAT take too long, begin with accounting and e-invoicing. If your team lives on WhatsApp, begin with the WhatsApp integration. Every plan includes every module, so nothing needs to be bought later to add the next solution."
+          ]
+        },
+        {
+          "heading": "Solutions by industry",
+          "paragraphs": [
+            "Dedicated pages explain how traders and distributors, retailers and fashion businesses, electronics and IT dealers, and FMCG manufacturers use XionERP, with the screens and reports each one relies on."
+          ]
+        },
+        {
+          "heading": "Solutions by module",
+          "paragraphs": [
+            "Accounting, inventory, sales and CRM, HR and payroll, manufacturing, POS, billing, e-invoicing, payroll and service management each have their own page, and they all run on the same data."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What are ERP solutions?",
+          "a": "ERP solutions are the parts of an ERP system, such as accounting, inventory, sales, HR and manufacturing, grouped around a business need or industry."
+        },
+        {
+          "q": "Which ERP solution suits a trading company?",
+          "a": "Trading companies usually start with sales, purchasing, stock and accounting, and add field sales or van sales when the team grows."
+        },
+        {
+          "q": "Is there an ERP for retail shops?",
+          "a": "Yes. POS, loyalty points, gift vouchers, stock by branch and an optional Webstore are available."
+        },
+        {
+          "q": "Can a manufacturer use XionERP?",
+          "a": "Yes. Bills of material, production orders, costing and batches are included."
+        },
+        {
+          "q": "Do I pay per module?",
+          "a": "No. Every plan includes every module, and plans differ by the number of users."
+        }
+      ],
+      "related": [
+        "erp-for-trading-and-distribution",
+        "erp-for-retail-and-fashion",
+        "erp-for-electronics-and-it-trading",
+        "erp-for-fmcg-manufacturing",
+        "cloud-erp-solutions",
+        "manufacturing-erp"
+      ]
+    },
+    {
+      "slug": "erp-software",
+      "kind": "module",
+      "title": "ERP Software: Features Checklist & How to Choose | XionERP",
+      "description": "ERP software buying guide for the GCC and Sri Lanka: the features to check, questions to ask a supplier, and how to run a trial. XionERP cloud ERP software.",
+      "eyebrow": "ERP software guide",
+      "h1": "ERP software: what to check before you choose",
+      "intro": "ERP software replaces the patchwork of spreadsheets and separate packages a growing company outgrows. This guide gives you a checklist for comparing ERP software, with the questions that matter for businesses in Oman, Qatar, the UAE, Saudi Arabia, Bahrain and Sri Lanka. XionERP is cloud ERP software, and you can test it against this list in a 30-day free trial.",
+      "groups": [
+        {
+          "heading": "Core features",
+          "blurb": "Without these, it is not ERP.",
+          "items": [
+            "General ledger, receivables and payables",
+            "Sales, purchasing and inventory in one system",
+            "Multi-currency and multi-branch",
+            "Reports that trace back to documents"
+          ]
+        },
+        {
+          "heading": "Local fit",
+          "blurb": "Where many imports fall short.",
+          "items": [
+            "VAT rates and returns for your country",
+            "E-invoice file formats your tax authority expects",
+            "Payroll rules and statutory contributions",
+            "Bilingual documents"
+          ]
+        },
+        {
+          "heading": "Running it",
+          "blurb": "What you live with every day.",
+          "items": [
+            "User groups and field-level permissions",
+            "Import from spreadsheets",
+            "Phone access for field teams",
+            "Support and onboarding help"
+          ]
+        },
+        {
+          "heading": "Commercials",
+          "blurb": "Read the small print.",
+          "items": [
+            "What is included in the plan price",
+            "Which modules or add-ons cost extra",
+            "How the price grows with users",
+            "Free trial terms"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Questions to ask any ERP software supplier",
+          "paragraphs": [
+            "Which tax and e-invoicing rules does it support today, and which are planned? Is every module included in the price? Who sets up opening balances? Can I see my own data in a trial? Honest answers to these save more time than a long feature list."
+          ]
+        },
+        {
+          "heading": "What XionERP says plainly",
+          "paragraphs": [
+            "Every plan includes every ERP module and is priced by the number of users. The AI assistant and Claude connector are optional add-ons. Where a country rule is not supported yet, the country page says so."
+          ]
+        },
+        {
+          "heading": "How to run a trial",
+          "paragraphs": [
+            "Import a few real items and customers, raise a quotation, an invoice and a receipt, receive stock against a purchase order, and read the trial balance and VAT return. If those flow without re-keying, the software fits. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is ERP software?",
+          "a": "ERP software keeps accounting, sales, purchasing, stock, HR and production in one place so every team works from the same data."
+        },
+        {
+          "q": "What should I look for in ERP software?",
+          "a": "Check core finance, sales and stock features, local VAT and e-invoicing support, payroll rules, permissions, and what is included in the price."
+        },
+        {
+          "q": "Is cloud ERP software better than on-premise?",
+          "a": "Cloud ERP needs no server in your office and is updated by the supplier. On-premise gives you your own hardware to run. Many small and mid-size companies choose cloud for lower set-up effort."
+        },
+        {
+          "q": "Does XionERP offer a free trial?",
+          "a": "Yes. A 30-day free trial with no credit card."
+        },
+        {
+          "q": "Is XionERP priced per module?",
+          "a": "No. Every plan includes every module and is priced by the number of users."
+        }
+      ],
+      "related": [
+        "cloud-erp-solutions",
+        "cloud-erp-system",
+        "what-is-an-erp-system",
+        "tally-alternative",
+        "odoo-alternative",
+        "zoho-books-alternative"
       ]
     }
   ]

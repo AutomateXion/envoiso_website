@@ -77,6 +77,18 @@ services:
         source: /solutions/what-is-an-erp-system
         destination: /solutions/what-is-an-erp-system/index.html
       - type: rewrite
+        source: /solutions/cloud-erp-solutions
+        destination: /solutions/cloud-erp-solutions/index.html
+      - type: rewrite
+        source: /solutions/cloud-erp-system
+        destination: /solutions/cloud-erp-system/index.html
+      - type: rewrite
+        source: /solutions/erp-solutions
+        destination: /solutions/erp-solutions/index.html
+      - type: rewrite
+        source: /solutions/erp-software
+        destination: /solutions/erp-software/index.html
+      - type: rewrite
         source: /solutions/accounting-and-e-invoicing
         destination: /solutions/accounting-and-e-invoicing/index.html
       - type: rewrite
