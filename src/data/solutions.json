@@ -2833,7 +2833,7 @@
       "description": "Cloud ERP in Sri Lanka: accounting in LKR, 18% VAT, EPF and ETF payroll, inventory, manufacturing, van sales and POS in one ERP system. Built by a team in Sri Lanka.",
       "eyebrow": "ERP software in Sri Lanka",
       "h1": "Cloud ERP software for businesses in Sri Lanka",
-      "intro": "XionERP is built by an engineering team in Sri Lanka and runs manufacturers, distributors and retailers across the island. Accounting works in rupees with multi-currency for imports, and manufacturing, distribution, van sales, POS, HR and payroll all run in the same cloud system, with local support from Colombo.",
+      "intro": "XionERP is a cloud ERP system built by an engineering team in Sri Lanka. Accounting runs in rupees with multi-currency for imports, and sales, purchasing, inventory, manufacturing, van sales, POS, HR and payroll work in the same system, with local support from Colombo. Every plan includes every module.",
       "groups": [
         {
           "heading": "Finance in LKR",
@@ -2848,7 +2848,19 @@
           ]
         },
         {
-          "heading": "ERP for manufacturing and distribution in Sri Lanka",
+          "heading": "Sales, purchasing and stock",
+          "blurb": "From quotation to delivery, and from order to goods receipt.",
+          "items": [
+            "Quotations, orders, delivery notes and invoices",
+            "Purchase orders, goods receipts and landed cost",
+            "Letters of credit for imports",
+            "Stock by shop and warehouse",
+            "Serial numbers and warranty",
+            "Bins, pick lists and cycle counts"
+          ]
+        },
+        {
+          "heading": "Manufacturing and distribution in Sri Lanka",
           "blurb": "From raw material to the shop shelf.",
           "items": [
             "Recipes and multi-level bills of materials",
@@ -2860,14 +2872,15 @@
           ]
         },
         {
-          "heading": "Retail and people",
-          "blurb": "Shops and staff on the same data.",
+          "heading": "Retail, people and customers",
+          "blurb": "Shops, staff and customers on the same data.",
           "items": [
-            "Point of sale",
-            "Inventory across shops and warehouses",
+            "Point of sale and loyalty",
             "Online store connected to stock",
-            "HR, attendance and payroll",
-            "WhatsApp invoices and reminders"
+            "HR, attendance and payroll with EPF and ETF",
+            "CRM, leads and support tickets",
+            "WhatsApp invoices and reminders",
+            "CEO dashboard and group reports"
           ]
         }
       ],
@@ -2890,7 +2903,7 @@
         },
         {
           "q": "How much does XionERP cost in Sri Lanka?",
-          "a": "Plans are priced per user in LKR and every plan includes every module. Start a 30-day free trial with no credit card."
+          "a": "Plans are priced in LKR by the number of users, from a one-user Solo plan up to a fifteen-user Enterprise plan, and every plan includes every module. See the pricing page, or start a 30-day free trial with no credit card."
         },
         {
           "q": "Do you serve businesses outside Colombo?",
@@ -2919,22 +2932,60 @@
         {
           "q": "Is XionERP a good ERP in Sri Lanka for manufacturers and distributors?",
           "a": "XionERP is built by an engineering team in Sri Lanka and covers recipes, work orders, batch numbers, van sales and distributor price claims in the same cloud system as the accounts, with every module in every plan."
+        },
+        {
+          "q": "Can XionERP replace Excel and separate accounting packages?",
+          "a": "Yes. Accounts, stock, sales, purchasing, payroll and more run in one system, and items, customers and accounts can be imported so you do not start from zero."
+        },
+        {
+          "q": "Is there a mobile app for Sri Lanka?",
+          "a": "Yes. A phone app covers field sales, warehouse scanning and HR, and the full system works from a phone browser. Van sales teams use it on the road."
+        },
+        {
+          "q": "Can I run several branches or companies?",
+          "a": "Yes. Several shops and warehouses share one stock, and several companies can sit under one login with group reports across them."
+        },
+        {
+          "q": "Does XionERP track serial numbers and warranty?",
+          "a": "Yes. Serial numbers are traced from supplier to customer, and warranty returns and supplier claims are handled in the same system."
+        },
+        {
+          "q": "Does XionERP include point of sale for Sri Lankan shops?",
+          "a": "Yes. Tills, bills, loyalty points, gift vouchers and a day report are included, and sales post to stock and the ledger."
+        },
+        {
+          "q": "How do I start with XionERP in Sri Lanka?",
+          "a": "Start a free 30-day trial at xionerp.com with no credit card, or call +94 761 949294 or message us on WhatsApp, and we will help set up your company."
         }
       ],
       "related": [
-        "manufacturing-erp",
-        "field-sales-and-crm",
-        "hr-payroll-and-recruitment",
-        "accounting-and-e-invoicing",
+        "accounting-software-sri-lanka",
+        "manufacturing-erp-sri-lanka",
+        "distribution-software-sri-lanka",
         "payroll-software",
+        "pos-system",
+        "tally-alternative",
         "erp-software-maldives"
       ],
       "sections": [
+        {
+          "heading": "One ERP system instead of five tools",
+          "paragraphs": [
+            "Many Sri Lankan businesses run accounts in one package, stock in a spreadsheet, payroll in another file and sales on paper or WhatsApp. XionERP puts them in one cloud system, so an invoice, a stock movement and a ledger entry are the same record rather than three copies that must be matched at month end.",
+            "The modules are accounting and banking, sales and CRM, purchasing and imports, inventory and warehouse, manufacturing, point of sale, field and van sales, HR and payroll, service and rental, projects and assets, an online store, and WhatsApp and social media. You switch on what you need, and every plan includes all of them."
+          ]
+        },
         {
           "heading": "Tax and payroll in Sri Lanka",
           "paragraphs": [
             "VAT in Sri Lanka has been 18% since January 2024. New Sri Lankan companies in XionERP start at 18%, each line can be standard-rated, zero-rated or exempt, and the VAT report totals output and input VAT for the period.",
             "Payroll comes with Sri Lankan components: the employee's EPF contribution of 8% is set up as a deduction for Sri Lankan staff, and ETF and other statutory items can be added. Gratuity follows Sri Lanka's five-year minimum rule. Statutory rates change, so confirm current EPF and ETF rates with the authorities and update them in Payroll Components."
+          ]
+        },
+        {
+          "heading": "Who uses it in Sri Lanka",
+          "paragraphs": [
+            "XionERP fits manufacturers that need recipes, work orders and batch numbers, distributors that run vans and a dealer network, retailers and fashion businesses with several shops, electronics and IT traders that track serial numbers and warranty, and service companies that run AMC contracts and technician jobs. Head office and branches see the same stock and the same ledger, and the owner sees the figures on the CEO dashboard from a phone."
           ]
         },
         {
@@ -2964,6 +3015,364 @@
               "Run payroll",
               "A pay run makes the payslips for the month, takes the EPF deduction, posts the wages and gives a bank file."
             ]
+          ]
+        },
+        {
+          "heading": "Starting with XionERP",
+          "paragraphs": [
+            "Start a 30-day free trial with no credit card and every module open. Items, customers and accounts can be imported, permissions are set by user group down to the field, and our team in Sri Lanka can help set up your company, your tax and your opening balances."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "accounting-software-sri-lanka",
+      "kind": "country",
+      "title": "Accounting Software in Sri Lanka | LKR, VAT, Cheques | XionERP",
+      "description": "Cloud accounting software for Sri Lanka: books in LKR, 18% VAT, post-dated cheques, bank reconciliation and financial statements, in the same system as stock and sales.",
+      "eyebrow": "Accounting software in Sri Lanka",
+      "h1": "Cloud accounting software for Sri Lankan businesses",
+      "intro": "XionERP keeps your books in Sri Lankan rupees, with VAT, cheques and post-dated cheques, bank reconciliation, multi-currency for imports and the financial statements, in the same cloud system as sales, stock and payroll. Every invoice and bill posts to the ledger as it is made.",
+      "groups": [
+        {
+          "heading": "Books in LKR",
+          "blurb": "The ledger every other module posts to.",
+          "items": [
+            "Chart of accounts and general ledger",
+            "Journal, payment and contra vouchers",
+            "Financial years and opening balances",
+            "Several companies under one login"
+          ]
+        },
+        {
+          "heading": "Tax and currency",
+          "blurb": "Rupees at home, other currencies for imports.",
+          "items": [
+            "VAT on sales and purchases at 18%",
+            "Standard-rated, zero-rated and exempt lines",
+            "Multi-currency with exchange rates",
+            "Exchange gain and loss posted for you"
+          ]
+        },
+        {
+          "heading": "Banks and cheques",
+          "blurb": "The Sri Lankan way of getting paid.",
+          "items": [
+            "Received and issued cheques",
+            "Post-dated cheques tracked until they clear, bounce or pass on",
+            "Bank reconciliation with statement setup",
+            "Card and payment reconciliation"
+          ]
+        },
+        {
+          "heading": "Statements and checks",
+          "blurb": "Figures that match the screens.",
+          "items": [
+            "Trial balance and profit and loss",
+            "Balance sheet and cash flow",
+            "Day book and daily closing report",
+            "Accounting Health and Missing Entries checks"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP accounting software for Sri Lanka?",
+          "a": "Yes. Books are kept in LKR, VAT is built in at 18%, cheques and post-dated cheques are tracked, and the accounts sit in the same system as sales, stock and payroll."
+        },
+        {
+          "q": "Does it handle post-dated cheques?",
+          "a": "Yes. Received and issued cheques, including post-dated ones, are tracked until they clear, bounce or are passed on."
+        },
+        {
+          "q": "Can I keep books in rupees and trade in dollars?",
+          "a": "Yes. You can buy and sell in USD or other currencies, and exchange differences post automatically."
+        },
+        {
+          "q": "Can it do bank reconciliation?",
+          "a": "Yes. Bank and card reconciliation are included, with statement setup and settlement rules."
+        },
+        {
+          "q": "Can I run more than one company?",
+          "a": "Yes. Several companies can sit under one login, with group reports across them."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "Plans are priced in LKR by the number of users, and every plan includes every module. Start a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "erp-software-sri-lanka",
+        "accounting-and-e-invoicing",
+        "payroll-software",
+        "tally-alternative"
+      ],
+      "sections": [
+        {
+          "heading": "Accounts that do not need re-keying",
+          "paragraphs": [
+            "A sales invoice, a supplier bill, a receipt and a stock movement all post to the ledger when they are saved, so the trial balance is always the sum of what your team has done. There is no month-end job of copying figures from a sales package into an accounts package.",
+            "The ledger is kept in rupees. Buy from a supplier in USD and the bill, the payment and the exchange gain or loss all post by themselves."
+          ]
+        },
+        {
+          "heading": "VAT and cheques",
+          "paragraphs": [
+            "VAT in Sri Lanka has been 18% since January 2024. New Sri Lankan companies start at 18%, each line can be standard-rated, zero-rated or exempt, and the VAT report totals output and input VAT for the period. Confirm your own filing requirements with your tax adviser.",
+            "Cheques, including post-dated ones, are tracked from receipt until they clear, bounce or are passed on to a supplier, so you can see what is due to come in and what is committed to go out."
+          ]
+        },
+        {
+          "heading": "A month on XionERP accounting",
+          "steps": [
+            [
+              "Record the day",
+              "Invoices, bills, receipts and payments post as the team works."
+            ],
+            [
+              "Match the bank",
+              "Reconcile the bank and card accounts against the statements."
+            ],
+            [
+              "Check the books",
+              "Accounting Health and Missing Entries point out anything unposted."
+            ],
+            [
+              "Read the statements",
+              "Trial balance, profit and loss, balance sheet and cash flow are ready without exports."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "manufacturing-erp-sri-lanka",
+      "kind": "country",
+      "title": "Manufacturing ERP in Sri Lanka | BOM, Costing, Batches | XionERP",
+      "description": "Cloud manufacturing ERP for Sri Lanka: recipes and multi-level BOMs, production orders, batch numbers and costing on the same stock and ledger, in LKR.",
+      "eyebrow": "Manufacturing ERP in Sri Lanka",
+      "h1": "Manufacturing ERP for Sri Lankan factories",
+      "intro": "XionERP takes a Sri Lankan manufacturer from recipe to finished goods: multi-level bills of materials, production plans and orders, batch numbers, wastage and costing, flowing straight into the same stock and ledger as sales, purchasing and payroll.",
+      "groups": [
+        {
+          "heading": "Plan",
+          "blurb": "What to make and what it needs.",
+          "items": [
+            "Recipes and multi-level bills of materials",
+            "Production plan",
+            "Production orders with materials worked out",
+            "Batch numbers end to end"
+          ]
+        },
+        {
+          "heading": "Make",
+          "blurb": "The factory floor.",
+          "items": [
+            "Shop floor and hourly production",
+            "Line quality checks",
+            "Cut orders and sewing floor for garments",
+            "Piece work and monthly pay for home workers"
+          ]
+        },
+        {
+          "heading": "Outside work",
+          "blurb": "When others make part of it.",
+          "items": [
+            "Outside workers and subcontract",
+            "Wastage tracked against the recipe",
+            "Materials issued and finished goods received",
+            "Stock by store and warehouse"
+          ]
+        },
+        {
+          "heading": "Cost and sell",
+          "blurb": "Know what each batch cost.",
+          "items": [
+            "Costing for each production order",
+            "Sales and van sales from the same stock",
+            "Purchasing and landed cost for imported material",
+            "Production reports"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP support manufacturing in Sri Lanka?",
+          "a": "Yes. It covers multi-level BOMs, production orders, batch numbers, wastage, outside workers and production costing in the same cloud system as the accounts."
+        },
+        {
+          "q": "Can it handle garment production?",
+          "a": "Yes. Cut orders, a sewing floor with a QR coupon for each operation, piece work and subcontract are included."
+        },
+        {
+          "q": "Are batch numbers tracked?",
+          "a": "Yes. Batch numbers run from material to finished goods."
+        },
+        {
+          "q": "Does it cost production?",
+          "a": "Yes. Each production order is costed for material, labour and overhead."
+        },
+        {
+          "q": "Is manufacturing an add-on?",
+          "a": "No. Every plan includes every module."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. Start a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "erp-software-sri-lanka",
+        "manufacturing-erp",
+        "inventory-and-warehouse-management",
+        "erp-for-fmcg-manufacturing"
+      ],
+      "sections": [
+        {
+          "heading": "From recipe to finished goods",
+          "steps": [
+            [
+              "Write the bill of materials",
+              "The recipe lists the stages, the materials each stage uses, labour and overheads, and expected wastage."
+            ],
+            [
+              "Raise a production order",
+              "Materials needed are worked out from the recipe and the quantity."
+            ],
+            [
+              "Issue materials and run the stages",
+              "Materials move to the factory floor and each stage is recorded."
+            ],
+            [
+              "Receive finished goods",
+              "Stock and cost post together, with a batch number on the goods."
+            ],
+            [
+              "Sell",
+              "The same stock is sold through invoices, shops or vans."
+            ]
+          ]
+        },
+        {
+          "heading": "Garments, home workers and subcontract",
+          "paragraphs": [
+            "For garment makers XionERP covers cut orders and a sewing floor where a QR coupon scanned for each operation records the work on every bundle, and piece work with monthly pay for home workers. Outside workers and subcontract are handled in the same system, so what leaves the factory and what comes back is counted."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "distribution-software-sri-lanka",
+      "kind": "country",
+      "title": "Distribution & Van Sales Software in Sri Lanka | XionERP",
+      "description": "Cloud distribution ERP for Sri Lanka: van sales, field sales, distributor network, price claims, collections and warehouse in one system, with live stock.",
+      "eyebrow": "Distribution software in Sri Lanka",
+      "h1": "Distribution and van sales software for Sri Lanka",
+      "intro": "XionERP runs a Sri Lankan distributor from the warehouse to the van to the shop: van sales with daily settlement, field sales on the phone with live stock, a distributor network with price claims, collections and a warehouse that picks and counts by bin.",
+      "groups": [
+        {
+          "heading": "Van and field sales",
+          "blurb": "Sell where the customer is.",
+          "items": [
+            "Orders, bills and collections on the phone",
+            "Live stock and last price at the customer",
+            "Load, unload and settle each van every day",
+            "Visits, targets and customer snapshot"
+          ]
+        },
+        {
+          "heading": "Distributor network",
+          "blurb": "Dealers, prices and claims.",
+          "items": [
+            "Distributor network",
+            "Price claims",
+            "Sales targets by person and team",
+            "Customer commission"
+          ]
+        },
+        {
+          "heading": "Warehouse",
+          "blurb": "Pick it right the first time.",
+          "items": [
+            "Bins, pick lists and pick waves",
+            "Cycle counts and stock holds",
+            "Transfers with stock in transit",
+            "Drivers and rounds on one Warehouse Board"
+          ]
+        },
+        {
+          "heading": "Money",
+          "blurb": "Get paid and see it.",
+          "items": [
+            "Record collections and chase overdue",
+            "Cheques and post-dated cheques",
+            "Customer statements",
+            "CEO dashboard and analytics"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can XionERP run van sales in Sri Lanka?",
+          "a": "Yes. Vans are loaded, sell on the road and are settled at the end of the day."
+        },
+        {
+          "q": "Is there a field sales app?",
+          "a": "Yes. A phone app covers visits, orders, bills and collections with live stock."
+        },
+        {
+          "q": "Does it manage a distributor network?",
+          "a": "Yes. Distributor networks and price claims are included."
+        },
+        {
+          "q": "Does it track cheques?",
+          "a": "Yes. Received cheques and post-dated cheques are tracked until they clear."
+        },
+        {
+          "q": "Does it include a warehouse module?",
+          "a": "Yes. Bins, pick lists, pick waves, cycle counts and a Warehouse Board for drivers and rounds are included."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. Start a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "erp-software-sri-lanka",
+        "van-sales-software",
+        "field-sales-and-crm",
+        "erp-for-trading-and-distribution"
+      ],
+      "sections": [
+        {
+          "heading": "A day for a distributor",
+          "steps": [
+            [
+              "Load the van",
+              "Stock moves from the warehouse to the van."
+            ],
+            [
+              "Sell on the road",
+              "Orders and bills are made on the phone with live stock and the customer's last price."
+            ],
+            [
+              "Collect",
+              "Cash and cheques are recorded at the customer."
+            ],
+            [
+              "Settle the day",
+              "Cash and stock are settled when the van returns."
+            ],
+            [
+              "See the numbers",
+              "Targets, collections and stock show on the dashboard the same day."
+            ]
+          ]
+        },
+        {
+          "heading": "Dealers and claims",
+          "paragraphs": [
+            "A distributor network with price claims runs in the same system as the accounts, so what a dealer is owed, and what you claim back, is recorded where the invoices are."
           ]
         }
       ]

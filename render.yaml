@@ -119,6 +119,15 @@ services:
         source: /solutions/erp-software-sri-lanka
         destination: /solutions/erp-software-sri-lanka/index.html
       - type: rewrite
+        source: /solutions/accounting-software-sri-lanka
+        destination: /solutions/accounting-software-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/manufacturing-erp-sri-lanka
+        destination: /solutions/manufacturing-erp-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/distribution-software-sri-lanka
+        destination: /solutions/distribution-software-sri-lanka/index.html
+      - type: rewrite
         source: /solutions/pos-system
         destination: /solutions/pos-system/index.html
       - type: rewrite
