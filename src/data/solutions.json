@@ -1259,11 +1259,11 @@
     {
       "slug": "e-invoicing-software",
       "kind": "module",
-      "title": "E-Invoicing Software for Oman & GCC | XionERP",
-      "description": "E-invoicing software ready for Oman's e-invoicing mandate: UBL 2.1 e-invoices on Peppol BIS 3.0 and PINT-OM, produced from the invoices you already raise.",
+      "title": "E-Invoicing Software for Oman | UBL 2.1 e-Invoice Files | XionERP",
+      "description": "E-invoicing software for Oman: UBL 2.1 e-invoice files on Peppol BIS 3.0 and PINT-OM, produced from the invoices you already raise. Sending to your provider is not built yet.",
       "eyebrow": "E-invoicing software",
-      "h1": "E-invoicing software ready for Oman's e-invoicing mandate",
-      "intro": "Oman's e-invoicing programme requires VAT-registered businesses to issue structured e-invoices instead of paper or PDF. XionERP produces them from the invoices you already raise, in UBL 2.1 format aligned with Peppol BIS 3.0 and the Omani PINT-OM specification.",
+      "h1": "E-invoicing software for Oman's e-invoicing programme",
+      "intro": "Oman's e-invoicing programme requires VAT-registered businesses to issue structured e-invoices instead of paper or PDF. XionERP produces them from the invoices you already raise, in UBL 2.1 format aligned with Peppol BIS 3.0 and the Omani PINT-OM specification. Sending the file to your Accredited Service Provider is not built yet, so you submit through your provider's own channel.",
       "groups": [
         {
           "heading": "Format",
@@ -1287,10 +1287,10 @@
           ]
         },
         {
-          "heading": "Ready for the next phases",
+          "heading": "Where we stand",
           "blurb": "Built for the rollout.",
           "items": [
-            "Phase dates explained in our e-invoicing guide",
+            "Sending to your Accredited Service Provider is not built yet",
             "Ready to adapt as UAE and Qatar publish their rules",
             "Same ledger for sales, purchases and VAT return"
           ]
@@ -1308,6 +1308,10 @@
         {
           "q": "Which format does XionERP use?",
           "a": "UBL 2.1, aligned with Peppol BIS 3.0 and the Omani PINT-OM specification."
+        },
+        {
+          "q": "Can XionERP send e-invoices to the Oman Tax Authority?",
+          "a": "Not yet. XionERP makes the e-invoice file and you can view and download it, but sending it to your Accredited Service Provider is not built yet, so each invoice stays Pending. Submit through your provider's own channel and talk to us about timing."
         },
         {
           "q": "Do I need a separate e-invoicing system?",
@@ -4346,7 +4350,7 @@
         },
         {
           "q": "Does XionERP support e-invoicing?",
-          "a": "Yes. XionERP produces UBL 2.1 e-invoices aligned with Peppol BIS 3.0 and Oman's PINT-OM."
+          "a": "Partly. XionERP produces UBL 2.1 e-invoice files aligned with Peppol BIS 3.0 and Oman's PINT-OM, but sending them to an Accredited Service Provider is not built yet."
         },
         {
           "q": "How do I try it?",
