@@ -4501,11 +4501,11 @@
     {
       "slug": "vat-software-oman",
       "kind": "module",
-      "title": "VAT Software in Oman | 5% VAT Returns & E-Invoicing | XionERP",
-      "description": "VAT software for Oman: 5% VAT on sales and purchases, a VAT return report from your invoices, VAT number on every tax invoice and e-invoicing.",
+      "title": "VAT Software in Oman | 5% VAT Returns & E-Invoice Files | XionERP",
+      "description": "VAT software for Oman: 5% VAT on sales and purchases, a VAT return report from your invoices, your VAT number on every tax invoice and UBL 2.1 e-invoice files.",
       "eyebrow": "VAT software in Oman",
       "h1": "VAT software for businesses in Oman",
-      "intro": "XionERP applies 5% VAT as you raise sales invoices and enter purchase bills, so the VAT return comes straight from the ledger instead of a spreadsheet. Every tax invoice carries your VAT number, and structured e-invoices for the Oman Tax Authority's e-invoicing programme are produced from the same invoice.",
+      "intro": "XionERP applies 5% VAT as you raise sales invoices and enter purchase bills, so the VAT return comes straight from the ledger instead of a spreadsheet. Every tax invoice carries your VAT number, and a structured e-invoice file for Oman's e-invoicing scheme is produced from the same invoice.",
       "groups": [
         {
           "heading": "VAT as you work",
@@ -4529,13 +4529,13 @@
           ]
         },
         {
-          "heading": "e-invoicing",
-          "blurb": "Built for Oman's e-invoicing programme.",
+          "heading": "E-invoicing",
+          "blurb": "Honest scope.",
           "items": [
-            "UBL 2.1 structured e-invoices",
-            "Peppol BIS 3.0 alignment and the Omani PINT-OM specification",
-            "E-invoice produced from the normal sales invoice",
-            "Status of each e-invoice"
+            "UBL 2.1 XML e-invoice files, Peppol BIS 3.0",
+            "Made from the normal sales invoice, viewed and downloaded per invoice",
+            "Your Accredited Service Provider details held in one place",
+            "Sending to the provider is not built yet, so each invoice stays Pending"
           ]
         }
       ],
@@ -4546,7 +4546,7 @@
         },
         {
           "q": "Is this VAT software ready for Oman e-invoicing?",
-          "a": "Yes. XionERP produces structured e-invoices in UBL 2.1 format aligned with Peppol BIS 3.0 and the Omani PINT-OM specification, from the invoice you already raise."
+          "a": "Partly. XionERP makes the e-invoice file (UBL 2.1 XML, Peppol BIS 3.0) from the invoice you already raise, and you can view and download it. Sending the file to your Accredited Service Provider is not built yet, so invoices stay Pending and you submit through your provider's own channel."
         },
         {
           "q": "Does the VAT number appear on every invoice?",
@@ -4565,6 +4565,14 @@
         "erp-software-oman",
         "e-invoicing-software",
         "accounting-and-e-invoicing"
+      ],
+      "sections": [
+        {
+          "heading": "E-invoicing in Oman: where we stand",
+          "paragraphs": [
+            "Oman's e-invoicing scheme passes each invoice to the Oman Tax Authority through an Accredited Service Provider. In XionERP the E-Invoice button on the Sales Invoices list makes the standard file for that invoice and adds it to the e-invoice list, where you can view or download it and record your provider's details. Submit checks the file is complete, but sending it to the provider is not built yet, so talk to us about timing and check the dates that apply to you with the Oman Tax Authority."
+          ]
+        }
       ]
     },
     {
