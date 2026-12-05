@@ -4532,7 +4532,7 @@
           "heading": "E-invoicing",
           "blurb": "Honest scope.",
           "items": [
-            "UBL 2.1 XML e-invoice files, Peppol BIS 3.0",
+            "UBL 2.1 XML e-invoice files on Peppol BIS 3.0, aligned with the Omani PINT-OM specification",
             "Made from the normal sales invoice, viewed and downloaded per invoice",
             "Your Accredited Service Provider details held in one place",
             "Sending to the provider is not built yet, so each invoice stays Pending"
@@ -4546,7 +4546,7 @@
         },
         {
           "q": "Is this VAT software ready for Oman e-invoicing?",
-          "a": "Partly. XionERP makes the e-invoice file (UBL 2.1 XML, Peppol BIS 3.0) from the invoice you already raise, and you can view and download it. Sending the file to your Accredited Service Provider is not built yet, so invoices stay Pending and you submit through your provider's own channel."
+          "a": "Partly. XionERP makes the e-invoice file (UBL 2.1 XML, Peppol BIS 3.0, aligned with the Omani PINT-OM specification) from the invoice you already raise, and you can view and download it. Sending the file to your Accredited Service Provider is not built yet, so invoices stay Pending and you submit through your provider's own channel."
         },
         {
           "q": "Does the VAT number appear on every invoice?",
