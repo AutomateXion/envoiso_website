@@ -2385,6 +2385,7 @@
         }
       ],
       "related": [
+        "cloud-erp-qatar",
         "inventory-and-warehouse-management",
         "field-sales-and-crm",
         "accounting-and-e-invoicing",
@@ -2444,6 +2445,106 @@
           "heading": "Why the channel accounts matter",
           "paragraphs": [
             "A sale taken through a delivery app is not cash. Recording it against its own account keeps the amount visibly owed until the payout arrives, and the commission lands as an expense instead of disappearing into a lower deposit."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cloud-erp-qatar",
+      "kind": "country",
+      "title": "Cloud ERP in Qatar | QAR Accounting, Stock, WPS Payroll | XionERP",
+      "description": "Cloud ERP for Qatar: accounts in Qatari riyal, stock across showrooms and warehouses, POS, field sales, service contracts, HR and WPS payroll, used from a browser or phone. 30-day free trial.",
+      "eyebrow": "Cloud ERP in Qatar",
+      "h1": "Cloud ERP for businesses in Qatar",
+      "intro": "XionERP is cloud ERP software for trading, retail and service companies in Qatar. There is nothing to install: your team uses it from a browser or phone, with accounts in Qatari riyal and stock, sales, service and HR on the same data.",
+      "groups": [
+        {
+          "heading": "Why cloud",
+          "blurb": "One system, any device.",
+          "items": [
+            "Use it from a browser or phone, in Doha or anywhere in Qatar",
+            "Showrooms, warehouses and head office on one stock",
+            "Several branches and legal entities, each with its own trial balance",
+            "Every plan includes every module"
+          ]
+        },
+        {
+          "heading": "Finance in QAR",
+          "blurb": "Accounts every module posts to.",
+          "items": [
+            "Books in Qatari riyal with multi-currency for imports",
+            "Supplier payments in USD, AED and other currencies",
+            "Post-dated cheques and bounced cheques",
+            "Profit and loss, balance sheet, cash flow"
+          ]
+        },
+        {
+          "heading": "Qatar day to day",
+          "blurb": "How Qatari businesses actually work.",
+          "items": [
+            "Bank reconciliation from QNB, Commercial Bank of Qatar and Masraf Al Rayan PDF statements",
+            "Delivery apps and gateways reconciled against what they paid",
+            "Payroll with a bank (WPS) file",
+            "WhatsApp invoices and reminders"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is cloud ERP?",
+          "a": "ERP software that runs online instead of on a server in your office. Accounts, stock, sales, service and HR share one set of data, and your team opens it from a browser or phone."
+        },
+        {
+          "q": "Is XionERP a cloud ERP for Qatar?",
+          "a": "Yes. XionERP is cloud ERP software for trading, retail and service companies in Qatar, with accounts in Qatari riyal and stock, sales, service and HR on the same data."
+        },
+        {
+          "q": "Does it work in Qatari riyal?",
+          "a": "Yes. Your books can be kept in QAR, and you can buy and sell in USD, AED, OMR or other currencies with exchange gains and losses posted automatically."
+        },
+        {
+          "q": "Does Qatar have VAT in XionERP?",
+          "a": "Qatar has no VAT in force and no start date has been announced, so new Qatari companies start with no VAT rate. If it changes, set the rate in Company Settings. Confirm current rules with the General Tax Authority."
+        },
+        {
+          "q": "Can it run payroll with a WPS file in Qatar?",
+          "a": "A pay run makes the payslips for one month and one country, posts the wages to the books and gives you a bank (WPS) file."
+        },
+        {
+          "q": "Can I run several branches or warehouses?",
+          "a": "Yes. XionERP supports several branches, warehouses and legal entities, each with its own trial balance, profit and loss and balance sheet."
+        },
+        {
+          "q": "How do I try it?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users in QAR."
+        }
+      ],
+      "related": [
+        "erp-software-qatar",
+        "cloud-erp-solutions",
+        "cloud-erp-system",
+        "accounting-and-e-invoicing",
+        "inventory-and-warehouse-management",
+        "payroll-software",
+        "pos-system"
+      ],
+      "sections": [
+        {
+          "heading": "What you get from cloud ERP in Qatar",
+          "paragraphs": [
+            "Many Qatari trading and service companies run accounts, stock, payroll and sales in separate files. A cloud ERP puts them in one system, so an invoice, a stock movement and a ledger entry are the same record, and managers see the same figures from the showroom, the warehouse or their phone."
+          ]
+        },
+        {
+          "heading": "Tax in Qatar",
+          "paragraphs": [
+            "Qatar has no VAT in force and no start date has been announced, so new Qatari companies start with no VAT rate. If VAT or another tax is introduced, set the rate in Company Settings and each line can be standard-rated, zero-rated or exempt."
+          ]
+        },
+        {
+          "heading": "Getting paid and paying staff",
+          "paragraphs": [
+            "Money taken through delivery apps and gateways is owed to you until the channel pays, so XionERP keeps it in its own account and reconciles it against the payout, with the commission posted as an expense. A pay run produces the bank (WPS) file with each employee's IBAN and net pay."
           ]
         }
       ]
@@ -4697,6 +4798,7 @@
         }
       ],
       "related": [
+        "cloud-erp-qatar",
         "cloud-erp-system",
         "erp-solutions",
         "erp-software",
@@ -4804,6 +4906,7 @@
         }
       ],
       "related": [
+        "cloud-erp-qatar",
         "cloud-erp-solutions",
         "what-is-an-erp-system",
         "erp-software",
