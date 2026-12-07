@@ -34,7 +34,7 @@ export const PARTNER_STAGES: Course[] = [
       {
         id: 'plans', title: 'Plans, seats and the free trial', minutes: 5,
         blocks: [
-          { t: 'p', text: 'Plans differ by the number of users, not by what the customer may use. There are five: Solo (1 user), Team (3), Business (5), Growth (10) and Enterprise (15). Each is billed monthly or annually; annual saves about 20% compared with paying monthly. Current prices, in US dollars, Omani rials, Sri Lankan rupees and Qatari riyals, are on xionerp.com/pricing.' },
+          { t: 'p', text: 'Plans differ by the number of users, not by what the customer may use. There are five: Solo (1 user), Team (3), Business (5), Growth (10) and Enterprise (15). Each is billed monthly or annually; annual costs less than monthly compared with paying monthly. Current prices, in US dollars, Omani rials, Sri Lankan rupees and Qatari riyals, are on xionerp.com/pricing.' },
           { t: 'path', text: 'xionerp.com/pricing' },
           { t: 'p', text: 'Every company starts with a 30-day free trial, with no credit card. Reminders go out as the end comes near. When the trial ends without a plan, the workspace pauses and the data is kept until they subscribe.' },
           { t: 'ul', items: [
@@ -43,7 +43,7 @@ export const PARTNER_STAGES: Course[] = [
           ] },
           { t: 'tip', text: 'Never quote a price from memory. Open the pricing page with the customer, in their currency, so the figure is today\'s.' },
         ],
-        remember: ['Five plans by number of users; annual saves about 20%.', '30-day trial, no card; the workspace pauses, data kept, if no plan follows.'],
+        remember: ['Five plans by number of users; annual costs less than monthly.', '30-day trial, no card; the workspace pauses, data kept, if no plan follows.'],
       },
       {
         id: 'discovery', title: 'The discovery call', minutes: 5,
