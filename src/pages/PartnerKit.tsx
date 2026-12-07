@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { renderStamp, loadImage, type KitDisplay, type KitMeta } from '../lib/partnerStamp';
+import PartnerBusiness from '../components/PartnerBusiness';
 
 const API = 'https://cloud.xionerp.com/api/v1/public/partner-kit';
 const SESSION_KEY = 'xion_partner_session';
@@ -200,11 +201,13 @@ export default function PartnerKit() {
         <span className="eb-pill eyebrow"><span className="dot" />Partner kit · {view.partnerCode}</span>
         <button type="button" className="btn btn-ghost" style={{ float: 'right' }} onClick={signOut}>Sign out</button>
         <h1 className="page-h">Welcome, {form.companyName}</h1>
-        <p className="page-sub">Everything you need to introduce XionERP in {view.country}, with your own logo and contact details on it. Add them once, then download each piece ready to share.</p>
+        <p className="page-sub">Your customers, renewals and commission, and everything you need to introduce XionERP in {view.country} with your own logo and contact details on it.</p>
       </div></section>
 
+      <PartnerBusiness session={session} partnerType={view.partnerType} onSignedOut={() => { writeSession(''); setSession(''); setView(null); setScreen('signin'); }} />
+
       <section className="sol-sec"><div className="wrap" style={{ maxWidth: 960 }}>
-        <div className="sec-head"><div className="sec-eyebrow">Step 1</div><h2 className="sec-h">Your logo and contact details</h2></div>
+        <div className="sec-head"><div className="sec-eyebrow">Your media kit · step 1</div><h2 className="sec-h">Your logo and contact details</h2></div>
         <div className="fw-card" style={{ display: 'grid', gap: 20 }}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 14 }}>
             {FIELDS.map(([k, label, ph]) => (
@@ -228,7 +231,7 @@ export default function PartnerKit() {
       </div></section>
 
       <section className="sol-sec"><div className="wrap" style={{ maxWidth: 960 }}>
-        <div className="sec-head"><div className="sec-eyebrow">Step 2</div><h2 className="sec-h">Download your branded materials</h2>
+        <div className="sec-head"><div className="sec-eyebrow">Your media kit · step 2</div><h2 className="sec-h">Download your branded materials</h2>
           <p className="sec-sub">Each file is made in your browser with the details above. Save your details first if you changed them.</p></div>
         {groups.map(([g, list]) => (
           <div key={g} style={{ marginBottom: 22 }}>
