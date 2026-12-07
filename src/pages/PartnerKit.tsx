@@ -7,7 +7,7 @@ const API = 'https://cloud.xionerp.com/api/v1/public/partner-kit';
 const SESSION_KEY = 'xion_partner_session';
 const readSession = () => { try { return sessionStorage.getItem(SESSION_KEY) || ''; } catch { return ''; } };
 const writeSession = (v: string) => { try { v ? sessionStorage.setItem(SESSION_KEY, v) : sessionStorage.removeItem(SESSION_KEY); } catch { /* the page still works until it is closed */ } };
-type Screen = 'loading' | 'create' | 'signin' | 'forgot' | 'forgot-sent' | 'reset' | 'kit' | 'bad' | 'error';
+type Screen = 'loading' | 'create' | 'signin' | 'forgot' | 'forgot-sent' | 'reset' | 'kit' | 'bad' | 'error' | 'sign';
 
 /** One call to the portal. A plain error message comes back for the person to read. */
 async function call(path: string, opts: { method?: string; body?: unknown; session?: string } = {}) {
@@ -116,11 +116,11 @@ export default function PartnerKit() {
         if (resetSecret) { setScreen('reset'); return; }
         if (invite) {
           try { const i = await (await call(`invite/${invite}`)).json(); setInvitee(i); setScreen(i.state === 'create' ? 'create' : 'signin'); }
-          catch (e: any) { setScreen(e.status === 404 ? 'bad' : 'error'); }
+          catch (e: any) { setScreen(e.status === 404 ? 'bad' : e.status === 403 ? 'sign' : 'error'); }
           return;
         }
         if (session) {
-          try { await enter(session); return; } catch (e: any) { if (e.status !== 401) throw e; writeSession(''); setSession(''); }
+          try { await enter(session); return; } catch (e: any) { if (e.status === 403) { setScreen('sign'); return; } if (e.status !== 401) throw e; writeSession(''); setSession(''); }
         }
         setScreen('signin');
       } catch { setScreen('error'); }
@@ -187,6 +187,13 @@ export default function PartnerKit() {
 
   if (screen === 'loading') return <section className="sol-sec"><div className="wrap"><p>Opening your partner kit…</p></div></section>;
   if (screen === 'error') return <section className="sol-sec"><div className="wrap"><h1 className="page-h">We could not open your kit just now</h1><p>Please try again in a moment.</p></div></section>;
+  /* Sent a partner agreement and not signed it yet: the login opens once it is signed. */
+  if (screen === 'sign') return (
+    <section className="sol-sec"><div className="wrap" style={{ maxWidth: 680 }}>
+      <h1 className="page-h">Please sign your partner agreement first</h1>
+      <p>Your partner login opens as soon as your agreement is signed. Open the "Read and sign the agreement" link in your welcome email: it takes a few minutes, and straight after signing you come back here to choose your password.</p>
+      <p>Cannot find it? Reply to any email from us and we will send it again.</p>
+      <p><Link to="/partners">Back to Partners</Link></p></div></section>);
   if (screen === 'bad') return (
     <section className="sol-sec"><div className="wrap" style={{ maxWidth: 680 }}>
       <h1 className="page-h">This link is not valid</h1>

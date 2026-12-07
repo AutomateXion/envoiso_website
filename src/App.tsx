@@ -16,6 +16,7 @@ const Partners = lazy(() => import('./pages/Partners'));
 const PartnerDirectory = lazy(() => import('./pages/PartnerDirectory'));
 const PartnerKit = lazy(() => import('./pages/PartnerKit'));
 const PartnerDetails = lazy(() => import('./pages/PartnerDetails'));
+const PartnerAgreement = lazy(() => import('./pages/PartnerAgreement'));
 const Academy = lazy(() => import('./pages/Academy'));
 const Legal = lazy(() => import('./pages/Legal'));
 const AcademyCourse = lazy(() => import('./pages/AcademyCourse'));
@@ -76,6 +77,7 @@ export default function App() {
         <Route path="/partners/directory" element={<PartnerDirectory />} />
         <Route path="/partners/kit" element={<PartnerKit />} />
         <Route path="/partners/details" element={<PartnerDetails />} />
+        <Route path="/partners/agreement" element={<PartnerAgreement />} />
         <Route path="/academy" element={<Academy />} />
         <Route path="/academy/verify" element={<AcademyVerify />} />
         <Route path="/academy/verify/:code" element={<AcademyVerify />} />
