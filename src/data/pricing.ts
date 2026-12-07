@@ -15,7 +15,10 @@ interface CurrencyBlock {
   annual: number[];
 }
 
-/* Solo (1 user) raised on 1 Dec 2026: LKR 2,999 annual / 3,999 monthly; other currencies scaled by the same ratios.
+/* 7 Dec 2026: every plan is users x the Solo (1 user) price, in every currency and for both billing periods
+   (per user: USD 7.49 annual / 7.99 monthly, OMR 2.990 / 3.099, LKR 2,999 / 3,999, QAR 29 / 29.99).
+   The volume discounts below no longer apply.
+   Solo (1 user) raised on 1 Dec 2026: LKR 2,999 annual / 3,999 monthly; other currencies scaled by the same ratios.
    Prices from 14 Nov 2026, per plan, per month, as set in the "XionERP plan prices" sheet.
    The basis was USD 4.99 per user billed annually, with 20% off plans of more than 3 users;
    the figures below are the sheet's, and some were then set by hand (round LKR monthly,
@@ -26,10 +29,10 @@ interface CurrencyBlock {
      LKR monthly 3,999 / 7,999 / 12,799 / 23,199 / 31,199    annual 3,199 / 9,599 / 15,999 / 31,989 / 47,989
      QAR monthly 49 / 89 / 139 / 289 / 379     annual 39 / 69 / 119 / 229 / 319 */
 export const PRICES: Record<Currency, CurrencyBlock> = {
-  usd: { symbol: '$',      decimals: 2, monthly: [7.99, 17.99, 24.99, 49.99, 74.99], annual: [7.49, 14.99, 21.99, 39.99, 59.99] },
-  omr: { symbol: '\uFDFC ', decimals: 3, monthly: [3.099, 7.299, 9.609, 19.219, 28.829], annual: [2.99, 4.99, 6.99, 14.99, 22.99] },
-  lkr: { symbol: 'Rs ',    decimals: 0, monthly: [3999, 9000, 15000, 30000, 45000], annual: [2999, 5999, 9999, 19990, 29999] },
-  qar: { symbol: 'QR ',    decimals: 2, monthly: [29.99, 68.99, 90.99, 181.99, 272.99], annual: [29, 49, 69, 139, 199] },
+  usd: { symbol: '$',      decimals: 2, monthly: [7.99, 23.97, 39.95, 79.90, 119.85], annual: [7.49, 22.47, 37.45, 74.90, 112.35] },
+  omr: { symbol: '\uFDFC ', decimals: 3, monthly: [3.099, 9.297, 15.495, 30.990, 46.485], annual: [2.990, 8.970, 14.950, 29.900, 44.850] },
+  lkr: { symbol: 'Rs ',    decimals: 0, monthly: [3999, 11997, 19995, 39990, 59985], annual: [2999, 8997, 14995, 29990, 44985] },
+  qar: { symbol: 'QR ',    decimals: 2, monthly: [29.99, 89.97, 149.95, 299.90, 449.85], annual: [29, 87, 145, 290, 435] },
 };
 
 // Seasonal offer: 50% off the first year on any annual plan. Ended 12 Nov 2026.
