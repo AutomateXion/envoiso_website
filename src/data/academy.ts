@@ -218,7 +218,7 @@ const FIRST_STAGES: Course[] = [
       {
         id: 'portal', title: 'Your partner portal', minutes: 4,
         blocks: [
-          { t: 'p', text: 'When your application is approved, you get a welcome email with an invitation. Open it, choose a password, and your partner portal opens. After that you sign in at xionerp.com/partners/kit with your email and your password. "Forgot password" sends a link to reset it.' },
+          { t: 'p', text: 'When your application is approved, you get a welcome email with your partner agreement, filled in for you. Read it and sign it online (type your name and title, tick I agree); you get the signed copy as a PDF. Straight after signing you choose a password, and your partner portal opens. After that you sign in at xionerp.com/partners/kit with your email and your password. "Forgot password" sends a link to reset it.' },
           { t: 'p', text: 'In the portal you add your logo and contact details once. They are printed on every piece of material you download.' },
           { t: 'ul', items: [
             'The XionERP brochure and leaflet',

@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /partners/kit
+Disallow: /partners/agreement
+Disallow: /partners/details
 Disallow: /media-kit/
 
 Sitemap: https://xionerp.com/sitemap.xml
