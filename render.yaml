@@ -134,6 +134,15 @@ services:
         source: /solutions/best-erp-qatar
         destination: /solutions/best-erp-qatar/index.html
       - type: rewrite
+        source: /solutions/wps-payroll-software-qatar
+        destination: /solutions/wps-payroll-software-qatar/index.html
+      - type: rewrite
+        source: /solutions/accounting-software-qatar
+        destination: /solutions/accounting-software-qatar/index.html
+      - type: rewrite
+        source: /solutions/pos-software-qatar
+        destination: /solutions/pos-software-qatar/index.html
+      - type: rewrite
         source: /solutions/erp-software-uae
         destination: /solutions/erp-software-uae/index.html
       - type: rewrite
