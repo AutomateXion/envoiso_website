@@ -4,12 +4,15 @@ import { Check, Plus } from '../components/Icons';
 import { trackClick } from '../lib/analytics';
 import HeroVideo from '../components/HeroVideo';
 import seo from '../data/seo.json';
+import { WORLD_COUNTRIES } from '../data/world-countries';
 
 const API = 'https://cloud.xionerp.com/api/v1';
 const COUNTRIES = [
   'Oman', 'Qatar', 'United Arab Emirates', 'Saudi Arabia', 'Kuwait', 'Bahrain',
   'Sri Lanka', 'India', 'Pakistan', 'Bangladesh', 'Maldives', 'Nepal',
 ];
+/* Every other country, below the ones we are opening first: a partner is listed under its own country, never "Other". */
+const MORE_COUNTRIES = WORLD_COUNTRIES.filter((c) => !COUNTRIES.includes(c));
 
 const TYPES = [
   {
@@ -44,7 +47,7 @@ const FAQS = [
   { q: 'How long does the review take?', a: 'We reply within a few business days. We may ask for more detail before deciding.' },
   { q: 'Can I cover more than one country?', a: 'Yes. Choose every country you would cover on the form. Cover is by whole country, and we discuss it with you during onboarding.' },
   { q: 'What happens if my application is approved?', a: 'You receive a partner reference and an email from us, then an onboarding call and the partner agreement. Being approved does not create a XionERP company or login for you.' },
-  { q: 'Which countries do you work in?', a: 'XionERP serves the GCC and South Asia and is operated from Oman. The form lists the countries we are opening first. If yours is not listed, choose Other and tell us in the note.' },
+  { q: 'Which countries do you work in?', a: 'XionERP serves the GCC and South Asia and is operated from Oman. The form lists the countries we are opening first, and every other country below them. Choose your own country, so you are listed under it.' },
 ];
 
 type Form = {
@@ -215,8 +218,8 @@ export default function Partners() {
                   <div className="field"><label htmlFor="country">Country of registration</label>
                     <select id="country" required value={f.country} onChange={(e) => set('country', e.target.value)}>
                       <option value="" disabled>Select a country</option>
-                      {COUNTRIES.map((c) => <option key={c}>{c}</option>)}
-                      <option>Other</option>
+                      <optgroup label="Opening first">{COUNTRIES.map((c) => <option key={c}>{c}</option>)}</optgroup>
+                      <optgroup label="Every other country">{MORE_COUNTRIES.map((c) => <option key={c}>{c}</option>)}</optgroup>
                     </select></div>
                 </div>
                 <div className="form-row">
@@ -255,10 +258,17 @@ export default function Partners() {
                           <input type="checkbox" checked={f.territories.includes(c)} onChange={() => toggle(c)} /> {c}
                         </label>
                       ))}
-                      <label style={{ display: 'flex', gap: 8, alignItems: 'center', cursor: 'pointer' }}>
-                        <input type="checkbox" checked={f.territories.includes('Other')} onChange={() => toggle('Other')} /> Other (tell us below)
-                      </label>
-                    </div></div>
+                      {f.territories.filter((c) => !COUNTRIES.includes(c)).map((c) => (
+                        <label key={c} style={{ display: 'flex', gap: 8, alignItems: 'center', cursor: 'pointer' }}>
+                          <input type="checkbox" checked onChange={() => toggle(c)} /> {c}
+                        </label>
+                      ))}
+                    </div>
+                    <select aria-label="Add another country" value="" style={{ marginTop: 10, maxWidth: 320 }}
+                      onChange={(e) => { const c = e.target.value; if (c && !f.territories.includes(c)) toggle(c); }}>
+                      <option value="">Add another country&hellip;</option>
+                      {MORE_COUNTRIES.filter((c) => !f.territories.includes(c)).map((c) => <option key={c}>{c}</option>)}
+                    </select></div>
                 </div>
                 <div className="form-row">
                   <div className="field full"><label htmlFor="erpExperience">Your experience with ERP or business software</label>
