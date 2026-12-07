@@ -2293,7 +2293,7 @@
     {
       "slug": "erp-software-qatar",
       "kind": "country",
-      "title": "ERP Software in Qatar | Cloud ERP System | XionERP",
+      "title": "ERP Software in Qatar (2026) | Cloud ERP System | XionERP",
       "description": "Cloud ERP system and ERP software for businesses in Qatar: accounting in QAR, inventory, showroom POS, field sales, service contracts, HR and payroll in one system.",
       "eyebrow": "ERP software in Qatar",
       "h1": "Cloud ERP system and software for businesses in Qatar",
@@ -2383,6 +2383,14 @@
         {
           "q": "Is there Arabic support?",
           "a": "Documents show your company name in Arabic beside the English name, and the online store has an Arabic, right-to-left version."
+        },
+        {
+          "q": "How much does ERP software cost in Qatar?",
+          "a": "XionERP is QR 29 a month for 1 user, billed annually, up to QR 435 a month for 15 users. Every plan includes every module."
+        },
+        {
+          "q": "What is the best ERP software in Qatar?",
+          "a": "There is no single best ERP. Our guide to the best ERP in Qatar sets out the kinds on offer and a checklist for Qatari companies."
         }
       ],
       "related": [
@@ -2397,7 +2405,10 @@
         "pos-system",
         "payroll-software",
         "service-and-rental-management",
-        "tally-alternative"
+        "tally-alternative",
+        "wps-payroll-software-qatar",
+        "accounting-software-qatar",
+        "pos-software-qatar"
       ],
       "sections": [
         {
@@ -2448,13 +2459,19 @@
           "paragraphs": [
             "A sale taken through a delivery app is not cash. Recording it against its own account keeps the amount visibly owed until the payout arrives, and the commission lands as an expense instead of disappearing into a lower deposit."
           ]
+        },
+        {
+          "heading": "What ERP software costs in Qatar",
+          "paragraphs": [
+            "Plans are priced in Qatari riyal by number of users and every plan includes every module. Billed annually: QR 29 a month for 1 user, QR 87 for 3 users, QR 145 for 5 users, QR 290 for 10 users and QR 435 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
         }
       ]
     },
     {
       "slug": "cloud-erp-qatar",
       "kind": "country",
-      "title": "Cloud ERP in Qatar | QAR Accounting, Stock, WPS Payroll | XionERP",
+      "title": "Cloud ERP in Qatar (2026) | QAR, Stock, WPS Payroll | XionERP",
       "description": "Cloud ERP for Qatar: accounts in Qatari riyal, stock across showrooms and warehouses, POS, field sales, service contracts, HR and WPS payroll, used from a browser or phone. 30-day free trial.",
       "eyebrow": "Cloud ERP in Qatar",
       "h1": "Cloud ERP for businesses in Qatar",
@@ -2493,6 +2510,10 @@
       ],
       "faqs": [
         {
+          "q": "What is the best cloud ERP in Qatar?",
+          "a": "There is no single best cloud ERP. The best choice depends on size, trade and team. Our guide to the best ERP in Qatar sets out the four kinds on offer and a checklist; XionERP suits small and mid-sized trading, retail and service companies."
+        },
+        {
           "q": "What is cloud ERP?",
           "a": "ERP software that runs online instead of on a server in your office. Accounts, stock, sales, service and HR share one set of data, and your team opens it from a browser or phone."
         },
@@ -2519,6 +2540,14 @@
         {
           "q": "How do I try it?",
           "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users in QAR."
+        },
+        {
+          "q": "How much does cloud ERP cost in Qatar?",
+          "a": "XionERP is QR 29 a month for 1 user, billed annually, up to QR 435 a month for 15 users. Every plan includes every module."
+        },
+        {
+          "q": "Can I use cloud ERP on my phone?",
+          "a": "Yes. The full system works from a phone browser, and a phone app covers field sales, warehouse scanning and HR."
         }
       ],
       "related": [
@@ -2529,7 +2558,10 @@
         "accounting-and-e-invoicing",
         "inventory-and-warehouse-management",
         "payroll-software",
-        "pos-system"
+        "pos-system",
+        "wps-payroll-software-qatar",
+        "accounting-software-qatar",
+        "pos-software-qatar"
       ],
       "sections": [
         {
@@ -2548,6 +2580,18 @@
           "heading": "Getting paid and paying staff",
           "paragraphs": [
             "Money taken through delivery apps and gateways is owed to you until the channel pays, so XionERP keeps it in its own account and reconciles it against the payout, with the commission posted as an expense. A pay run produces the bank (WPS) file with each employee's IBAN and net pay."
+          ]
+        },
+        {
+          "heading": "Cloud or on-premise ERP for a Qatari company",
+          "paragraphs": [
+            "Cloud ERP needs no server in your office, new users are added in minutes and everyone works on current data from a browser or phone, in Doha or at a branch. On-premise suits companies that must keep everything inside their own network. For most trading, retail and service companies, cloud is quicker to start and has no hardware to look after."
+          ]
+        },
+        {
+          "heading": "What cloud ERP costs in Qatar",
+          "paragraphs": [
+            "Plans are priced in Qatari riyal by number of users and every plan includes every module. Billed annually: QR 29 a month for 1 user, QR 87 for 3 users, QR 145 for 5 users, QR 290 for 10 users and QR 435 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
           ]
         }
       ]
@@ -5283,7 +5327,10 @@
         "tally-alternative",
         "odoo-alternative",
         "zoho-books-alternative",
-        "payroll-software"
+        "payroll-software",
+        "wps-payroll-software-qatar",
+        "accounting-software-qatar",
+        "pos-software-qatar"
       ]
     },
     {
@@ -5752,6 +5799,314 @@
         "tally-alternative",
         "odoo-alternative",
         "zoho-books-alternative"
+      ]
+    },
+    {
+      "slug": "wps-payroll-software-qatar",
+      "kind": "country",
+      "title": "WPS Payroll Software in Qatar | SIF File, Payslips | XionERP",
+      "description": "Cloud payroll software for Qatar: monthly pay runs, payslips, advances and loans, and the WPS salary information file (SIF) checked before you upload it to the bank.",
+      "eyebrow": "WPS payroll software in Qatar",
+      "h1": "WPS payroll software for Qatari companies",
+      "intro": "XionERP runs the payroll month from attendance to the bank: salary components, payslips, advances and loans, and the Qatar WPS salary information file (SIF) that banks require, checked before you upload so a bank does not reject it. Payroll sits in the same cloud system as your accounts, and HR and payroll are included in every plan.",
+      "groups": [
+        {
+          "heading": "The WPS file",
+          "blurb": "What the bank needs.",
+          "items": [
+            "Qatar WPS salary information file (SIF)",
+            "Each employee's IBAN and net pay",
+            "File checked before you upload it",
+            "A warning for anyone with no IBAN"
+          ]
+        },
+        {
+          "heading": "The payroll month",
+          "blurb": "From attendance to payslip.",
+          "items": [
+            "Monthly payroll runs with approval",
+            "Earnings and deduction components",
+            "Overtime and allowances",
+            "Payslips for every employee",
+            "Reprocess a month after corrections"
+          ]
+        },
+        {
+          "heading": "Loans and accounts",
+          "blurb": "Nothing paid by mistake.",
+          "items": [
+            "Advances and loans recovered by instalment",
+            "No negative net pay",
+            "Ledger account per pay component",
+            "Salary payment from bank or cash"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Payroll that agrees with your books",
+          "paragraphs": [
+            "Each pay component has its own ledger account, so salaries, allowances and deductions land in the right place when the month is approved. Wages are released from Salary Payment, from the bank or from cash, so what payroll owes and what the bank paid can be checked against each other."
+          ]
+        },
+        {
+          "heading": "A payroll month in XionERP",
+          "paragraphs": [
+            "1. Build the salary structure: each component is an earning or a deduction, fixed or a percentage of basic, and an employee's own record beats every rule. 2. Confirm attendance: Run Payroll opens on the attendance grid for the month, and anyone with nothing recorded all month is named. 3. Settle and review the sheet: any figure can be changed, a reason is required and the original figure and who changed it are kept. 4. Approve the month: approving locks it, and it is refused while anyone has a negative net pay. 5. Process the pay run and produce the bank (WPS) file with each employee's IBAN and net pay."
+          ]
+        },
+        {
+          "heading": "What to check before you choose payroll software in Qatar",
+          "paragraphs": [
+            "Ask the supplier to show the WPS file made from your own employee list, and to say how the file is checked before you upload it. Ask how advances are recovered, how a month is corrected after approval, and whether payroll posts to the accounts without re-keying. Confirm current WPS requirements with the Ministry of Labour and your bank."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced in Qatari riyal by number of users and every plan includes every module. Billed annually: QR 29 a month for 1 user, QR 87 for 3 users, QR 145 for 5 users, QR 290 for 10 users and QR 435 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP produce the WPS file for Qatar?",
+          "a": "Yes. XionERP produces the salary information file (SIF) that banks require, and checks it before you upload it so a bank does not reject it."
+        },
+        {
+          "q": "What does the WPS file contain?",
+          "a": "The bank (WPS) file lists each employee's IBAN and net pay. XionERP warns about anyone with no IBAN before you produce it."
+        },
+        {
+          "q": "Does payroll post to the accounts?",
+          "a": "Yes. Each pay component has its own ledger account, so salaries, allowances and deductions land in the right place when the payroll is approved."
+        },
+        {
+          "q": "Can I correct a payroll month?",
+          "a": "Yes. Fix attendance or components and reprocess the month before paying."
+        },
+        {
+          "q": "Is payroll an extra module?",
+          "a": "No. HR and payroll are included in every plan."
+        },
+        {
+          "q": "How much does payroll software cost in Qatar?",
+          "a": "XionERP is QR 29 a month for 1 user, billed annually, up to QR 435 a month for 15 users, and payroll is included in every plan."
+        },
+        {
+          "q": "Can I try it before I pay?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "payroll-software",
+        "erp-software-qatar",
+        "cloud-erp-qatar",
+        "best-erp-qatar",
+        "accounting-software-qatar",
+        "hr-payroll-and-recruitment"
+      ]
+    },
+    {
+      "slug": "accounting-software-qatar",
+      "kind": "country",
+      "title": "Accounting Software in Qatar | QAR, Bank Reconciliation | XionERP",
+      "description": "Cloud accounting software for Qatar: books in Qatari riyal, bank reconciliation from QNB, Commercial Bank of Qatar and Masraf Al Rayan statements, post-dated cheques and financial statements.",
+      "eyebrow": "Accounting software in Qatar",
+      "h1": "Cloud accounting software for Qatari businesses",
+      "intro": "XionERP keeps your books in Qatari riyal with multi-currency for imports, bank reconciliation from your bank's PDF statement, post-dated cheques, delivery-app and gateway reconciliation, and the financial statements, in the same cloud system as sales, stock and payroll.",
+      "groups": [
+        {
+          "heading": "Books in QAR",
+          "blurb": "The ledger every other module posts to.",
+          "items": [
+            "Chart of accounts and general ledger",
+            "Journal, payment and contra vouchers",
+            "Financial years and opening balances",
+            "Several companies under one login"
+          ]
+        },
+        {
+          "heading": "Currency and tax",
+          "blurb": "Riyals at home, other currencies for trade.",
+          "items": [
+            "Multi-currency with exchange rates",
+            "Supplier payments in USD, AED and others",
+            "Exchange gain and loss posted for you",
+            "No VAT rate to start; settable if rules change"
+          ]
+        },
+        {
+          "heading": "Banks and cheques",
+          "blurb": "How Qatari trade gets paid.",
+          "items": [
+            "Bank reconciliation from QNB, Commercial Bank of Qatar and Masraf Al Rayan PDF statements",
+            "Post-dated and bounced cheques",
+            "Delivery apps and gateways reconciled against payouts",
+            "Customer statements and aging"
+          ]
+        },
+        {
+          "heading": "Statements and checks",
+          "blurb": "Figures that match the screens.",
+          "items": [
+            "Trial balance and profit and loss",
+            "Balance sheet and cash flow",
+            "Day book and daily closing report",
+            "Accounting Health and Missing Entries checks"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Reconciling the way Qatari businesses get paid",
+          "paragraphs": [
+            "Bank Reconciliation takes the PDF statement as issued by QNB, Commercial Bank of Qatar or Masraf Al Rayan, suggests which receipt, payment or journal each line is, and you confirm. Where the bank kept money, such as a transfer charge, confirming posts it to bank charges so your books agree with the bank. Money taken through delivery apps and gateways is owed to you until the channel pays, so Payment Reconciliation puts what was taken beside what the channel paid, with the commission posted as an expense."
+          ]
+        },
+        {
+          "heading": "Tax in Qatar",
+          "paragraphs": [
+            "Qatar has no VAT in force and no start date has been announced, so new Qatari companies start with no VAT rate. If VAT or another tax is introduced, set the rate in Company Settings and each line can be standard-rated, zero-rated or exempt. XionERP produces your ledgers, trial balance and financial statements; filing with the General Tax Authority is done by you or your accountant."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced in Qatari riyal by number of users and every plan includes every module. Billed annually: QR 29 a month for 1 user, QR 87 for 3 users, QR 145 for 5 users, QR 290 for 10 users and QR 435 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP accounting software for Qatar?",
+          "a": "Yes. Books are kept in Qatari riyal, multi-currency works for imports, bank and cheque reconciliation are built in, and the accounts sit in the same system as sales, stock and payroll."
+        },
+        {
+          "q": "Can it reconcile a Qatari bank statement?",
+          "a": "Yes. Bank Reconciliation takes the PDF statement as issued by QNB, Commercial Bank of Qatar or Masraf Al Rayan, suggests the match for each line and posts bank charges when you confirm."
+        },
+        {
+          "q": "Does Qatar have VAT in the accounts?",
+          "a": "Qatar has no VAT in force and no start date has been announced, so new Qatari companies start without one. The rate can be set in Company Settings if the rules change."
+        },
+        {
+          "q": "Can I keep books in riyals and pay suppliers in dollars?",
+          "a": "Yes. Exchange differences post automatically."
+        },
+        {
+          "q": "Does it handle post-dated cheques?",
+          "a": "Yes. Received and issued cheques, including post-dated ones, are tracked until they clear, bounce or are passed on."
+        },
+        {
+          "q": "How much does accounting software cost in Qatar?",
+          "a": "XionERP is QR 29 a month for 1 user, billed annually, up to QR 435 a month for 15 users. Accounting, stock, sales, HR and payroll are all included."
+        }
+      ],
+      "related": [
+        "erp-software-qatar",
+        "cloud-erp-qatar",
+        "best-erp-qatar",
+        "wps-payroll-software-qatar",
+        "pos-software-qatar",
+        "accounting-and-e-invoicing"
+      ]
+    },
+    {
+      "slug": "pos-software-qatar",
+      "kind": "country",
+      "title": "POS Software in Qatar | Showroom Tills, Stock, Loyalty | XionERP",
+      "description": "Cloud POS software for Qatari shops and showrooms: barcode tills, manager approvals, split payments, loyalty points, selling offline, and live stock shared with accounts.",
+      "eyebrow": "POS software in Qatar",
+      "h1": "POS software for Qatari shops and showrooms",
+      "intro": "XionERP's point of sale runs the till and the stock together: barcode scanning, split payments, manager approvals for discounts and voids, loyalty points, and a day report per till and cashier. Every sale posts to stock and to the ledger, and showrooms, warehouses and head office see the same figures. POS is included in every plan.",
+      "groups": [
+        {
+          "heading": "At the till",
+          "blurb": "Fast, accurate checkout.",
+          "items": [
+            "Barcode scanning and quick item search",
+            "Cash, card and split payments",
+            "Returns and exchanges",
+            "Multi-buy offers and bundle prices",
+            "Customer display",
+            "Receipts printed or sent on WhatsApp"
+          ]
+        },
+        {
+          "heading": "Control",
+          "blurb": "Know what happened at every till.",
+          "items": [
+            "Manager approval for discounts and voids",
+            "Supervisor PIN rules per user group",
+            "Day report per till and cashier",
+            "Selling with no internet, sent once the line is back"
+          ]
+        },
+        {
+          "heading": "Connected to the business",
+          "blurb": "One set of figures.",
+          "items": [
+            "Live stock across shops and warehouses",
+            "Loyalty points and gift vouchers",
+            "Sales post to the general ledger",
+            "Online store on the same stock"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why the till and the stock belong together",
+          "paragraphs": [
+            "When the till is a separate system, stock counts and sales figures drift apart and are matched by hand at month end. In XionERP a sale at the till moves stock in the right shop and posts to the ledger, so the owner sees the same day report the cashier closes against."
+          ]
+        },
+        {
+          "heading": "Getting paid in Qatar",
+          "paragraphs": [
+            "Money taken through delivery apps and gateways is owed to you until the channel pays, so XionERP keeps it in its own account and reconciles it against the payout, with the commission posted as an expense. Bank statements from QNB, Commercial Bank of Qatar and Masraf Al Rayan are reconciled in the same system."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced in Qatari riyal by number of users and every plan includes every module. Billed annually: QR 29 a month for 1 user, QR 87 for 3 users, QR 145 for 5 users, QR 290 for 10 users and QR 435 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP include POS for Qatari shops?",
+          "a": "Yes. Tills, bills, loyalty points, gift vouchers and a day report are included, and sales post to stock and the ledger."
+        },
+        {
+          "q": "Can the till work without internet?",
+          "a": "Yes. Selling with no internet is supported, and the sales are sent once the line is back."
+        },
+        {
+          "q": "Can I control discounts at the till?",
+          "a": "Yes. Discounts and voids can need manager approval, with supervisor PIN rules per user group."
+        },
+        {
+          "q": "Can several shops share one stock?",
+          "a": "Yes. Stock is live across shops and warehouses, so each till sells from the right location."
+        },
+        {
+          "q": "How much does POS software cost in Qatar?",
+          "a": "XionERP is QR 29 a month for 1 user, billed annually, up to QR 435 a month for 15 users. POS is included in every plan."
+        },
+        {
+          "q": "Can I try it before I pay?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "pos-system",
+        "erp-software-qatar",
+        "cloud-erp-qatar",
+        "best-erp-qatar",
+        "accounting-software-qatar",
+        "inventory-and-warehouse-management"
       ]
     }
   ]
