@@ -195,7 +195,7 @@ export default function Partners() {
               <div style={{ textAlign: 'center', padding: '40px 10px' }}>
                 <div style={{ width: 52, height: 52, borderRadius: '50%', background: '#E8F3EC', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 18px', color: '#1E7D4F' }}><Check /></div>
                 <h3 style={{ fontFamily: "'Fraunces',serif", fontSize: 20, color: 'var(--navy)', marginBottom: 8 }}>Application received</h3>
-                <p style={{ fontSize: 14.5, color: 'var(--muted)' }}>Thank you. We have emailed you a confirmation and will reply within a few business days.</p>
+                <p style={{ fontSize: 14.5, color: 'var(--muted)' }}>Thank you. We have emailed you a link to the second step: a short questionnaire about your company and a copy of your trade licence or business registration. We reply within a few business days of receiving it.</p>
               </div>
             ) : (
               <form onSubmit={submit}>
