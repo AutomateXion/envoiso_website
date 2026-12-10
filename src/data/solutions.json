@@ -1320,12 +1320,18 @@
         {
           "q": "Does XionERP support Saudi ZATCA e-invoicing?",
           "a": "Not yet. XionERP is built for Oman's e-invoicing first. Contact us if you need ZATCA so we can tell you the timeline."
+        },
+        {
+          "q": "What is PINT-OM?",
+          "a": "PINT-OM is the Omani specification of the Peppol invoice format. XionERP's e-invoice files are UBL 2.1, aligned with Peppol BIS 3.0 and PINT-OM."
         }
       ],
       "related": [
         "accounting-and-e-invoicing",
         "billing-and-invoicing-software",
-        "erp-software-oman"
+        "erp-software-oman",
+        "accounting-software-oman",
+        "vat-software-oman"
       ],
       "sections": [
         {
@@ -1358,6 +1364,12 @@
           "paragraphs": [
             "XionERP prepares the e-invoice from the sales invoice you already raise, checks it for missing parts and keeps each file against its invoice. Each line carries its VAT rate, with zero-rated lines marked Z and exempt lines marked E.",
             "Sending the file to your Accredited Service Provider from inside XionERP is not available yet, so each invoice stays Pending until you pass the file to your provider. We would rather say so plainly so you can plan your rollout."
+          ]
+        },
+        {
+          "heading": "E-invoicing in Oman: what to ask any supplier",
+          "paragraphs": [
+            "Ask whether the software makes the UBL 2.1 file from the invoice you already raise, whether it checks the file for missing parts, and whether it sends to your Accredited Service Provider or leaves that to you. XionERP makes and checks the file today; the live connection to the provider is still to come, so you submit through your provider's channel."
           ]
         }
       ]
@@ -2130,7 +2142,7 @@
     {
       "slug": "erp-software-oman",
       "kind": "country",
-      "title": "ERP Software in Oman | Cloud ERP System | XionERP",
+      "title": "ERP Software in Oman (2026) | Cloud ERP System | XionERP",
       "description": "Cloud ERP system and ERP software for businesses in Oman: OMR to three decimals, 5% VAT returns, e-invoicing, inventory, POS, HR and payroll. Operating in Oman.",
       "eyebrow": "ERP software in Oman",
       "h1": "Cloud ERP system and software for businesses in Oman",
@@ -2236,7 +2248,10 @@
         "erp-software-saudi-arabia",
         "pos-system",
         "payroll-software",
-        "tally-alternative"
+        "tally-alternative",
+        "wps-payroll-software-oman",
+        "accounting-software-oman",
+        "pos-software-oman"
       ],
       "sections": [
         {
@@ -2599,7 +2614,7 @@
     {
       "slug": "erp-software-uae",
       "kind": "country",
-      "title": "ERP Software in the UAE | Cloud ERP System | XionERP",
+      "title": "ERP Software in the UAE (2026) | Cloud ERP System | XionERP",
       "description": "Cloud ERP system and ERP software for UAE businesses: 5% VAT with TRN on tax invoices, accounting in AED, inventory, serial numbers, POS, CRM, HR and payroll in one system.",
       "eyebrow": "ERP software in the UAE",
       "h1": "Cloud ERP system and software for businesses in the UAE",
@@ -2702,7 +2717,8 @@
         "vat-software-uae",
         "distribution-software-uae",
         "pos-system",
-        "tally-alternative"
+        "tally-alternative",
+        "pos-software-uae"
       ],
       "sections": [
         {
@@ -2842,7 +2858,8 @@
         "erp-software-uae",
         "vat-software-uae",
         "accounting-and-e-invoicing",
-        "tally-alternative"
+        "tally-alternative",
+        "pos-software-uae"
       ],
       "sections": [
         {
@@ -3439,7 +3456,7 @@
     {
       "slug": "erp-software-sri-lanka",
       "kind": "country",
-      "title": "ERP Software in Sri Lanka | Cloud ERP System | XionERP",
+      "title": "ERP Software in Sri Lanka (2026) | Cloud ERP System | XionERP",
       "description": "Cloud ERP in Sri Lanka: accounting in LKR, 18% VAT, EPF and ETF payroll, inventory, manufacturing, van sales and POS in one ERP system. Built by a team in Sri Lanka.",
       "eyebrow": "ERP software in Sri Lanka",
       "h1": "Cloud ERP software for businesses in Sri Lanka",
@@ -3576,7 +3593,9 @@
         "payroll-software",
         "pos-system",
         "tally-alternative",
-        "erp-software-maldives"
+        "erp-software-maldives",
+        "payroll-software-sri-lanka",
+        "pos-software-sri-lanka"
       ],
       "sections": [
         {
@@ -3639,8 +3658,8 @@
     {
       "slug": "accounting-software-sri-lanka",
       "kind": "country",
-      "title": "Accounting Software in Sri Lanka | LKR, VAT, Cheques | XionERP",
-      "description": "Cloud accounting software for Sri Lanka: books in LKR, 18% VAT, post-dated cheques, bank reconciliation and financial statements, in the same system as stock and sales.",
+      "title": "Accounting Software in Sri Lanka (2026) | LKR, 18% VAT | XionERP",
+      "description": "Cloud accounting software for Sri Lanka from Rs 2,999 a month: books in LKR, 18% VAT, post-dated cheques, bank reconciliation and financial statements. 30-day free trial, no card.",
       "eyebrow": "Accounting software in Sri Lanka",
       "h1": "Cloud accounting software for Sri Lankan businesses",
       "intro": "XionERP keeps your books in Sri Lankan rupees, with VAT, cheques and post-dated cheques, bank reconciliation, multi-currency for imports and the financial statements, in the same cloud system as sales, stock and payroll. Every invoice and bill posts to the ledger as it is made.",
@@ -3716,7 +3735,10 @@
         "erp-software-sri-lanka",
         "accounting-and-e-invoicing",
         "payroll-software",
-        "tally-alternative"
+        "tally-alternative",
+        "payroll-software-sri-lanka",
+        "pos-software-sri-lanka",
+        "best-erp-sri-lanka"
       ],
       "sections": [
         {
@@ -4767,7 +4789,8 @@
       "related": [
         "erp-software-oman",
         "e-invoicing-software",
-        "accounting-and-e-invoicing"
+        "accounting-and-e-invoicing",
+        "accounting-software-oman"
       ],
       "sections": [
         {
@@ -5447,7 +5470,10 @@
         "cloud-erp-solutions",
         "tally-alternative",
         "odoo-alternative",
-        "zoho-books-alternative"
+        "zoho-books-alternative",
+        "wps-payroll-software-oman",
+        "accounting-software-oman",
+        "pos-software-oman"
       ]
     },
     {
@@ -5564,7 +5590,8 @@
         "cloud-erp-solutions",
         "tally-alternative",
         "odoo-alternative",
-        "zoho-books-alternative"
+        "zoho-books-alternative",
+        "pos-software-uae"
       ]
     },
     {
@@ -5798,7 +5825,9 @@
         "cloud-erp-solutions",
         "tally-alternative",
         "odoo-alternative",
-        "zoho-books-alternative"
+        "zoho-books-alternative",
+        "payroll-software-sri-lanka",
+        "pos-software-sri-lanka"
       ]
     },
     {
@@ -6106,6 +6135,574 @@
         "cloud-erp-qatar",
         "best-erp-qatar",
         "accounting-software-qatar",
+        "inventory-and-warehouse-management"
+      ]
+    },
+    {
+      "slug": "wps-payroll-software-oman",
+      "kind": "country",
+      "title": "WPS Payroll Software in Oman | SIF Export, Payslips | XionERP",
+      "description": "Cloud payroll software for Oman: monthly pay runs, payslips, bank file and WPS SIF export, leavers' final settlement and gratuity, in the same system as your accounts.",
+      "eyebrow": "WPS payroll software in Oman",
+      "h1": "WPS payroll software for Omani companies",
+      "intro": "XionERP runs the payroll month from attendance to the bank: payslips, the bank file with each employee's IBAN and net pay, and an export of the SIF file for Oman's Wage Protection System. Final settlement and gratuity for leavers are worked out in the same system, and HR and payroll are included in every plan.",
+      "groups": [
+        {
+          "heading": "Wage Protection System",
+          "blurb": "What the bank and ministry need.",
+          "items": [
+            "WPS SIF export for Oman",
+            "Each employee's IBAN and net pay",
+            "Bank file alongside the SIF",
+            "A warning for anyone with no IBAN"
+          ]
+        },
+        {
+          "heading": "The payroll month",
+          "blurb": "From attendance to payslip.",
+          "items": [
+            "Monthly payroll runs with approval",
+            "Earnings and deduction components",
+            "Payslips for every employee",
+            "Statutory contributions switched on or off by Employment Type"
+          ]
+        },
+        {
+          "heading": "Leavers and loans",
+          "blurb": "Settled properly.",
+          "items": [
+            "Final settlement and gratuity for leavers",
+            "Advances and loans recovered by instalment",
+            "No negative net pay",
+            "Ledger account per pay component"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Payroll that agrees with your books",
+          "paragraphs": [
+            "A pay run makes the payslips for one month and one country, posts the wages, and gives a bank (WPS) file listing each employee's IBAN and net pay. Each pay component has its own ledger account, so salaries, allowances and deductions land in the right place when the month is approved."
+          ]
+        },
+        {
+          "heading": "What to check before you choose payroll software in Oman",
+          "paragraphs": [
+            "Ask the supplier to show the SIF file made from your own employee list. Ask how leavers' final settlement and gratuity are worked out, how advances are recovered and how a month is corrected after approval. Confirm current statutory rates and WPS requirements with the authorities and your bank."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced in Omani rial by number of users and every plan includes every module. Billed annually: OMR 2.990 a month for 1 user, OMR 8.970 for 3 users, OMR 14.950 for 5 users, OMR 29.900 for 10 users and OMR 44.850 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP export the WPS SIF file for Oman?",
+          "a": "Yes. A WPS SIF export for Oman's Wage Protection System is available from payroll, alongside the bank file."
+        },
+        {
+          "q": "What does the bank file contain?",
+          "a": "It lists each employee's IBAN and net pay. XionERP warns about anyone with no IBAN."
+        },
+        {
+          "q": "Does it work out gratuity and final settlement?",
+          "a": "Yes. Final settlement and gratuity for leavers are worked out in the same system."
+        },
+        {
+          "q": "Does payroll post to the accounts?",
+          "a": "Yes. Each pay component has its own ledger account, so wages post when the payroll is approved."
+        },
+        {
+          "q": "Is payroll an extra module?",
+          "a": "No. HR and payroll are included in every plan."
+        },
+        {
+          "q": "How much does payroll software cost in Oman?",
+          "a": "XionERP is OMR 2.990 a month for 1 user, billed annually, up to OMR 44.850 a month for 15 users, and payroll is included in every plan."
+        }
+      ],
+      "related": [
+        "payroll-software",
+        "erp-software-oman",
+        "best-erp-oman",
+        "accounting-software-oman",
+        "vat-software-oman",
+        "hr-payroll-and-recruitment"
+      ]
+    },
+    {
+      "slug": "accounting-software-oman",
+      "kind": "country",
+      "title": "Accounting Software in Oman | OMR, 5% VAT, Cheques | XionERP",
+      "description": "Cloud accounting software for Oman: books in OMR to three decimals, 5% VAT returns, post-dated cheques, bank reconciliation and e-invoice files, in the same system as stock and sales.",
+      "eyebrow": "Accounting software in Oman",
+      "h1": "Cloud accounting software for Omani businesses",
+      "intro": "XionERP keeps your books in Omani rial to three decimals, with 5% VAT, post-dated cheques, bank reconciliation, multi-currency for imports and the financial statements, in the same cloud system as sales, stock and payroll. Every invoice and bill posts to the ledger as it is made.",
+      "groups": [
+        {
+          "heading": "Books in OMR",
+          "blurb": "Three decimals throughout.",
+          "items": [
+            "Chart of accounts and general ledger",
+            "OMR to three decimals",
+            "Journal, payment and contra vouchers",
+            "Several companies under one login"
+          ]
+        },
+        {
+          "heading": "VAT and e-invoicing",
+          "blurb": "Oman's 5% VAT.",
+          "items": [
+            "5% VAT on sales and purchases",
+            "VAT return report",
+            "VAT number on every tax invoice",
+            "E-invoice files in UBL 2.1 (Peppol BIS 3.0, PINT-OM)"
+          ]
+        },
+        {
+          "heading": "Banks and cheques",
+          "blurb": "How Omani trade gets paid.",
+          "items": [
+            "Post-dated cheques tracked until they clear or bounce",
+            "Bank reconciliation",
+            "Multi-currency with exchange gain and loss",
+            "Customer statements and aging"
+          ]
+        },
+        {
+          "heading": "Statements and checks",
+          "blurb": "Figures that match the screens.",
+          "items": [
+            "Trial balance and profit and loss",
+            "Balance sheet and cash flow",
+            "Day book and daily closing report",
+            "Accounting Health and Missing Entries checks"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Accounts that do not need re-keying",
+          "paragraphs": [
+            "A sales invoice, a supplier bill, a receipt and a stock movement all post to the ledger when they are saved, so the trial balance is the sum of what your team has done. A bill of 54.000 with 5% VAT comes to 56.700, shown to three decimals."
+          ]
+        },
+        {
+          "heading": "VAT and e-invoicing in Oman",
+          "paragraphs": [
+            "VAT at 5% is applied on sales and purchases as you work, and the VAT return report totals output and input VAT for the period. XionERP produces e-invoice files from your sales invoices in UBL 2.1. Sending the file to your Accredited Service Provider from inside XionERP is not built yet, so you submit through your provider's own channel. Confirm your filing requirements with the Oman Tax Authority or your adviser."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced in Omani rial by number of users and every plan includes every module. Billed annually: OMR 2.990 a month for 1 user, OMR 8.970 for 3 users, OMR 14.950 for 5 users, OMR 29.900 for 10 users and OMR 44.850 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP accounting software for Oman?",
+          "a": "Yes. Books are kept in OMR to three decimals, VAT is built in at 5%, cheques are tracked, and the accounts sit in the same system as sales, stock and payroll."
+        },
+        {
+          "q": "Can it prepare my Oman VAT return?",
+          "a": "Yes. The VAT return report totals output and input VAT for the period."
+        },
+        {
+          "q": "Does it handle post-dated cheques?",
+          "a": "Yes. Received and issued cheques, including post-dated ones, are tracked until they clear, bounce or are passed on."
+        },
+        {
+          "q": "Can I keep books in rials and trade in dollars?",
+          "a": "Yes. Exchange differences post automatically."
+        },
+        {
+          "q": "Does it make e-invoices for Oman?",
+          "a": "It makes the e-invoice file in UBL 2.1. Sending it to your service provider from inside XionERP is not built yet."
+        },
+        {
+          "q": "How much does accounting software cost in Oman?",
+          "a": "XionERP is OMR 2.990 a month for 1 user, billed annually, up to OMR 44.850 a month for 15 users."
+        }
+      ],
+      "related": [
+        "erp-software-oman",
+        "best-erp-oman",
+        "vat-software-oman",
+        "e-invoicing-software",
+        "wps-payroll-software-oman",
+        "pos-software-oman"
+      ]
+    },
+    {
+      "slug": "pos-software-oman",
+      "kind": "country",
+      "title": "POS Software in Oman | Showroom Tills, Stock, OMR | XionERP",
+      "description": "Cloud POS software for Omani shops and showrooms: barcode tills, manager approvals, split payments, loyalty points, selling offline, and live stock shared with accounts in OMR.",
+      "eyebrow": "POS software in Oman",
+      "h1": "POS software for Omani shops and showrooms",
+      "intro": "XionERP's point of sale runs the till and the stock together: barcode scanning, split payments, manager approvals for discounts and voids, loyalty points, and a day report per till and cashier. Every sale posts to stock and to the ledger, and shops, warehouses and head office see the same figures. POS is included in every plan.",
+      "groups": [
+        {
+          "heading": "At the till",
+          "blurb": "Fast, accurate checkout.",
+          "items": [
+            "Barcode scanning and quick item search",
+            "Cash, card and split payments",
+            "Returns and exchanges",
+            "Multi-buy offers and bundle prices",
+            "Customer display",
+            "Receipts printed or sent on WhatsApp"
+          ]
+        },
+        {
+          "heading": "Control",
+          "blurb": "Know what happened at every till.",
+          "items": [
+            "Manager approval for discounts and voids",
+            "Supervisor PIN rules per user group",
+            "Day report per till and cashier",
+            "Selling with no internet, sent once the line is back"
+          ]
+        },
+        {
+          "heading": "Connected to the business",
+          "blurb": "One set of figures.",
+          "items": [
+            "Live stock across shops and warehouses",
+            "Loyalty points and gift vouchers",
+            "Sales post to the general ledger",
+            "Online store on the same stock"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why the till and the stock belong together",
+          "paragraphs": [
+            "When the till is a separate system, stock counts and sales figures drift apart and are matched by hand at month end. In XionERP a sale at the till moves stock in the right shop and posts to the ledger, so the owner sees the same day report the cashier closes against."
+          ]
+        },
+        {
+          "heading": "POS pricing in Oman",
+          "paragraphs": [
+            "Plans are priced in Omani rial by number of users and every plan includes every module. Billed annually: OMR 2.990 a month for 1 user, OMR 8.970 for 3 users, OMR 14.950 for 5 users, OMR 29.900 for 10 users and OMR 44.850 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP include POS for Omani shops?",
+          "a": "Yes. Tills, bills, loyalty points, gift vouchers and a day report are included, and sales post to stock and the ledger."
+        },
+        {
+          "q": "Can the till work without internet?",
+          "a": "Yes. Selling with no internet is supported, and the sales are sent once the line is back."
+        },
+        {
+          "q": "Can I control discounts at the till?",
+          "a": "Yes. Discounts and voids can need manager approval, with supervisor PIN rules per user group."
+        },
+        {
+          "q": "Can several shops share one stock?",
+          "a": "Yes. Stock is live across shops and warehouses, so each till sells from the right location."
+        },
+        {
+          "q": "How much does POS software cost in Oman?",
+          "a": "XionERP is OMR 2.990 a month for 1 user, billed annually, up to OMR 44.850 a month for 15 users. POS is included in every plan."
+        },
+        {
+          "q": "Can I try it before I pay?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "pos-system",
+        "erp-software-oman",
+        "best-erp-oman",
+        "accounting-software-oman",
+        "wps-payroll-software-oman",
+        "inventory-and-warehouse-management"
+      ]
+    },
+    {
+      "slug": "payroll-software-sri-lanka",
+      "kind": "country",
+      "title": "Payroll Software in Sri Lanka | EPF, ETF, Gratuity | XionERP",
+      "description": "Cloud payroll software for Sri Lanka: EPF and ETF components, payslips, bank file, advances and loans, and gratuity under the five-year rule, in the same system as your accounts.",
+      "eyebrow": "Payroll software in Sri Lanka",
+      "h1": "Payroll software for Sri Lankan companies",
+      "intro": "XionERP runs the payroll month from attendance to the bank: salary components, EPF at 8% set up as an employee deduction, ETF and other statutory items you can add, payslips, advances and loans, and gratuity that follows Sri Lanka's five-year minimum rule. HR and payroll are included in every plan.",
+      "groups": [
+        {
+          "heading": "Sri Lankan statutory items",
+          "blurb": "Set up once, applied each month.",
+          "items": [
+            "EPF employee contribution of 8% as a deduction",
+            "ETF and other statutory items added in Payroll Components",
+            "Gratuity under the five-year minimum rule",
+            "Statutory items switched on or off by Employment Type"
+          ]
+        },
+        {
+          "heading": "The payroll month",
+          "blurb": "From attendance to payslip.",
+          "items": [
+            "Monthly payroll runs with approval",
+            "Earnings and deduction components",
+            "Payslips for every employee",
+            "Bank file with each employee's net pay"
+          ]
+        },
+        {
+          "heading": "Loans and accounts",
+          "blurb": "Nothing paid by mistake.",
+          "items": [
+            "Advances and loans recovered by instalment",
+            "No negative net pay",
+            "Ledger account per pay component",
+            "Final settlement for leavers"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Rates change, so they are yours to set",
+          "paragraphs": [
+            "Statutory rates change, so confirm current EPF and ETF rates with the authorities and update them in Payroll Components. XionERP applies what you set to every pay run, rather than hiding rates inside the software."
+          ]
+        },
+        {
+          "heading": "Payroll that agrees with your books",
+          "paragraphs": [
+            "Each pay component has its own ledger account, so salaries, allowances and deductions land in the right place when the month is approved, in the same system as your sales, stock and VAT."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced in Sri Lankan rupees by number of users and every plan includes every module. Billed annually: Rs 2,999 a month for 1 user, Rs 8,997 for 3 users, Rs 14,995 for 5 users, Rs 29,990 for 10 users and Rs 44,985 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP handle EPF and ETF?",
+          "a": "Yes. The employee's EPF contribution of 8% is set up as a deduction for Sri Lankan staff, and ETF and other statutory items can be added in Payroll Components. Confirm current rates with the authorities."
+        },
+        {
+          "q": "Does it work out gratuity?",
+          "a": "Yes. Gratuity follows Sri Lanka's five-year minimum rule, and final settlement for leavers is worked out in the same system."
+        },
+        {
+          "q": "Can payroll make a bank file?",
+          "a": "Yes. A pay run gives a bank file listing each employee's net pay."
+        },
+        {
+          "q": "Does payroll post to the accounts?",
+          "a": "Yes. Each pay component has its own ledger account."
+        },
+        {
+          "q": "Is payroll an extra module?",
+          "a": "No. HR and payroll are included in every plan."
+        },
+        {
+          "q": "How much does payroll software cost in Sri Lanka?",
+          "a": "XionERP is Rs 2,999 a month for 1 user, billed annually, up to Rs 44,985 a month for 15 users, and payroll is included."
+        }
+      ],
+      "related": [
+        "payroll-software",
+        "erp-software-sri-lanka",
+        "best-erp-sri-lanka",
+        "accounting-software-sri-lanka",
+        "manufacturing-erp-sri-lanka",
+        "hr-payroll-and-recruitment"
+      ]
+    },
+    {
+      "slug": "pos-software-sri-lanka",
+      "kind": "country",
+      "title": "POS Software in Sri Lanka | Tills, Stock, Loyalty, LKR | XionERP",
+      "description": "Cloud POS software for Sri Lankan shops and showrooms: barcode tills, manager approvals, split payments, loyalty points, selling offline, and live stock shared with accounts in LKR.",
+      "eyebrow": "POS software in Sri Lanka",
+      "h1": "POS software for Sri Lankan shops and showrooms",
+      "intro": "XionERP's point of sale runs the till and the stock together: barcode scanning, split payments, manager approvals for discounts and voids, loyalty points, and a day report per till and cashier. Every sale posts to stock and to the ledger, and shops, warehouses and head office see the same figures. POS is included in every plan.",
+      "groups": [
+        {
+          "heading": "At the till",
+          "blurb": "Fast, accurate checkout.",
+          "items": [
+            "Barcode scanning and quick item search",
+            "Cash, card and split payments",
+            "Returns and exchanges",
+            "Multi-buy offers and bundle prices",
+            "Customer display",
+            "Receipts printed or sent on WhatsApp"
+          ]
+        },
+        {
+          "heading": "Control",
+          "blurb": "Know what happened at every till.",
+          "items": [
+            "Manager approval for discounts and voids",
+            "Supervisor PIN rules per user group",
+            "Day report per till and cashier",
+            "Selling with no internet, sent once the line is back"
+          ]
+        },
+        {
+          "heading": "Connected to the business",
+          "blurb": "One set of figures.",
+          "items": [
+            "Live stock across shops and warehouses",
+            "Loyalty points and gift vouchers",
+            "Sales post to the general ledger",
+            "Online store on the same stock"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why the till and the stock belong together",
+          "paragraphs": [
+            "When the till is a separate system, stock counts and sales figures drift apart and are matched by hand at month end. In XionERP a sale at the till moves stock in the right shop and posts to the ledger, so the owner sees the same day report the cashier closes against."
+          ]
+        },
+        {
+          "heading": "POS pricing in Sri Lanka",
+          "paragraphs": [
+            "Plans are priced in Sri Lankan rupees by number of users and every plan includes every module. Billed annually: Rs 2,999 a month for 1 user, Rs 8,997 for 3 users, Rs 14,995 for 5 users, Rs 29,990 for 10 users and Rs 44,985 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP include POS for Sri Lankan shops?",
+          "a": "Yes. Tills, bills, loyalty points, gift vouchers and a day report are included, and sales post to stock and the ledger."
+        },
+        {
+          "q": "Can the till work without internet?",
+          "a": "Yes. Selling with no internet is supported, and the sales are sent once the line is back."
+        },
+        {
+          "q": "Can I control discounts at the till?",
+          "a": "Yes. Discounts and voids can need manager approval, with supervisor PIN rules per user group."
+        },
+        {
+          "q": "Can several shops share one stock?",
+          "a": "Yes. Stock is live across shops and warehouses, so each till sells from the right location."
+        },
+        {
+          "q": "How much does POS software cost in Sri Lanka?",
+          "a": "XionERP is Rs 2,999 a month for 1 user, billed annually, up to Rs 44,985 a month for 15 users. POS is included in every plan."
+        },
+        {
+          "q": "Can I try it before I pay?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "pos-system",
+        "erp-software-sri-lanka",
+        "best-erp-sri-lanka",
+        "accounting-software-sri-lanka",
+        "payroll-software-sri-lanka",
+        "inventory-and-warehouse-management"
+      ]
+    },
+    {
+      "slug": "pos-software-uae",
+      "kind": "country",
+      "title": "POS Software in UAE | Showroom Tills, Stock, VAT | XionERP",
+      "description": "Cloud POS software for UAE shops and showrooms: barcode tills, manager approvals, split payments, loyalty points, selling offline, and live stock shared with accounts and VAT.",
+      "eyebrow": "POS software in the UAE",
+      "h1": "POS software for UAE shops and showrooms",
+      "intro": "XionERP's point of sale runs the till and the stock together: barcode scanning, split payments, manager approvals for discounts and voids, loyalty points, and a day report per till and cashier. Every sale posts to stock and to the ledger, and shops, warehouses and head office see the same figures. POS is included in every plan.",
+      "groups": [
+        {
+          "heading": "At the till",
+          "blurb": "Fast, accurate checkout.",
+          "items": [
+            "Barcode scanning and quick item search",
+            "Cash, card and split payments",
+            "Returns and exchanges",
+            "Multi-buy offers and bundle prices",
+            "Customer display",
+            "Receipts printed or sent on WhatsApp"
+          ]
+        },
+        {
+          "heading": "Control",
+          "blurb": "Know what happened at every till.",
+          "items": [
+            "Manager approval for discounts and voids",
+            "Supervisor PIN rules per user group",
+            "Day report per till and cashier",
+            "Selling with no internet, sent once the line is back"
+          ]
+        },
+        {
+          "heading": "Connected to the business",
+          "blurb": "One set of figures.",
+          "items": [
+            "Live stock across shops and warehouses",
+            "Loyalty points and gift vouchers",
+            "Sales post to the general ledger",
+            "Online store on the same stock"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why the till and the stock belong together",
+          "paragraphs": [
+            "When the till is a separate system, stock counts and sales figures drift apart and are matched by hand at month end. In XionERP a sale at the till moves stock in the right shop and posts to the ledger, so the owner sees the same day report the cashier closes against."
+          ]
+        },
+        {
+          "heading": "POS pricing in the UAE",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP include POS for UAE shops?",
+          "a": "Yes. Tills, bills, loyalty points, gift vouchers and a day report are included, and sales post to stock and the ledger."
+        },
+        {
+          "q": "Can the till work without internet?",
+          "a": "Yes. Selling with no internet is supported, and the sales are sent once the line is back."
+        },
+        {
+          "q": "Can I control discounts at the till?",
+          "a": "Yes. Discounts and voids can need manager approval, with supervisor PIN rules per user group."
+        },
+        {
+          "q": "Can several shops share one stock?",
+          "a": "Yes. Stock is live across shops and warehouses, so each till sells from the right location."
+        },
+        {
+          "q": "How much does POS software cost in the UAE?",
+          "a": "XionERP is $7.49 a month for 1 user, billed annually, up to $112.35 a month for 15 users. POS is included in every plan."
+        },
+        {
+          "q": "Can I try it before I pay?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "pos-system",
+        "erp-software-uae",
+        "best-erp-uae",
+        "accounting-software-uae",
+        "vat-software-uae",
         "inventory-and-warehouse-management"
       ]
     }

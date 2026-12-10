@@ -122,6 +122,15 @@ services:
         source: /solutions/best-erp-oman
         destination: /solutions/best-erp-oman/index.html
       - type: rewrite
+        source: /solutions/wps-payroll-software-oman
+        destination: /solutions/wps-payroll-software-oman/index.html
+      - type: rewrite
+        source: /solutions/accounting-software-oman
+        destination: /solutions/accounting-software-oman/index.html
+      - type: rewrite
+        source: /solutions/pos-software-oman
+        destination: /solutions/pos-software-oman/index.html
+      - type: rewrite
         source: /solutions/vat-software-oman
         destination: /solutions/vat-software-oman/index.html
       - type: rewrite
@@ -149,6 +158,9 @@ services:
         source: /solutions/best-erp-uae
         destination: /solutions/best-erp-uae/index.html
       - type: rewrite
+        source: /solutions/pos-software-uae
+        destination: /solutions/pos-software-uae/index.html
+      - type: rewrite
         source: /solutions/accounting-software-uae
         destination: /solutions/accounting-software-uae/index.html
       - type: rewrite
@@ -163,6 +175,12 @@ services:
       - type: rewrite
         source: /solutions/best-erp-sri-lanka
         destination: /solutions/best-erp-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/payroll-software-sri-lanka
+        destination: /solutions/payroll-software-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/pos-software-sri-lanka
+        destination: /solutions/pos-software-sri-lanka/index.html
       - type: rewrite
         source: /solutions/accounting-software-sri-lanka
         destination: /solutions/accounting-software-sri-lanka/index.html
