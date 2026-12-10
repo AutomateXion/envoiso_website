@@ -122,6 +122,12 @@ services:
         source: /solutions/best-erp-oman
         destination: /solutions/best-erp-oman/index.html
       - type: rewrite
+        source: /solutions/cloud-erp-oman
+        destination: /solutions/cloud-erp-oman/index.html
+      - type: rewrite
+        source: /solutions/inventory-management-software-oman
+        destination: /solutions/inventory-management-software-oman/index.html
+      - type: rewrite
         source: /solutions/wps-payroll-software-oman
         destination: /solutions/wps-payroll-software-oman/index.html
       - type: rewrite
@@ -143,6 +149,9 @@ services:
         source: /solutions/best-erp-qatar
         destination: /solutions/best-erp-qatar/index.html
       - type: rewrite
+        source: /solutions/inventory-management-software-qatar
+        destination: /solutions/inventory-management-software-qatar/index.html
+      - type: rewrite
         source: /solutions/wps-payroll-software-qatar
         destination: /solutions/wps-payroll-software-qatar/index.html
       - type: rewrite
@@ -157,6 +166,12 @@ services:
       - type: rewrite
         source: /solutions/best-erp-uae
         destination: /solutions/best-erp-uae/index.html
+      - type: rewrite
+        source: /solutions/cloud-erp-uae
+        destination: /solutions/cloud-erp-uae/index.html
+      - type: rewrite
+        source: /solutions/inventory-management-software-uae
+        destination: /solutions/inventory-management-software-uae/index.html
       - type: rewrite
         source: /solutions/pos-software-uae
         destination: /solutions/pos-software-uae/index.html
@@ -175,6 +190,15 @@ services:
       - type: rewrite
         source: /solutions/best-erp-sri-lanka
         destination: /solutions/best-erp-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/business-management-software-sri-lanka
+        destination: /solutions/business-management-software-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/cloud-erp-sri-lanka
+        destination: /solutions/cloud-erp-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/inventory-management-software-sri-lanka
+        destination: /solutions/inventory-management-software-sri-lanka/index.html
       - type: rewrite
         source: /solutions/payroll-software-sri-lanka
         destination: /solutions/payroll-software-sri-lanka/index.html
