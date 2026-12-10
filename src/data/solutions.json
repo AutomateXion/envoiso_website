@@ -468,7 +468,11 @@
       "related": [
         "accounting-and-e-invoicing",
         "manufacturing-erp",
-        "online-store-for-erp"
+        "online-store-for-erp",
+        "inventory-management-software-uae",
+        "inventory-management-software-qatar",
+        "inventory-management-software-sri-lanka",
+        "inventory-management-software-oman"
       ],
       "sections": [
         {
@@ -2251,7 +2255,9 @@
         "tally-alternative",
         "wps-payroll-software-oman",
         "accounting-software-oman",
-        "pos-software-oman"
+        "pos-software-oman",
+        "inventory-management-software-oman",
+        "cloud-erp-oman"
       ],
       "sections": [
         {
@@ -2423,7 +2429,8 @@
         "tally-alternative",
         "wps-payroll-software-qatar",
         "accounting-software-qatar",
-        "pos-software-qatar"
+        "pos-software-qatar",
+        "inventory-management-software-qatar"
       ],
       "sections": [
         {
@@ -2576,7 +2583,8 @@
         "pos-system",
         "wps-payroll-software-qatar",
         "accounting-software-qatar",
-        "pos-software-qatar"
+        "pos-software-qatar",
+        "inventory-management-software-qatar"
       ],
       "sections": [
         {
@@ -2718,7 +2726,9 @@
         "distribution-software-uae",
         "pos-system",
         "tally-alternative",
-        "pos-software-uae"
+        "pos-software-uae",
+        "inventory-management-software-uae",
+        "cloud-erp-uae"
       ],
       "sections": [
         {
@@ -3595,7 +3605,10 @@
         "tally-alternative",
         "erp-software-maldives",
         "payroll-software-sri-lanka",
-        "pos-software-sri-lanka"
+        "pos-software-sri-lanka",
+        "inventory-management-software-sri-lanka",
+        "cloud-erp-sri-lanka",
+        "business-management-software-sri-lanka"
       ],
       "sections": [
         {
@@ -5353,7 +5366,8 @@
         "payroll-software",
         "wps-payroll-software-qatar",
         "accounting-software-qatar",
-        "pos-software-qatar"
+        "pos-software-qatar",
+        "inventory-management-software-qatar"
       ]
     },
     {
@@ -5473,7 +5487,9 @@
         "zoho-books-alternative",
         "wps-payroll-software-oman",
         "accounting-software-oman",
-        "pos-software-oman"
+        "pos-software-oman",
+        "inventory-management-software-oman",
+        "cloud-erp-oman"
       ]
     },
     {
@@ -5591,7 +5607,9 @@
         "tally-alternative",
         "odoo-alternative",
         "zoho-books-alternative",
-        "pos-software-uae"
+        "pos-software-uae",
+        "inventory-management-software-uae",
+        "cloud-erp-uae"
       ]
     },
     {
@@ -5827,7 +5845,10 @@
         "odoo-alternative",
         "zoho-books-alternative",
         "payroll-software-sri-lanka",
-        "pos-software-sri-lanka"
+        "pos-software-sri-lanka",
+        "inventory-management-software-sri-lanka",
+        "cloud-erp-sri-lanka",
+        "business-management-software-sri-lanka"
       ]
     },
     {
@@ -6704,6 +6725,928 @@
         "accounting-software-uae",
         "vat-software-uae",
         "inventory-and-warehouse-management"
+      ]
+    },
+    {
+      "slug": "inventory-management-software-uae",
+      "kind": "country",
+      "title": "Inventory Management Software in UAE | Stock, Warehouses, VAT | XionERP",
+      "description": "Cloud inventory management software for the UAE: multiple warehouses, transfers, FIFO or average costing, batch and serial numbers, reorder levels, and stock that posts to accounts.",
+      "eyebrow": "Inventory management software in the UAE",
+      "h1": "Inventory management software for UAE businesses",
+      "intro": "XionERP tracks stock across shops, warehouses and locations in the UAE with FIFO or average costing, and ties purchasing, delivery notes and sales to the same stock and ledger, so you do not need a recount to trust the numbers. It is a full cloud ERP with inventory built in, used from a browser or phone in Dubai, Abu Dhabi, Sharjah and the other emirates.",
+      "groups": [
+        {
+          "heading": "Stock control",
+          "blurb": "Know what you hold, where.",
+          "items": [
+            "Products with barcodes",
+            "Multiple warehouses and locations",
+            "Stock transfers between locations",
+            "Stock adjustments",
+            "Reorder management",
+            "Batch, expiry and serial numbers"
+          ]
+        },
+        {
+          "heading": "Buying and receiving",
+          "blurb": "From order to shelf.",
+          "items": [
+            "Purchase orders",
+            "Goods receipt (GRN)",
+            "Supplier invoices matched to goods received",
+            "Landed cost on imports",
+            "Delivery notes",
+            "Purchase returns"
+          ]
+        },
+        {
+          "heading": "Reports and costing",
+          "blurb": "Numbers that match the screens.",
+          "items": [
+            "FIFO or average costing",
+            "Stock valuation",
+            "Stock movement and summary",
+            "Stock by location",
+            "Item profile report"
+          ]
+        },
+        {
+          "heading": "Connected to the business",
+          "blurb": "Stock is never a separate file.",
+          "items": [
+            "Sales and POS take stock from the right location",
+            "Online store on the same stock",
+            "Purchases and sales post to the ledger",
+            "Phone app for warehouse scanning"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why a stock spreadsheet stops working",
+          "paragraphs": [
+            "A spreadsheet cannot stop a transfer from a location that holds none of the item, cannot carry batch and serial numbers against every movement, and cannot post to the accounts. In XionERP a transfer can only take from a place that already holds the item, every movement is dated and attributed, and the figure on the shelf has a trail behind it."
+          ]
+        },
+        {
+          "heading": "Landed cost on imported goods",
+          "paragraphs": [
+            "Without landed cost a container of goods looks cheaper than it was, and the margin on every sale from it is overstated. XionERP carries landed cost into the item's cost so margins are worked out on what the goods really cost."
+          ]
+        },
+        {
+          "heading": "Inventory with the rest of the business in the UAE",
+          "paragraphs": [
+            "5% VAT is applied on every line, tax invoices carry your TRN, and the VAT return report comes from the ledger. XionERP makes e-invoice files in UBL 2.1, but sending them to an accredited service provider is not built yet, and there is no corporate tax filing module; your accountant works from the trial balance, profit and loss and balance sheet. Stock, sales, purchasing, accounts, HR and payroll share one set of data."
+          ]
+        },
+        {
+          "heading": "What it costs in the UAE",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP inventory management software for the UAE?",
+          "a": "Yes. XionERP is a cloud ERP with inventory built in: products, multiple warehouses and locations, transfers, adjustments and reorder management, tied to purchasing, sales and the ledger, for businesses in the UAE."
+        },
+        {
+          "q": "Can it manage more than one warehouse?",
+          "a": "Yes. XionERP supports multiple warehouses and locations and stock transfers between them."
+        },
+        {
+          "q": "Which costing methods does it support?",
+          "a": "FIFO and average costing."
+        },
+        {
+          "q": "Can it track batch, expiry and serial numbers?",
+          "a": "Yes. Items can carry batch, expiry and serial numbers, and every movement is dated and attributed."
+        },
+        {
+          "q": "Does stock update when I sell?",
+          "a": "Yes. Sales, POS and the online store take stock from the right location, and purchases and goods receipts add to it, with both posting to the ledger."
+        },
+        {
+          "q": "Which reports show my stock?",
+          "a": "Stock valuation, stock movement and summary, stock by location and an item profile report."
+        },
+        {
+          "q": "How much does inventory software cost in the UAE?",
+          "a": "XionERP is $7.49 a month for 1 user, billed annually, up to $112.35 a month for 15 users. Inventory is included in every plan."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "inventory-and-warehouse-management",
+        "erp-software-uae",
+        "best-erp-uae",
+        "vat-software-uae",
+        "accounting-software-uae",
+        "pos-software-uae"
+      ]
+    },
+    {
+      "slug": "inventory-management-software-oman",
+      "kind": "country",
+      "title": "Inventory Management Software in Oman | Stock, Warehouses, Costing | XionERP",
+      "description": "Cloud inventory management software for Oman: multiple warehouses, transfers, FIFO or average costing, batch and serial numbers, reorder levels, and stock that posts to accounts.",
+      "eyebrow": "Inventory management software in Oman",
+      "h1": "Inventory management software for Omani businesses",
+      "intro": "XionERP tracks stock across shops, warehouses and locations in Oman with FIFO or average costing, and ties purchasing, delivery notes and sales to the same stock and ledger, so you do not need a recount to trust the numbers. It is a full cloud ERP with inventory built in, used from a browser or phone in Muscat, Sohar, Salalah, Nizwa and across Oman.",
+      "groups": [
+        {
+          "heading": "Stock control",
+          "blurb": "Know what you hold, where.",
+          "items": [
+            "Products with barcodes",
+            "Multiple warehouses and locations",
+            "Stock transfers between locations",
+            "Stock adjustments",
+            "Reorder management",
+            "Batch, expiry and serial numbers"
+          ]
+        },
+        {
+          "heading": "Buying and receiving",
+          "blurb": "From order to shelf.",
+          "items": [
+            "Purchase orders",
+            "Goods receipt (GRN)",
+            "Supplier invoices matched to goods received",
+            "Landed cost on imports",
+            "Delivery notes",
+            "Purchase returns"
+          ]
+        },
+        {
+          "heading": "Reports and costing",
+          "blurb": "Numbers that match the screens.",
+          "items": [
+            "FIFO or average costing",
+            "Stock valuation",
+            "Stock movement and summary",
+            "Stock by location",
+            "Item profile report"
+          ]
+        },
+        {
+          "heading": "Connected to the business",
+          "blurb": "Stock is never a separate file.",
+          "items": [
+            "Sales and POS take stock from the right location",
+            "Online store on the same stock",
+            "Purchases and sales post to the ledger",
+            "Phone app for warehouse scanning"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why a stock spreadsheet stops working",
+          "paragraphs": [
+            "A spreadsheet cannot stop a transfer from a location that holds none of the item, cannot carry batch and serial numbers against every movement, and cannot post to the accounts. In XionERP a transfer can only take from a place that already holds the item, every movement is dated and attributed, and the figure on the shelf has a trail behind it."
+          ]
+        },
+        {
+          "heading": "Landed cost on imported goods",
+          "paragraphs": [
+            "Without landed cost a container of goods looks cheaper than it was, and the margin on every sale from it is overstated. XionERP carries landed cost into the item's cost so margins are worked out on what the goods really cost."
+          ]
+        },
+        {
+          "heading": "Inventory with the rest of the business in Oman",
+          "paragraphs": [
+            "Books are kept in OMR to three decimals and 5% VAT is applied as you work. XionERP makes e-invoice files in UBL 2.1 aligned with PINT-OM; sending them to your provider from inside XionERP is not built yet. Payroll exports the WPS SIF file. Stock, sales, purchasing, accounts, HR and payroll share one set of data."
+          ]
+        },
+        {
+          "heading": "What it costs in Oman",
+          "paragraphs": [
+            "Plans are priced in Omani rial by number of users and every plan includes every module. Billed annually: OMR 2.990 a month for 1 user, OMR 8.970 for 3 users, OMR 14.950 for 5 users, OMR 29.900 for 10 users and OMR 44.850 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP inventory management software for Oman?",
+          "a": "Yes. XionERP is a cloud ERP with inventory built in: products, multiple warehouses and locations, transfers, adjustments and reorder management, tied to purchasing, sales and the ledger, for businesses in Oman."
+        },
+        {
+          "q": "Can it manage more than one warehouse?",
+          "a": "Yes. XionERP supports multiple warehouses and locations and stock transfers between them."
+        },
+        {
+          "q": "Which costing methods does it support?",
+          "a": "FIFO and average costing."
+        },
+        {
+          "q": "Can it track batch, expiry and serial numbers?",
+          "a": "Yes. Items can carry batch, expiry and serial numbers, and every movement is dated and attributed."
+        },
+        {
+          "q": "Does stock update when I sell?",
+          "a": "Yes. Sales, POS and the online store take stock from the right location, and purchases and goods receipts add to it, with both posting to the ledger."
+        },
+        {
+          "q": "Which reports show my stock?",
+          "a": "Stock valuation, stock movement and summary, stock by location and an item profile report."
+        },
+        {
+          "q": "How much does inventory software cost in Oman?",
+          "a": "XionERP is OMR 2.990 a month for 1 user, billed annually, up to OMR 44.850 a month for 15 users. Inventory is included in every plan."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "inventory-and-warehouse-management",
+        "erp-software-oman",
+        "best-erp-oman",
+        "accounting-software-oman",
+        "wps-payroll-software-oman",
+        "pos-software-oman"
+      ]
+    },
+    {
+      "slug": "inventory-management-software-sri-lanka",
+      "kind": "country",
+      "title": "Inventory Management Software in Sri Lanka | Stock, Warehouses, Costing | XionERP",
+      "description": "Cloud inventory management software for Sri Lanka: multiple warehouses, transfers, FIFO or average costing, batch and serial numbers, reorder levels, and stock that posts to accounts.",
+      "eyebrow": "Inventory management software in Sri Lanka",
+      "h1": "Inventory management software for Sri Lankan businesses",
+      "intro": "XionERP tracks stock across shops, warehouses and locations in Sri Lanka with FIFO or average costing, and ties purchasing, delivery notes and sales to the same stock and ledger, so you do not need a recount to trust the numbers. It is a full cloud ERP with inventory built in, used from a browser or phone in Colombo, Kandy, Galle and across Sri Lanka.",
+      "groups": [
+        {
+          "heading": "Stock control",
+          "blurb": "Know what you hold, where.",
+          "items": [
+            "Products with barcodes",
+            "Multiple warehouses and locations",
+            "Stock transfers between locations",
+            "Stock adjustments",
+            "Reorder management",
+            "Batch, expiry and serial numbers"
+          ]
+        },
+        {
+          "heading": "Buying and receiving",
+          "blurb": "From order to shelf.",
+          "items": [
+            "Purchase orders",
+            "Goods receipt (GRN)",
+            "Supplier invoices matched to goods received",
+            "Landed cost on imports",
+            "Delivery notes",
+            "Purchase returns"
+          ]
+        },
+        {
+          "heading": "Reports and costing",
+          "blurb": "Numbers that match the screens.",
+          "items": [
+            "FIFO or average costing",
+            "Stock valuation",
+            "Stock movement and summary",
+            "Stock by location",
+            "Item profile report"
+          ]
+        },
+        {
+          "heading": "Connected to the business",
+          "blurb": "Stock is never a separate file.",
+          "items": [
+            "Sales and POS take stock from the right location",
+            "Online store on the same stock",
+            "Purchases and sales post to the ledger",
+            "Phone app for warehouse scanning"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why a stock spreadsheet stops working",
+          "paragraphs": [
+            "A spreadsheet cannot stop a transfer from a location that holds none of the item, cannot carry batch and serial numbers against every movement, and cannot post to the accounts. In XionERP a transfer can only take from a place that already holds the item, every movement is dated and attributed, and the figure on the shelf has a trail behind it."
+          ]
+        },
+        {
+          "heading": "Landed cost on imported goods",
+          "paragraphs": [
+            "Without landed cost a container of goods looks cheaper than it was, and the margin on every sale from it is overstated. XionERP carries landed cost into the item's cost so margins are worked out on what the goods really cost."
+          ]
+        },
+        {
+          "heading": "Inventory with the rest of the business in Sri Lanka",
+          "paragraphs": [
+            "Books are kept in LKR, VAT is built in at 18% with standard-rated, zero-rated and exempt lines, and payroll has EPF at 8% as an employee deduction with ETF and other statutory items you can add. Stock, sales, purchasing, accounts, HR and payroll share one set of data."
+          ]
+        },
+        {
+          "heading": "What it costs in Sri Lanka",
+          "paragraphs": [
+            "Plans are priced in Sri Lankan rupees by number of users and every plan includes every module. Billed annually: Rs 2,999 a month for 1 user, Rs 8,997 for 3 users, Rs 14,995 for 5 users, Rs 29,990 for 10 users and Rs 44,985 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP inventory management software for Sri Lanka?",
+          "a": "Yes. XionERP is a cloud ERP with inventory built in: products, multiple warehouses and locations, transfers, adjustments and reorder management, tied to purchasing, sales and the ledger, for businesses in Sri Lanka."
+        },
+        {
+          "q": "Can it manage more than one warehouse?",
+          "a": "Yes. XionERP supports multiple warehouses and locations and stock transfers between them."
+        },
+        {
+          "q": "Which costing methods does it support?",
+          "a": "FIFO and average costing."
+        },
+        {
+          "q": "Can it track batch, expiry and serial numbers?",
+          "a": "Yes. Items can carry batch, expiry and serial numbers, and every movement is dated and attributed."
+        },
+        {
+          "q": "Does stock update when I sell?",
+          "a": "Yes. Sales, POS and the online store take stock from the right location, and purchases and goods receipts add to it, with both posting to the ledger."
+        },
+        {
+          "q": "Which reports show my stock?",
+          "a": "Stock valuation, stock movement and summary, stock by location and an item profile report."
+        },
+        {
+          "q": "How much does inventory software cost in Sri Lanka?",
+          "a": "XionERP is Rs 2,999 a month for 1 user, billed annually, up to Rs 44,985 a month for 15 users. Inventory is included in every plan."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "inventory-and-warehouse-management",
+        "erp-software-sri-lanka",
+        "best-erp-sri-lanka",
+        "accounting-software-sri-lanka",
+        "payroll-software-sri-lanka",
+        "pos-software-sri-lanka"
+      ]
+    },
+    {
+      "slug": "inventory-management-software-qatar",
+      "kind": "country",
+      "title": "Inventory Management Software in Qatar | Stock, Warehouses, Costing | XionERP",
+      "description": "Cloud inventory management software for Qatar: multiple warehouses, transfers, FIFO or average costing, batch and serial numbers, reorder levels, and stock that posts to accounts.",
+      "eyebrow": "Inventory management software in Qatar",
+      "h1": "Inventory management software for Qatari businesses",
+      "intro": "XionERP tracks stock across shops, warehouses and locations in Qatar with FIFO or average costing, and ties purchasing, delivery notes and sales to the same stock and ledger, so you do not need a recount to trust the numbers. It is a full cloud ERP with inventory built in, used from a browser or phone in Doha, Al Rayyan, Lusail and across Qatar.",
+      "groups": [
+        {
+          "heading": "Stock control",
+          "blurb": "Know what you hold, where.",
+          "items": [
+            "Products with barcodes",
+            "Multiple warehouses and locations",
+            "Stock transfers between locations",
+            "Stock adjustments",
+            "Reorder management",
+            "Batch, expiry and serial numbers"
+          ]
+        },
+        {
+          "heading": "Buying and receiving",
+          "blurb": "From order to shelf.",
+          "items": [
+            "Purchase orders",
+            "Goods receipt (GRN)",
+            "Supplier invoices matched to goods received",
+            "Landed cost on imports",
+            "Delivery notes",
+            "Purchase returns"
+          ]
+        },
+        {
+          "heading": "Reports and costing",
+          "blurb": "Numbers that match the screens.",
+          "items": [
+            "FIFO or average costing",
+            "Stock valuation",
+            "Stock movement and summary",
+            "Stock by location",
+            "Item profile report"
+          ]
+        },
+        {
+          "heading": "Connected to the business",
+          "blurb": "Stock is never a separate file.",
+          "items": [
+            "Sales and POS take stock from the right location",
+            "Online store on the same stock",
+            "Purchases and sales post to the ledger",
+            "Phone app for warehouse scanning"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why a stock spreadsheet stops working",
+          "paragraphs": [
+            "A spreadsheet cannot stop a transfer from a location that holds none of the item, cannot carry batch and serial numbers against every movement, and cannot post to the accounts. In XionERP a transfer can only take from a place that already holds the item, every movement is dated and attributed, and the figure on the shelf has a trail behind it."
+          ]
+        },
+        {
+          "heading": "Landed cost on imported goods",
+          "paragraphs": [
+            "Without landed cost a container of goods looks cheaper than it was, and the margin on every sale from it is overstated. XionERP carries landed cost into the item's cost so margins are worked out on what the goods really cost."
+          ]
+        },
+        {
+          "heading": "Inventory with the rest of the business in Qatar",
+          "paragraphs": [
+            "Books are kept in Qatari riyal. Qatar has no VAT in force and no start date has been announced, so new Qatari companies start with no VAT rate. Payroll gives the WPS salary file (SIF), checked before upload. Stock, sales, purchasing, accounts, HR and payroll share one set of data."
+          ]
+        },
+        {
+          "heading": "What it costs in Qatar",
+          "paragraphs": [
+            "Plans are priced in Qatari riyal by number of users and every plan includes every module. Billed annually: QR 29 a month for 1 user, QR 87 for 3 users, QR 145 for 5 users, QR 290 for 10 users and QR 435 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP inventory management software for Qatar?",
+          "a": "Yes. XionERP is a cloud ERP with inventory built in: products, multiple warehouses and locations, transfers, adjustments and reorder management, tied to purchasing, sales and the ledger, for businesses in Qatar."
+        },
+        {
+          "q": "Can it manage more than one warehouse?",
+          "a": "Yes. XionERP supports multiple warehouses and locations and stock transfers between them."
+        },
+        {
+          "q": "Which costing methods does it support?",
+          "a": "FIFO and average costing."
+        },
+        {
+          "q": "Can it track batch, expiry and serial numbers?",
+          "a": "Yes. Items can carry batch, expiry and serial numbers, and every movement is dated and attributed."
+        },
+        {
+          "q": "Does stock update when I sell?",
+          "a": "Yes. Sales, POS and the online store take stock from the right location, and purchases and goods receipts add to it, with both posting to the ledger."
+        },
+        {
+          "q": "Which reports show my stock?",
+          "a": "Stock valuation, stock movement and summary, stock by location and an item profile report."
+        },
+        {
+          "q": "How much does inventory software cost in Qatar?",
+          "a": "XionERP is QR 29 a month for 1 user, billed annually, up to QR 435 a month for 15 users. Inventory is included in every plan."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "inventory-and-warehouse-management",
+        "erp-software-qatar",
+        "cloud-erp-qatar",
+        "best-erp-qatar",
+        "accounting-software-qatar",
+        "wps-payroll-software-qatar"
+      ]
+    },
+    {
+      "slug": "cloud-erp-uae",
+      "kind": "country",
+      "title": "Cloud ERP in UAE (2026) | 5% VAT and TRN | XionERP",
+      "description": "Cloud ERP for the UAE: accounts in AED, stock across branches, POS, field sales, HR and payroll, used from a browser or phone. From $7.49 a month for 1 user. 30-day free trial.",
+      "eyebrow": "Cloud ERP in the UAE",
+      "h1": "Cloud ERP for UAE companies",
+      "intro": "XionERP is cloud ERP software for trading, retail and service companies in the UAE. There is nothing to install: your team uses it from a browser or phone in Dubai, Abu Dhabi, Sharjah and the other emirates, with accounts in AED and stock, sales, service and HR on the same data.",
+      "groups": [
+        {
+          "heading": "Why cloud",
+          "blurb": "No server to look after.",
+          "items": [
+            "Use it from a browser or phone anywhere in the UAE",
+            "Branches, showrooms and head office on one stock",
+            "Several branches and legal entities, each with its own trial balance",
+            "Every plan includes every module"
+          ]
+        },
+        {
+          "heading": "The whole business",
+          "blurb": "One system, one record.",
+          "items": [
+            "Accounting and banking",
+            "Sales, quotations and CRM",
+            "Purchasing and imports",
+            "Inventory and warehouses",
+            "Point of sale",
+            "HR, attendance and payroll"
+          ]
+        },
+        {
+          "heading": "Local and day to day",
+          "blurb": "Built for how business runs here.",
+          "items": [
+            "5% VAT and TRN",
+            "Post-dated cheques tracked until they clear",
+            "Multi-currency for imports and exports",
+            "WhatsApp invoices and reminders"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What you get from cloud ERP in the UAE",
+          "paragraphs": [
+            "Many UAE trading and service companies run accounts, stock, payroll and sales in separate files. A cloud ERP puts them in one system, so an invoice, a stock movement and a ledger entry are the same record, and managers see the same figures from the showroom, the warehouse or their phone."
+          ]
+        },
+        {
+          "heading": "Tax and compliance",
+          "paragraphs": [
+            "5% VAT is applied on every line, tax invoices carry your TRN, and the VAT return report comes from the ledger. XionERP makes e-invoice files in UBL 2.1, but sending them to an accredited service provider is not built yet, and there is no corporate tax filing module; your accountant works from the trial balance, profit and loss and balance sheet. Confirm current rules with the authorities and your adviser."
+          ]
+        },
+        {
+          "heading": "Cloud or on-premise ERP for a UAE company",
+          "paragraphs": [
+            "Cloud ERP needs no server in your office, new users are added in minutes and everyone works on current data from a browser or phone. On-premise suits companies that must keep everything inside their own network. For most trading, retail and service companies, cloud is quicker to start and has no hardware to look after."
+          ]
+        },
+        {
+          "heading": "What cloud ERP costs in the UAE",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the best cloud ERP in the UAE?",
+          "a": "There is no single best cloud ERP. The right choice depends on size, trade and team. Our guide to the best ERP in the UAE sets out the kinds on offer and a checklist; XionERP suits small and mid-sized trading, retail and service companies."
+        },
+        {
+          "q": "What is cloud ERP?",
+          "a": "ERP software that runs online instead of on a server in your office. Accounts, stock, sales, service and HR share one set of data, and your team opens it from a browser or phone."
+        },
+        {
+          "q": "Is XionERP a cloud ERP for the UAE?",
+          "a": "Yes. It is cloud ERP software for trading, retail and service companies in the UAE, with accounts in AED and stock, sales, service and HR on the same data."
+        },
+        {
+          "q": "Can I use it on my phone?",
+          "a": "Yes. The full system works from a phone browser, and a phone app covers field sales, warehouse scanning and HR."
+        },
+        {
+          "q": "Can I run several branches or warehouses?",
+          "a": "Yes. XionERP supports several branches, warehouses and legal entities, each with its own trial balance, profit and loss and balance sheet."
+        },
+        {
+          "q": "How much does cloud ERP cost in the UAE?",
+          "a": "XionERP is $7.49 a month for 1 user, billed annually, up to $112.35 a month for 15 users. Every plan includes every module."
+        },
+        {
+          "q": "How do I try it?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "best-erp-uae",
+        "vat-software-uae",
+        "accounting-software-uae",
+        "pos-software-uae",
+        "distribution-software-uae",
+        "cloud-erp-solutions",
+        "cloud-erp-system",
+        "inventory-and-warehouse-management"
+      ]
+    },
+    {
+      "slug": "cloud-erp-oman",
+      "kind": "country",
+      "title": "Cloud ERP in Oman (2026) | OMR and 5% VAT | XionERP",
+      "description": "Cloud ERP for Oman: accounts in OMR, stock across branches, POS, field sales, HR and payroll, used from a browser or phone. From OMR 2.990 a month for 1 user. 30-day free trial.",
+      "eyebrow": "Cloud ERP in Oman",
+      "h1": "Cloud ERP for Omani companies",
+      "intro": "XionERP is cloud ERP software for trading, retail and service companies in Oman. There is nothing to install: your team uses it from a browser or phone in Muscat, Sohar, Salalah, Nizwa and across Oman, with accounts in OMR and stock, sales, service and HR on the same data.",
+      "groups": [
+        {
+          "heading": "Why cloud",
+          "blurb": "No server to look after.",
+          "items": [
+            "Use it from a browser or phone anywhere in Oman",
+            "Branches, showrooms and head office on one stock",
+            "Several branches and legal entities, each with its own trial balance",
+            "Every plan includes every module"
+          ]
+        },
+        {
+          "heading": "The whole business",
+          "blurb": "One system, one record.",
+          "items": [
+            "Accounting and banking",
+            "Sales, quotations and CRM",
+            "Purchasing and imports",
+            "Inventory and warehouses",
+            "Point of sale",
+            "HR, attendance and payroll"
+          ]
+        },
+        {
+          "heading": "Local and day to day",
+          "blurb": "Built for how business runs here.",
+          "items": [
+            "OMR and 5% VAT",
+            "Post-dated cheques tracked until they clear",
+            "Multi-currency for imports and exports",
+            "WhatsApp invoices and reminders"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What you get from cloud ERP in Oman",
+          "paragraphs": [
+            "Many Omani trading and service companies run accounts, stock, payroll and sales in separate files. A cloud ERP puts them in one system, so an invoice, a stock movement and a ledger entry are the same record, and managers see the same figures from the showroom, the warehouse or their phone."
+          ]
+        },
+        {
+          "heading": "Tax and compliance",
+          "paragraphs": [
+            "Books are kept in OMR to three decimals and 5% VAT is applied as you work. XionERP makes e-invoice files in UBL 2.1 aligned with PINT-OM; sending them to your provider from inside XionERP is not built yet. Payroll exports the WPS SIF file. Confirm current rules with the authorities and your adviser."
+          ]
+        },
+        {
+          "heading": "Cloud or on-premise ERP for a Omani company",
+          "paragraphs": [
+            "Cloud ERP needs no server in your office, new users are added in minutes and everyone works on current data from a browser or phone. On-premise suits companies that must keep everything inside their own network. For most trading, retail and service companies, cloud is quicker to start and has no hardware to look after."
+          ]
+        },
+        {
+          "heading": "What cloud ERP costs in Oman",
+          "paragraphs": [
+            "Plans are priced in Omani rial by number of users and every plan includes every module. Billed annually: OMR 2.990 a month for 1 user, OMR 8.970 for 3 users, OMR 14.950 for 5 users, OMR 29.900 for 10 users and OMR 44.850 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the best cloud ERP in Oman?",
+          "a": "There is no single best cloud ERP. The right choice depends on size, trade and team. Our guide to the best ERP in Oman sets out the kinds on offer and a checklist; XionERP suits small and mid-sized trading, retail and service companies."
+        },
+        {
+          "q": "What is cloud ERP?",
+          "a": "ERP software that runs online instead of on a server in your office. Accounts, stock, sales, service and HR share one set of data, and your team opens it from a browser or phone."
+        },
+        {
+          "q": "Is XionERP a cloud ERP for Oman?",
+          "a": "Yes. It is cloud ERP software for trading, retail and service companies in Oman, with accounts in OMR and stock, sales, service and HR on the same data."
+        },
+        {
+          "q": "Can I use it on my phone?",
+          "a": "Yes. The full system works from a phone browser, and a phone app covers field sales, warehouse scanning and HR."
+        },
+        {
+          "q": "Can I run several branches or warehouses?",
+          "a": "Yes. XionERP supports several branches, warehouses and legal entities, each with its own trial balance, profit and loss and balance sheet."
+        },
+        {
+          "q": "How much does cloud ERP cost in Oman?",
+          "a": "XionERP is OMR 2.990 a month for 1 user, billed annually, up to OMR 44.850 a month for 15 users. Every plan includes every module."
+        },
+        {
+          "q": "How do I try it?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data."
+        }
+      ],
+      "related": [
+        "erp-software-oman",
+        "best-erp-oman",
+        "accounting-software-oman",
+        "wps-payroll-software-oman",
+        "pos-software-oman",
+        "e-invoicing-software",
+        "cloud-erp-solutions",
+        "cloud-erp-system",
+        "inventory-and-warehouse-management"
+      ]
+    },
+    {
+      "slug": "cloud-erp-sri-lanka",
+      "kind": "country",
+      "title": "Cloud ERP in Sri Lanka (2026) | LKR, 18% VAT, EPF and ETF | XionERP",
+      "description": "Cloud ERP for Sri Lanka: accounts in LKR, stock across branches, POS, field sales, HR and payroll, used from a browser or phone. From Rs 2. 30-day free trial.",
+      "eyebrow": "Cloud ERP in Sri Lanka",
+      "h1": "Cloud ERP for Sri Lankan companies",
+      "intro": "XionERP is cloud ERP software for trading, retail and service companies in Sri Lanka. There is nothing to install: your team uses it from a browser or phone in Colombo, Kandy, Galle and across Sri Lanka, with accounts in LKR and stock, sales, service and HR on the same data.",
+      "groups": [
+        {
+          "heading": "Why cloud",
+          "blurb": "No server to look after.",
+          "items": [
+            "Use it from a browser or phone anywhere in Sri Lanka",
+            "Branches, showrooms and head office on one stock",
+            "Several branches and legal entities, each with its own trial balance",
+            "Every plan includes every module"
+          ]
+        },
+        {
+          "heading": "The whole business",
+          "blurb": "One system, one record.",
+          "items": [
+            "Accounting and banking",
+            "Sales, quotations and CRM",
+            "Purchasing and imports",
+            "Inventory and warehouses",
+            "Point of sale",
+            "HR, attendance and payroll"
+          ]
+        },
+        {
+          "heading": "Local and day to day",
+          "blurb": "Built for how business runs here.",
+          "items": [
+            "LKR, 18% VAT, EPF and ETF",
+            "Post-dated cheques tracked until they clear",
+            "Multi-currency for imports and exports",
+            "WhatsApp invoices and reminders"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What you get from cloud ERP in Sri Lanka",
+          "paragraphs": [
+            "Many Sri Lankan trading and service companies run accounts, stock, payroll and sales in separate files. A cloud ERP puts them in one system, so an invoice, a stock movement and a ledger entry are the same record, and managers see the same figures from the showroom, the warehouse or their phone."
+          ]
+        },
+        {
+          "heading": "Tax and compliance",
+          "paragraphs": [
+            "Books are kept in LKR, VAT is built in at 18% with standard-rated, zero-rated and exempt lines, and payroll has EPF at 8% as an employee deduction with ETF and other statutory items you can add. Confirm current rules with the authorities and your adviser."
+          ]
+        },
+        {
+          "heading": "Cloud or on-premise ERP for a Sri Lankan company",
+          "paragraphs": [
+            "Cloud ERP needs no server in your office, new users are added in minutes and everyone works on current data from a browser or phone. On-premise suits companies that must keep everything inside their own network. For most trading, retail and service companies, cloud is quicker to start and has no hardware to look after."
+          ]
+        },
+        {
+          "heading": "What cloud ERP costs in Sri Lanka",
+          "paragraphs": [
+            "Plans are priced in Sri Lankan rupees by number of users and every plan includes every module. Billed annually: Rs 2,999 a month for 1 user, Rs 8,997 for 3 users, Rs 14,995 for 5 users, Rs 29,990 for 10 users and Rs 44,985 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the best cloud ERP in Sri Lanka?",
+          "a": "There is no single best cloud ERP. The right choice depends on size, trade and team. Our guide to the best ERP in Sri Lanka sets out the kinds on offer and a checklist; XionERP suits small and mid-sized trading, retail and service companies."
+        },
+        {
+          "q": "What is cloud ERP?",
+          "a": "ERP software that runs online instead of on a server in your office. Accounts, stock, sales, service and HR share one set of data, and your team opens it from a browser or phone."
+        },
+        {
+          "q": "Is XionERP a cloud ERP for Sri Lanka?",
+          "a": "Yes. It is cloud ERP software for trading, retail and service companies in Sri Lanka, with accounts in LKR and stock, sales, service and HR on the same data."
+        },
+        {
+          "q": "Can I use it on my phone?",
+          "a": "Yes. The full system works from a phone browser, and a phone app covers field sales, warehouse scanning and HR."
+        },
+        {
+          "q": "Can I run several branches or warehouses?",
+          "a": "Yes. XionERP supports several branches, warehouses and legal entities, each with its own trial balance, profit and loss and balance sheet."
+        },
+        {
+          "q": "How much does cloud ERP cost in Sri Lanka?",
+          "a": "XionERP is Rs 2,999 a month for 1 user, billed annually, up to Rs 44,985 a month for 15 users. Every plan includes every module."
+        },
+        {
+          "q": "How do I try it?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data."
+        }
+      ],
+      "related": [
+        "erp-software-sri-lanka",
+        "best-erp-sri-lanka",
+        "accounting-software-sri-lanka",
+        "payroll-software-sri-lanka",
+        "pos-software-sri-lanka",
+        "manufacturing-erp-sri-lanka",
+        "cloud-erp-solutions",
+        "cloud-erp-system",
+        "inventory-and-warehouse-management"
+      ]
+    },
+    {
+      "slug": "business-management-software-sri-lanka",
+      "kind": "country",
+      "title": "Business Management Software in Sri Lanka (2026) | LKR, VAT, Stock | XionERP",
+      "description": "Business management software for Sri Lankan companies: accounts in LKR, 18% VAT, stock, sales, CRM, POS, HR and EPF/ETF payroll in one cloud system. From Rs 2,999 a month.",
+      "eyebrow": "Business management software in Sri Lanka",
+      "h1": "Business management software for Sri Lankan companies",
+      "intro": "XionERP brings finance, sales, CRM, inventory, purchasing, HR and payroll into one cloud system for Sri Lankan businesses, in rupees, with 18% VAT and EPF/ETF payroll set up. Head office, branches and the owner's phone all see the same figures.",
+      "groups": [
+        {
+          "heading": "Finance and tax",
+          "blurb": "Rupees and VAT.",
+          "items": [
+            "Books in LKR with multi-currency",
+            "VAT at 18%",
+            "Cheques and post-dated cheques",
+            "Bank reconciliation"
+          ]
+        },
+        {
+          "heading": "Sales and stock",
+          "blurb": "From quotation to delivery.",
+          "items": [
+            "Quotations, invoices and receipts",
+            "CRM and field sales",
+            "Inventory across branches and warehouses",
+            "Point of sale"
+          ]
+        },
+        {
+          "heading": "People",
+          "blurb": "Payroll that fits Sri Lanka.",
+          "items": [
+            "EPF at 8% as an employee deduction",
+            "ETF and other statutory items you can add",
+            "Gratuity under the five-year rule",
+            "Attendance and payslips"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Replacing disconnected tools",
+          "paragraphs": [
+            "As Sri Lankan businesses grow, spreadsheets, a separate accounts package and WhatsApp orders stop agreeing with one another. In XionERP an invoice, a stock movement and a ledger entry are the same record, so there is no month-end matching."
+          ]
+        },
+        {
+          "heading": "Who it suits",
+          "paragraphs": [
+            "Manufacturers that need recipes and batches, distributors that run vans and dealers, retailers and fashion businesses with several shops, electronics and IT traders that track serial numbers, and service companies with contracts and technician jobs."
+          ]
+        },
+        {
+          "heading": "What it costs in Sri Lanka",
+          "paragraphs": [
+            "Plans are priced in Sri Lankan rupees by number of users and every plan includes every module. Billed annually: Rs 2,999 a month for 1 user, Rs 8,997 for 3 users, Rs 14,995 for 5 users, Rs 29,990 for 10 users and Rs 44,985 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is business management software?",
+          "a": "Software that runs a company's finance, sales, stock, purchasing and people in one system instead of separate tools. An ERP such as XionERP is business management software."
+        },
+        {
+          "q": "Is XionERP business management software for Sri Lanka?",
+          "a": "Yes. It works in LKR, has VAT at 18%, EPF and ETF payroll components, cheque tracking, stock and POS, all in one cloud system."
+        },
+        {
+          "q": "Can I use it from my phone?",
+          "a": "Yes. The full system works from a phone browser, and a phone app covers field sales, warehouse scanning and HR."
+        },
+        {
+          "q": "Does it include every module?",
+          "a": "Yes. Every plan includes every module."
+        },
+        {
+          "q": "How much does it cost in Sri Lanka?",
+          "a": "XionERP is Rs 2,999 a month for 1 user, billed annually, up to Rs 44,985 a month for 15 users."
+        },
+        {
+          "q": "Can I try it first?",
+          "a": "Yes. There is a 30-day free trial with no credit card."
+        }
+      ],
+      "related": [
+        "erp-software-sri-lanka",
+        "cloud-erp-sri-lanka",
+        "best-erp-sri-lanka",
+        "accounting-software-sri-lanka",
+        "payroll-software-sri-lanka",
+        "inventory-management-software-sri-lanka",
+        "pos-software-sri-lanka"
       ]
     }
   ]
