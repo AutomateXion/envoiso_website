@@ -278,6 +278,21 @@ services:
         source: /solutions/quickbooks-alternative
         destination: /solutions/quickbooks-alternative/index.html
       - type: rewrite
+        source: /solutions/cloud-erp-saudi-arabia
+        destination: /solutions/cloud-erp-saudi-arabia/index.html
+      - type: rewrite
+        source: /solutions/accounting-software-saudi-arabia
+        destination: /solutions/accounting-software-saudi-arabia/index.html
+      - type: rewrite
+        source: /solutions/e-invoicing-uae
+        destination: /solutions/e-invoicing-uae/index.html
+      - type: rewrite
+        source: /solutions/e-invoicing-qatar
+        destination: /solutions/e-invoicing-qatar/index.html
+      - type: rewrite
+        source: /solutions/e-invoicing-sri-lanka
+        destination: /solutions/e-invoicing-sri-lanka/index.html
+      - type: rewrite
         source: /*
         destination: /index.html
     headers:

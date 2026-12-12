@@ -351,7 +351,10 @@
       "related": [
         "inventory-and-warehouse-management",
         "whatsapp-erp-integration",
-        "field-sales-and-crm"
+        "field-sales-and-crm",
+        "e-invoicing-software",
+        "e-invoicing-uae",
+        "accounting-software-saudi-arabia"
       ],
       "sections": [
         {
@@ -1335,7 +1338,10 @@
         "billing-and-invoicing-software",
         "erp-software-oman",
         "accounting-software-oman",
-        "vat-software-oman"
+        "vat-software-oman",
+        "e-invoicing-uae",
+        "e-invoicing-qatar",
+        "e-invoicing-sri-lanka"
       ],
       "sections": [
         {
@@ -2430,7 +2436,8 @@
         "wps-payroll-software-qatar",
         "accounting-software-qatar",
         "pos-software-qatar",
-        "inventory-management-software-qatar"
+        "inventory-management-software-qatar",
+        "e-invoicing-qatar"
       ],
       "sections": [
         {
@@ -2584,7 +2591,8 @@
         "wps-payroll-software-qatar",
         "accounting-software-qatar",
         "pos-software-qatar",
-        "inventory-management-software-qatar"
+        "inventory-management-software-qatar",
+        "e-invoicing-qatar"
       ],
       "sections": [
         {
@@ -2728,7 +2736,8 @@
         "tally-alternative",
         "pos-software-uae",
         "inventory-management-software-uae",
-        "cloud-erp-uae"
+        "cloud-erp-uae",
+        "e-invoicing-uae"
       ],
       "sections": [
         {
@@ -2791,10 +2800,10 @@
     {
       "slug": "accounting-software-uae",
       "kind": "country",
-      "title": "Accounting Software in the UAE | AED, VAT, PDC Cheques | XionERP",
-      "description": "Cloud accounting software for the UAE: AED books, 5% VAT with TRN, post-dated cheques, bank and card reconciliation and financial statements with stock and sales.",
+      "title": "Accounting Software in the UAE & Dubai | AED, 5% VAT | XionERP",
+      "description": "Cloud accounting software and accounting system for the UAE and Dubai: AED books, 5% VAT with TRN, post-dated cheques, bank and card reconciliation and financial statements with stock and sales.",
       "eyebrow": "Accounting software in the UAE",
-      "h1": "Cloud accounting software for UAE businesses",
+      "h1": "Cloud accounting software and accounting system for UAE businesses",
       "intro": "XionERP keeps your books in dirhams with 5% VAT, your TRN on every tax invoice, post-dated cheques, bank and card reconciliation, multi-currency for imports and the financial statements, in the same cloud system as sales, stock and payroll.",
       "groups": [
         {
@@ -2869,7 +2878,9 @@
         "vat-software-uae",
         "accounting-and-e-invoicing",
         "tally-alternative",
-        "pos-software-uae"
+        "pos-software-uae",
+        "e-invoicing-uae",
+        "cloud-erp-uae"
       ],
       "sections": [
         {
@@ -2953,7 +2964,8 @@
         "erp-software-uae",
         "accounting-software-uae",
         "e-invoicing-software",
-        "accounting-and-e-invoicing"
+        "accounting-and-e-invoicing",
+        "e-invoicing-uae"
       ],
       "sections": [
         {
@@ -3191,7 +3203,9 @@
         "erp-software-oman",
         "accounting-software-uae",
         "vat-software-uae",
-        "distribution-software-uae"
+        "distribution-software-uae",
+        "cloud-erp-uae",
+        "e-invoicing-uae"
       ]
     },
     {
@@ -3348,7 +3362,9 @@
         "erp-software-uae",
         "erp-software-bahrain",
         "tally-alternative",
-        "payroll-software"
+        "payroll-software",
+        "cloud-erp-saudi-arabia",
+        "accounting-software-saudi-arabia"
       ]
     },
     {
@@ -3608,7 +3624,8 @@
         "pos-software-sri-lanka",
         "inventory-management-software-sri-lanka",
         "cloud-erp-sri-lanka",
-        "business-management-software-sri-lanka"
+        "business-management-software-sri-lanka",
+        "e-invoicing-sri-lanka"
       ],
       "sections": [
         {
@@ -3672,9 +3689,9 @@
       "slug": "accounting-software-sri-lanka",
       "kind": "country",
       "title": "Accounting Software in Sri Lanka (2026) | LKR, 18% VAT | XionERP",
-      "description": "Cloud accounting software for Sri Lanka from Rs 2,999 a month: books in LKR, 18% VAT, post-dated cheques, bank reconciliation and financial statements. 30-day free trial, no card.",
+      "description": "Cloud accounting software and accounting system for Sri Lanka from Rs 2,999 a month: books in LKR, 18% VAT, post-dated cheques, bank reconciliation and financial statements. 30-day free trial, no card.",
       "eyebrow": "Accounting software in Sri Lanka",
-      "h1": "Cloud accounting software for Sri Lankan businesses",
+      "h1": "Cloud accounting software and accounting system for Sri Lankan businesses",
       "intro": "XionERP keeps your books in Sri Lankan rupees, with VAT, cheques and post-dated cheques, bank reconciliation, multi-currency for imports and the financial statements, in the same cloud system as sales, stock and payroll. Every invoice and bill posts to the ledger as it is made.",
       "groups": [
         {
@@ -3751,7 +3768,9 @@
         "tally-alternative",
         "payroll-software-sri-lanka",
         "pos-software-sri-lanka",
-        "best-erp-sri-lanka"
+        "best-erp-sri-lanka",
+        "e-invoicing-sri-lanka",
+        "cloud-erp-sri-lanka"
       ],
       "sections": [
         {
@@ -4938,7 +4957,8 @@
         "erp-software",
         "what-is-an-erp-system",
         "ai-enabled-cloud-erp",
-        "erp-software-uae"
+        "erp-software-uae",
+        "cloud-erp-saudi-arabia"
       ]
     },
     {
@@ -5367,7 +5387,8 @@
         "wps-payroll-software-qatar",
         "accounting-software-qatar",
         "pos-software-qatar",
-        "inventory-management-software-qatar"
+        "inventory-management-software-qatar",
+        "e-invoicing-qatar"
       ]
     },
     {
@@ -5609,7 +5630,8 @@
         "zoho-books-alternative",
         "pos-software-uae",
         "inventory-management-software-uae",
-        "cloud-erp-uae"
+        "cloud-erp-uae",
+        "e-invoicing-uae"
       ]
     },
     {
@@ -5725,7 +5747,9 @@
         "cloud-erp-solutions",
         "tally-alternative",
         "odoo-alternative",
-        "zoho-books-alternative"
+        "zoho-books-alternative",
+        "cloud-erp-saudi-arabia",
+        "accounting-software-saudi-arabia"
       ]
     },
     {
@@ -5848,7 +5872,8 @@
         "pos-software-sri-lanka",
         "inventory-management-software-sri-lanka",
         "cloud-erp-sri-lanka",
-        "business-management-software-sri-lanka"
+        "business-management-software-sri-lanka",
+        "e-invoicing-sri-lanka"
       ]
     },
     {
@@ -5960,10 +5985,10 @@
     {
       "slug": "accounting-software-qatar",
       "kind": "country",
-      "title": "Accounting Software in Qatar | QAR, Bank Reconciliation | XionERP",
-      "description": "Cloud accounting software for Qatar: books in Qatari riyal, bank reconciliation from QNB, Commercial Bank of Qatar and Masraf Al Rayan statements, post-dated cheques and financial statements.",
+      "title": "Accounting Software in Qatar (2026) | QAR, Bank Reconciliation | XionERP",
+      "description": "Cloud accounting software and accounting system for Qatar: books in Qatari riyal, bank reconciliation from QNB, Commercial Bank of Qatar and Masraf Al Rayan statements, post-dated cheques and financial statements.",
       "eyebrow": "Accounting software in Qatar",
-      "h1": "Cloud accounting software for Qatari businesses",
+      "h1": "Cloud accounting software and accounting system for Qatari businesses",
       "intro": "XionERP keeps your books in Qatari riyal with multi-currency for imports, bank reconciliation from your bank's PDF statement, post-dated cheques, delivery-app and gateway reconciliation, and the financial statements, in the same cloud system as sales, stock and payroll.",
       "groups": [
         {
@@ -6059,7 +6084,8 @@
         "best-erp-qatar",
         "wps-payroll-software-qatar",
         "pos-software-qatar",
-        "accounting-and-e-invoicing"
+        "accounting-and-e-invoicing",
+        "e-invoicing-qatar"
       ]
     },
     {
@@ -6258,9 +6284,9 @@
       "slug": "accounting-software-oman",
       "kind": "country",
       "title": "Accounting Software in Oman | OMR, 5% VAT, Cheques | XionERP",
-      "description": "Cloud accounting software for Oman: books in OMR to three decimals, 5% VAT returns, post-dated cheques, bank reconciliation and e-invoice files, in the same system as stock and sales.",
+      "description": "Cloud accounting software and accounting system for Oman: books in OMR to three decimals, 5% VAT returns, post-dated cheques, bank reconciliation and e-invoice files, in the same system as stock and sales.",
       "eyebrow": "Accounting software in Oman",
-      "h1": "Cloud accounting software for Omani businesses",
+      "h1": "Cloud accounting software and accounting system for Omani businesses",
       "intro": "XionERP keeps your books in Omani rial to three decimals, with 5% VAT, post-dated cheques, bank reconciliation, multi-currency for imports and the financial statements, in the same cloud system as sales, stock and payroll. Every invoice and bill posts to the ledger as it is made.",
       "groups": [
         {
@@ -6356,7 +6382,8 @@
         "vat-software-oman",
         "e-invoicing-software",
         "wps-payroll-software-oman",
-        "pos-software-oman"
+        "pos-software-oman",
+        "cloud-erp-oman"
       ]
     },
     {
@@ -7330,7 +7357,8 @@
         "distribution-software-uae",
         "cloud-erp-solutions",
         "cloud-erp-system",
-        "inventory-and-warehouse-management"
+        "inventory-and-warehouse-management",
+        "e-invoicing-uae"
       ]
     },
     {
@@ -7550,7 +7578,8 @@
         "manufacturing-erp-sri-lanka",
         "cloud-erp-solutions",
         "cloud-erp-system",
-        "inventory-and-warehouse-management"
+        "inventory-and-warehouse-management",
+        "e-invoicing-sri-lanka"
       ]
     },
     {
@@ -7647,6 +7676,596 @@
         "payroll-software-sri-lanka",
         "inventory-management-software-sri-lanka",
         "pos-software-sri-lanka"
+      ]
+    },
+    {
+      "slug": "cloud-erp-saudi-arabia",
+      "kind": "country",
+      "title": "Cloud ERP in Saudi Arabia (2026) | SAR and 15% VAT | XionERP",
+      "description": "Cloud ERP for Saudi Arabia: books in SAR, 15% VAT, stock across branches, POS, CRM, HR and payroll from a browser or phone. From $7.49 per user a month. 30-day free trial.",
+      "eyebrow": "Cloud ERP in Saudi Arabia",
+      "h1": "Cloud ERP for Saudi companies",
+      "intro": "XionERP is cloud ERP software for trading, retail and service companies in Saudi Arabia. There is nothing to install: your team uses it from a browser or phone in Riyadh, Jeddah, Dammam and every other city, with the books in SAR, 15% VAT on each line, and stock, sales, purchasing and HR on the same data.",
+      "groups": [
+        {
+          "heading": "Why cloud",
+          "blurb": "No server to look after.",
+          "items": [
+            "Use it from a browser or phone anywhere in the Kingdom",
+            "Branches, showrooms and warehouses on one stock",
+            "Several branches and legal entities, each with its own trial balance",
+            "New users added in minutes",
+            "Every plan includes every module"
+          ]
+        },
+        {
+          "heading": "The whole business",
+          "blurb": "One system, one record.",
+          "items": [
+            "Accounting, banking and cheques",
+            "Sales, quotations and CRM",
+            "Purchasing and imports",
+            "Inventory and warehouses",
+            "Point of sale",
+            "HR, attendance and payroll",
+            "Manufacturing with BOM and costing"
+          ]
+        },
+        {
+          "heading": "Local and day to day",
+          "blurb": "Built for how business runs here.",
+          "items": [
+            "15% VAT, zero-rated and exempt lines",
+            "VAT registration number on every tax invoice",
+            "Company name in Arabic on bilingual documents",
+            "Multi-currency for imports in USD, AED or CNY",
+            "WhatsApp invoices and reminders"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What you get from cloud ERP in Saudi Arabia",
+          "paragraphs": [
+            "Many Saudi trading and service companies keep accounts, stock, payroll and sales in separate files or separate programs. A cloud ERP puts them in one system, so an invoice, a stock movement and a ledger entry are the same record, and managers see the same figures from the showroom, the warehouse or their phone.",
+            "Because XionERP runs in the cloud, a branch in Jeddah and a warehouse in Dammam work on the same stock as head office in Riyadh, without a server or a VPN."
+          ]
+        },
+        {
+          "heading": "Tax and e-invoicing in Saudi Arabia",
+          "paragraphs": [
+            "VAT is applied at 15% on every line, tax invoices carry your VAT registration number, and the VAT return report comes from the ledger.",
+            "Saudi Arabia's e-invoicing integration phase connects invoicing systems to the Zakat, Tax and Customs Authority's Fatoora platform in waves by turnover. The 25th wave covers taxpayers with taxable turnover above SAR 187,500 in any of 2022 to 2025, with an integration deadline of 1 February 2027. XionERP does not connect to Fatoora yet. If your company is in an integration wave, talk to us before you choose so we can tell you plainly where we stand. Confirm your wave with ZATCA."
+          ]
+        },
+        {
+          "heading": "Cloud or on-premise ERP for a Saudi company",
+          "paragraphs": [
+            "Cloud ERP needs no server in your office, new users are added in minutes and everyone works on current data from a browser or phone. On-premise suits companies that must keep everything inside their own network. For most trading, retail and service companies, cloud is quicker to start and has no hardware to look after."
+          ]
+        },
+        {
+          "heading": "What cloud ERP costs in Saudi Arabia",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        },
+        {
+          "heading": "A first month on XionERP",
+          "steps": [
+            [
+              "Set the company once",
+              "Company Settings holds the name in English and Arabic, the VAT registration number and the authorised signatory that every document prints. New Saudi companies start at 15% VAT."
+            ],
+            [
+              "Load your lists",
+              "Import products, customers, suppliers and opening balances from Excel, or start clean with a chart of accounts ready to use."
+            ],
+            [
+              "Sell and buy",
+              "Quotations, sales invoices, purchase orders and goods received all move stock and post to the ledger when they are saved."
+            ],
+            [
+              "Pay the team",
+              "A pay run makes the payslips, posts the wages and gives a bank file with each employee's IBAN and net pay."
+            ],
+            [
+              "Close the month",
+              "The trial balance, profit and loss, balance sheet and VAT return report come straight from what your team has entered."
+            ]
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the best cloud ERP in Saudi Arabia?",
+          "a": "There is no single best cloud ERP. The right choice depends on your size, trade and whether you are in an e-invoicing integration wave. Our guide to the best ERP in Saudi Arabia sets out the kinds on offer and a checklist. XionERP suits small and mid-sized trading, retail and service companies."
+        },
+        {
+          "q": "What is cloud ERP?",
+          "a": "ERP software that runs online instead of on a server in your office. Accounts, stock, sales, service and HR share one set of data, and your team opens it from a browser or phone."
+        },
+        {
+          "q": "Does XionERP support 15% VAT?",
+          "a": "Yes. New Saudi companies start at 15%, each line can be standard-rated, zero-rated or exempt, and the VAT return report totals output and input VAT for the period."
+        },
+        {
+          "q": "Does XionERP connect to ZATCA's Fatoora platform?",
+          "a": "Not yet. If your company falls in an integration wave, talk to us before you choose so we can tell you plainly where we stand."
+        },
+        {
+          "q": "Can I use it on my phone?",
+          "a": "Yes. The full system works from a phone browser, and a phone app covers field sales, warehouse scanning and HR."
+        },
+        {
+          "q": "How much does cloud ERP cost in Saudi Arabia?",
+          "a": "XionERP is $7.49 per user a month, billed annually, and every plan includes every module."
+        },
+        {
+          "q": "How do I try it?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data."
+        }
+      ],
+      "related": [
+        "erp-software-saudi-arabia",
+        "best-erp-saudi-arabia",
+        "accounting-software-saudi-arabia",
+        "cloud-erp-solutions",
+        "cloud-erp-system",
+        "inventory-and-warehouse-management",
+        "pos-system",
+        "payroll-software",
+        "cloud-erp-uae"
+      ]
+    },
+    {
+      "slug": "accounting-software-saudi-arabia",
+      "kind": "country",
+      "title": "Accounting Software in Saudi Arabia | SAR, 15% VAT | XionERP",
+      "description": "Cloud accounting software and accounting system for Saudi Arabia: SAR books, 15% VAT returns, cheques, bank reconciliation and financial statements, with stock and sales in one system.",
+      "eyebrow": "Accounting software in Saudi Arabia",
+      "h1": "Cloud accounting software and accounting system for Saudi businesses",
+      "intro": "XionERP keeps your books in Saudi riyals with 15% VAT, your VAT number on every tax invoice, cheques, bank reconciliation, multi-currency for imports and the financial statements, in the same cloud system as sales, stock and payroll.",
+      "groups": [
+        {
+          "heading": "Books in SAR",
+          "blurb": "The ledger every other module posts to.",
+          "items": [
+            "Chart of accounts and general ledger",
+            "Journal, payment and contra vouchers",
+            "Financial years and opening balances",
+            "Several companies under one login"
+          ]
+        },
+        {
+          "heading": "VAT and currency",
+          "blurb": "Riyals at home, other currencies for trade.",
+          "items": [
+            "15% VAT, zero-rated and exempt lines",
+            "VAT number printed on tax invoices",
+            "VAT return report from the ledger",
+            "Multi-currency with exchange gain and loss posted for you"
+          ]
+        },
+        {
+          "heading": "Banks and cheques",
+          "blurb": "How Saudi trade gets paid.",
+          "items": [
+            "Received and issued cheques",
+            "Post-dated cheques tracked until they clear or bounce",
+            "Bank reconciliation with statement setup",
+            "Card and payment reconciliation"
+          ]
+        },
+        {
+          "heading": "Statements and checks",
+          "blurb": "Figures that match the screens.",
+          "items": [
+            "Trial balance and profit and loss",
+            "Balance sheet and cash flow",
+            "Customer and supplier statements and ageing",
+            "Accounting Health and Missing Entries checks"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "An accounting system that does not need re-keying",
+          "paragraphs": [
+            "A sales invoice, a supplier bill, a receipt and a stock movement all post to the ledger when they are saved, so the trial balance is the sum of what your team has done. There is no month-end job of copying figures from a sales package into an accounts package.",
+            "Because the accounts sit in the same system as stock and sales, the cost of goods sold comes from the real cost of the stock that went out, not from a manual journal."
+          ]
+        },
+        {
+          "heading": "VAT, Zakat and e-invoicing",
+          "paragraphs": [
+            "VAT is applied at 15% on each line, and the VAT return report totals output and input VAT for the period from your invoices and bills.",
+            "XionERP has no Zakat return module and does not connect to ZATCA's Fatoora platform yet. Your accountant works from the trial balance, profit and loss and balance sheet. If your company is in an e-invoicing integration wave, talk to us before you choose. Confirm your filing requirements with your tax adviser."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP accounting software for Saudi Arabia?",
+          "a": "Yes. Books are kept in SAR, VAT is built in at 15%, your VAT number prints on tax invoices, cheques are tracked, and the accounts sit in the same system as sales, stock and payroll."
+        },
+        {
+          "q": "Is it an accounting system or a full ERP?",
+          "a": "Both. You can start with accounting only, and sales, stock, purchasing, POS and payroll are already in the same system when you need them. Every plan includes every module."
+        },
+        {
+          "q": "Does it prepare the VAT return?",
+          "a": "The VAT return report totals output and input VAT for the period from your invoices and bills, ready for your filing."
+        },
+        {
+          "q": "Does it connect to Fatoora?",
+          "a": "Not yet. If your company falls in an e-invoicing integration wave, talk to us before you choose."
+        },
+        {
+          "q": "Can I keep books in riyals and trade in dollars?",
+          "a": "Yes. Exchange differences post automatically."
+        },
+        {
+          "q": "How do I try it?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo."
+        }
+      ],
+      "related": [
+        "erp-software-saudi-arabia",
+        "cloud-erp-saudi-arabia",
+        "best-erp-saudi-arabia",
+        "accounting-and-e-invoicing",
+        "zoho-books-alternative",
+        "tally-alternative",
+        "quickbooks-alternative"
+      ]
+    },
+    {
+      "slug": "e-invoicing-uae",
+      "kind": "country",
+      "title": "E-Invoicing in the UAE (2026): Dates and What to Prepare | XionERP",
+      "description": "UAE e-invoicing explained: the 2027 dates, PINT AE format, accredited service providers, what your ERP needs and where XionERP stands. A plain guide.",
+      "eyebrow": "E-invoicing in the UAE",
+      "h1": "E-invoicing in the UAE: what is required, and when",
+      "intro": "The UAE is moving business invoices from PDF and paper to structured e-invoices sent through accredited service providers on the Peppol network. This guide sets out the dates, what an e-invoice is, what your accounting or ERP software needs to do, and where XionERP stands today.",
+      "groups": [
+        {
+          "heading": "The dates",
+          "blurb": "Set by Ministry of Finance decisions.",
+          "items": [
+            "Pilot and voluntary use from 1 July 2026",
+            "Revenue of AED 50 million or more: e-invoicing from 1 January 2027",
+            "Revenue below AED 50 million: appoint a provider by 31 March 2027, e-invoicing from 1 July 2027",
+            "Government entities: from 1 October 2027"
+          ]
+        },
+        {
+          "heading": "How it works",
+          "blurb": "The model the UAE has chosen.",
+          "items": [
+            "Structured e-invoices in the PINT AE format (UBL 2.1)",
+            "Sent through an Accredited Service Provider (ASP)",
+            "Peppol network between sender and buyer",
+            "Invoice data reported to the Federal Tax Authority",
+            "A PDF alone is not an e-invoice"
+          ]
+        },
+        {
+          "heading": "Where XionERP stands",
+          "blurb": "Said plainly.",
+          "items": [
+            "5% VAT, TRN and tax invoices today",
+            "UBL 2.1 e-invoice files made today for Oman's Peppol-based scheme",
+            "PINT AE files and a connection to a UAE ASP are not built yet",
+            "Plan: connect through an accredited service provider"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What changes for a UAE business",
+          "paragraphs": [
+            "Today most UAE companies send a PDF tax invoice by email. Under e-invoicing, the invoice data goes from your system to your accredited service provider in a set format, across the Peppol network to your customer's provider, and the tax data is reported to the Federal Tax Authority. Your software has to produce clean, complete invoice data every time: your TRN, the buyer's details, each line's VAT treatment and the totals.",
+            "The dates depend on revenue, not on VAT registration. Larger businesses start on 1 January 2027 and the rest on 1 July 2027. Check the current Ministry of Finance decisions with your adviser, because dates and penalties have been revised during 2026."
+          ]
+        },
+        {
+          "heading": "What to ask your ERP or accounting software supplier",
+          "steps": [
+            [
+              "Does it make PINT AE files?",
+              "The e-invoice must be in the UAE's PINT AE format, made from the sales invoice you already raise, not typed again."
+            ],
+            [
+              "Which provider does it connect to?",
+              "Only accredited service providers on the Ministry of Finance list may send e-invoices. Ask which one your software connects to, and whether the provider's fees are separate."
+            ],
+            [
+              "Does it check the data first?",
+              "Missing TRNs, buyer addresses or VAT codes are the usual reasons an e-invoice is rejected. Good software flags them before sending."
+            ],
+            [
+              "What happens to credit notes and returns?",
+              "Credit notes are e-invoices too, so they need the same format and route."
+            ],
+            [
+              "Is your master data clean?",
+              "Customer TRNs, addresses and product VAT categories are worth fixing now, whatever software you use."
+            ]
+          ]
+        },
+        {
+          "heading": "Where XionERP stands today",
+          "paragraphs": [
+            "XionERP handles UAE VAT at 5%, prints your TRN on tax invoices and keeps the VAT return report in the same ledger as sales, stock and payroll. It already makes UBL 2.1 e-invoice files for Oman's Peppol-based scheme, which is the same family of format as PINT AE.",
+            "PINT AE files and the connection to a UAE accredited service provider are not built yet. Our plan is to connect through an accredited provider rather than become one. If your company starts on 1 January 2027, talk to us before you choose so we can tell you plainly where we stand on timing."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When does e-invoicing start in the UAE?",
+          "a": "Pilot and voluntary use began on 1 July 2026. Businesses with revenue of AED 50 million or more start on 1 January 2027, the rest on 1 July 2027, and government entities on 1 October 2027. Confirm the current dates with the Ministry of Finance."
+        },
+        {
+          "q": "Does e-invoicing apply only to VAT-registered businesses?",
+          "a": "The phases are set by revenue, so check with your adviser even if you are not VAT registered."
+        },
+        {
+          "q": "What is PINT AE?",
+          "a": "PINT AE is the UAE's version of the Peppol invoice format, based on UBL 2.1 XML."
+        },
+        {
+          "q": "What is an Accredited Service Provider?",
+          "a": "A company approved by the Ministry of Finance to send and receive e-invoices on your behalf over the Peppol network and report the data to the Federal Tax Authority."
+        },
+        {
+          "q": "Can XionERP send UAE e-invoices today?",
+          "a": "Not yet. XionERP makes UBL 2.1 files for Oman's scheme today, but PINT AE files and the connection to a UAE provider are not built yet. Talk to us about timing."
+        },
+        {
+          "q": "Is a PDF invoice still valid?",
+          "a": "Under the e-invoicing rules a PDF on its own is not an e-invoice. You can still send a PDF copy to your customer for reference."
+        },
+        {
+          "q": "What should I do now?",
+          "a": "Clean your customer TRNs, addresses and product VAT categories, find out which phase you are in, and ask your software supplier which accredited provider it will use."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "accounting-software-uae",
+        "vat-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "erp-software-dubai",
+        "e-invoicing-software"
+      ]
+    },
+    {
+      "slug": "e-invoicing-qatar",
+      "kind": "country",
+      "title": "E-Invoicing in Qatar (2026): Law Status and How to Prepare | XionERP",
+      "description": "Qatar e-invoicing explained: what the Cabinet approved in May 2026, what is still to be published, and how to get your invoicing and ERP ready. A plain guide.",
+      "eyebrow": "E-invoicing in Qatar",
+      "h1": "E-invoicing in Qatar: where the law stands and how to prepare",
+      "intro": "Qatar's Cabinet approved a draft e-invoicing law and its executive regulations on 6 May 2026. The start date, the technical model and the file format have not been published yet. This guide sets out what is confirmed, what is only expected, and what a Qatari business can do now.",
+      "groups": [
+        {
+          "heading": "Confirmed",
+          "blurb": "What has been announced.",
+          "items": [
+            "Cabinet approval of the draft law and regulations on 6 May 2026",
+            "Prepared by the Ministry of Finance with the General Tax Authority",
+            "Further steps before it takes effect"
+          ]
+        },
+        {
+          "heading": "Not yet published",
+          "blurb": "Watch the General Tax Authority.",
+          "items": [
+            "The start date and any phases",
+            "Clearance or reporting model",
+            "File format and technical guide",
+            "Who must register first"
+          ]
+        },
+        {
+          "heading": "Ready now in XionERP",
+          "blurb": "Invoicing in QAR on one ledger.",
+          "items": [
+            "Sales invoices, credit notes and returns in QAR",
+            "Customer CR and tax details held on the customer record",
+            "UBL 2.1 e-invoice files made today for Oman's scheme",
+            "Same ledger for sales, purchases and stock"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What this means for a Qatari business",
+          "paragraphs": [
+            "Qatar has no VAT today, so e-invoicing here is about structured invoice data rather than VAT returns. Once the law is published, the General Tax Authority will set out who starts first, the format and how invoices are sent. Until then, no start date is official, including the 1 January 2027 date some advisers expect.",
+            "Neighbouring countries have used structured XML invoices in the UBL 2.1 family, sent through a central platform or accredited providers, and rolled out by company size. Qatar may follow a similar path, but it has not said so."
+          ]
+        },
+        {
+          "heading": "How to prepare now",
+          "steps": [
+            [
+              "Keep invoices in one system",
+              "Invoices raised in spreadsheets or several programs are hard to turn into e-invoices. One system for sales, returns and credit notes is the first step."
+            ],
+            [
+              "Clean your customer records",
+              "Legal names, CR numbers, addresses and contact emails on every customer record."
+            ],
+            [
+              "Number documents properly",
+              "Unique, sequential invoice and credit note numbers with no gaps or reuse."
+            ],
+            [
+              "Ask your software supplier",
+              "Ask how it will produce the format the General Tax Authority publishes, and how long it will take after the rules are out."
+            ]
+          ]
+        },
+        {
+          "heading": "Where XionERP stands",
+          "paragraphs": [
+            "XionERP is used by companies in Qatar for invoicing in QAR, stock, POS, WPS payroll and accounts. It already makes UBL 2.1 e-invoice files for Oman's Peppol-based scheme. Once Qatar publishes its format and model we will tell you plainly what changes and when."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is e-invoicing mandatory in Qatar?",
+          "a": "Not yet. The Cabinet approved a draft law on 6 May 2026, but no start date has been published. Watch the General Tax Authority for the official date."
+        },
+        {
+          "q": "When will e-invoicing start in Qatar?",
+          "a": "No date is official. Some advisers expect 2027, but this has not been confirmed."
+        },
+        {
+          "q": "Does Qatar have VAT?",
+          "a": "Not today. Qatar has signed the GCC VAT framework but has not introduced VAT."
+        },
+        {
+          "q": "Which format will Qatar use?",
+          "a": "It has not been published. Neighbouring countries use UBL 2.1 based formats, but Qatar has not confirmed its choice."
+        },
+        {
+          "q": "Can XionERP make e-invoices for Qatar?",
+          "a": "XionERP makes UBL 2.1 e-invoice files for Oman's scheme today. Qatar's format is not published yet, so there is nothing to connect to so far."
+        },
+        {
+          "q": "What can I do now?",
+          "a": "Keep all invoicing in one system, clean your customer records and number your documents properly."
+        }
+      ],
+      "related": [
+        "erp-software-qatar",
+        "cloud-erp-qatar",
+        "accounting-software-qatar",
+        "best-erp-qatar",
+        "wps-payroll-software-qatar",
+        "e-invoicing-software"
+      ]
+    },
+    {
+      "slug": "e-invoicing-sri-lanka",
+      "kind": "country",
+      "title": "E-Invoicing in Sri Lanka (2026): IRD RAMIS Rollout | XionERP",
+      "description": "Sri Lanka's national e-invoicing system explained: the IRD notice of May 2026, who starts first, the RAMIS Web API and how to get your VAT invoicing ready.",
+      "eyebrow": "E-invoicing in Sri Lanka",
+      "h1": "E-invoicing in Sri Lanka: the IRD rollout explained",
+      "intro": "Sri Lanka's Inland Revenue Department has started a national e-invoicing system for VAT-registered businesses, with invoice data sent to RAMIS through a Web API. This guide sets out who starts first, what is sent, and what to check in your accounting or ERP system.",
+      "groups": [
+        {
+          "heading": "The rollout",
+          "blurb": "From IRD Notice SEC/PN/VAT/2026-03, 4 May 2026.",
+          "items": [
+            "Pilot with garment exporters, tea exporters and tea manufacturers",
+            "Phase 1: VAT-registered export-oriented businesses",
+            "Phase 2: all VAT-registered businesses, date to be announced"
+          ]
+        },
+        {
+          "heading": "What is sent",
+          "blurb": "VAT invoice data, in real time.",
+          "items": [
+            "Invoice and schedule data sent to RAMIS by Web API",
+            "Output tax (Schedule 01)",
+            "Credit and debit notes (Schedule 04)",
+            "Zero-rated supplies (Schedule 07)"
+          ]
+        },
+        {
+          "heading": "Where XionERP stands",
+          "blurb": "Said plainly.",
+          "items": [
+            "VAT invoices in LKR with VAT on each line",
+            "Credit notes, debit notes and zero-rated lines",
+            "VAT return report from the ledger",
+            "The RAMIS Web API connection is not built yet"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What changes for a Sri Lankan business",
+          "paragraphs": [
+            "Until now, VAT-registered businesses have uploaded their VAT schedules to RAMIS with the return. Under the national e-invoicing system, each invoice's data goes from your accounting or ERP system to RAMIS through the IRD's Web API as you issue it. The pilot started with garment and tea exporters, followed by export-oriented businesses, and then all VAT-registered businesses on a date the IRD has not yet announced.",
+            "Check the IRD's notices for the current scope, because the rollout is moving in phases."
+          ]
+        },
+        {
+          "heading": "What to check in your software",
+          "steps": [
+            [
+              "One system for every invoice",
+              "Invoices, credit notes and debit notes should come from one system, so the data sent to RAMIS matches your books."
+            ],
+            [
+              "Customer TINs and VAT numbers",
+              "Keep each business customer's TIN and VAT number on the customer record."
+            ],
+            [
+              "VAT on every line",
+              "Standard-rated, zero-rated and exempt lines should be marked line by line, so the schedules come out right."
+            ],
+            [
+              "The Web API connection",
+              "Ask your supplier when it will send to RAMIS through the IRD's Web API, and how it handles rejected records."
+            ]
+          ]
+        },
+        {
+          "heading": "Where XionERP stands",
+          "paragraphs": [
+            "XionERP keeps your books in LKR with VAT on each line, credit and debit notes, zero-rated supplies and a VAT return report from the ledger, in the same cloud system as stock, POS and payroll with EPF and ETF. The connection to RAMIS through the IRD's Web API is not built yet. If your business is in the pilot or Phase 1, talk to us so we can tell you plainly where we stand on timing."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is e-invoicing mandatory in Sri Lanka?",
+          "a": "The IRD is rolling it out in phases. It started with garment and tea exporters, then export-oriented VAT-registered businesses, and will extend to all VAT-registered businesses on a date still to be announced."
+        },
+        {
+          "q": "What is RAMIS?",
+          "a": "RAMIS is the Inland Revenue Department's online tax system. Under e-invoicing, invoice data is sent to it through a Web API."
+        },
+        {
+          "q": "Which VAT schedules are covered first?",
+          "a": "Output tax (Schedule 01), credit and debit notes (Schedule 04) and zero-rated supplies (Schedule 07)."
+        },
+        {
+          "q": "Does XionERP send invoices to RAMIS?",
+          "a": "Not yet. XionERP keeps the VAT invoice data line by line, but the Web API connection to RAMIS is not built yet. Talk to us about timing."
+        },
+        {
+          "q": "Does XionERP handle Sri Lankan VAT?",
+          "a": "Yes. VAT is applied on each line, with zero-rated and exempt lines, and the VAT return report comes from the ledger."
+        },
+        {
+          "q": "What should I do now?",
+          "a": "Keep all invoicing in one system, add TINs and VAT numbers to your customer records and check which phase your business falls in."
+        }
+      ],
+      "related": [
+        "erp-software-sri-lanka",
+        "accounting-software-sri-lanka",
+        "cloud-erp-sri-lanka",
+        "best-erp-sri-lanka",
+        "business-management-software-sri-lanka",
+        "billing-and-invoicing-software"
       ]
     }
   ]
