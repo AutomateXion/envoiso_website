@@ -299,6 +299,19 @@ function CourseIntro({ course, saved, learner, signinErr, tab, setTab, copied, o
         {signinErr && <div role="alert" style={{ marginTop: 14, padding: '10px 14px', borderRadius: 8, background: '#FEF3F2', color: '#b42318', fontWeight: 600, fontSize: 14, maxWidth: 720, marginInline: 'auto' }}>{signinErr}</div>}
       </div></section>
 
+      {course.trainingVideo && (
+        <section className="sol-sec" style={{ paddingBottom: 0 }}><div className="wrap" style={{ maxWidth: 900 }}>
+          <div className="sec-eyebrow">Training video · about {course.trainingVideo.minutes} minutes</div>
+          <h2 style={{ margin: '6px 0 12px', fontSize: 24 }}>{course.trainingVideo.title}</h2>
+          <video src={course.trainingVideo.src} poster={course.trainingVideo.poster} controls playsInline preload="none"
+            aria-label={course.trainingVideo.title}
+            style={{ display: 'block', width: '100%', height: 'auto', border: '1px solid var(--line)', borderRadius: 12, background: '#0b1b3f', boxShadow: '0 6px 20px rgba(16,48,128,.08)' }} />
+          <p style={{ margin: '10px 0 0', fontSize: 14, color: 'var(--muted, #5b6b82)' }}>Recorded from the real XionERP screens with sample data. Chapters:</p>
+          <ol style={{ margin: '6px 0 0', paddingLeft: 20, lineHeight: 1.7, fontSize: 14.5 }}>
+            {course.trainingVideo.chapters.map((c) => <li key={c.at}><strong>{c.at}</strong> {c.title}</li>)}
+          </ol>
+        </div></section>)}
+
       <section className="sol-sec"><div className="wrap" style={{ display: 'grid', gap: 26 }}>
         <div style={{ display: 'grid', gap: 12, gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 160px), 1fr))' }}>
           <div style={fact}><span style={factK}>Level</span><strong>{intro?.level || 'Beginner'}</strong></div>
