@@ -23,12 +23,12 @@ export default function About() {
         <div className="wrap about-grid">
           <div>
             <h2>Our story</h2>
-            <p>XionERP was founded in Sri Lanka in 2024 by a team with more than 20 years of combined experience delivering digital transformation and enterprise consulting across the Middle East, South Asia and Asia-Pacific — work that repeatedly surfaced the same problem: growing companies outgrow spreadsheets long before they can justify an enterprise ERP price tag or a six-month implementation.</p>
+            <p>XionERP is built by AutomateXion, a digital transformation consultancy founded in Dubai in 2014. The product itself was started in Sri Lanka in 2024 by a team with more than 20 years of combined experience delivering digital transformation and enterprise consulting across the Middle East, South Asia and Asia-Pacific — work that repeatedly surfaced the same problem: growing companies outgrow spreadsheets long before they can justify an enterprise ERP price tag or a six-month implementation.</p>
             <p>We built XionERP to close that gap — a single cloud platform covering accounting, sales, CRM, inventory, purchase, manufacturing, projects and assets, with GCC compliance (including Oman's e-invoicing mandate) built in from day one rather than added later as a costly integration. The company has since grown into the GCC, with its team now operating in Oman.</p>
           </div>
           <div className="about-side">
             <div className="about-stats">
-              <div className="about-stat"><span className="big">2024</span><span className="lbl">Founded in Sri Lanka</span></div>
+              <div className="about-stat"><span className="big">2014</span><span className="lbl">AutomateXion founded in Dubai</span></div>
               <div className="about-stat"><span className="big">10+</span><span className="lbl">Core business modules in one platform</span></div>
               <div className="about-stat"><span className="big">20+ yrs</span><span className="lbl">Combined regional operating experience</span></div>
               <div className="about-stat"><span className="big">2</span><span className="lbl">Countries: Oman &amp; Sri Lanka</span></div>
