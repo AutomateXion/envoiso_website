@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import VideoGallery from '../components/VideoGallery';
+import { videosForSlug } from '../data/videos';
 import { Link, useParams } from 'react-router-dom';
 import { Check, Plus } from '../components/Icons';
 import { APP_SIGNUP_URL } from '../components/Nav';
@@ -84,6 +86,8 @@ export default function Solution() {
           </div>
         </section>
       ))}
+
+      <VideoGallery videos={videosForSlug(s.slug)} eyebrow="Watch" heading={`See it working: ${s.eyebrow}`} />
 
       <section className="faq">
         <div className="wrap">

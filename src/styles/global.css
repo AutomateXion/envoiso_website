@@ -479,3 +479,22 @@
 .evx .sol-para{max-width:820px;color:var(--muted);font-size:15.5px;line-height:1.7;margin:0 0 14px}
 .evx .faq-a[hidden]{display:none}
 .evx .logo-img--wide{height:46px;max-width:150px}
+
+/* Video gallery (click-to-play YouTube) */
+.evx .vg{padding:72px 0}
+.evx .vg-row{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;-webkit-overflow-scrolling:touch}
+.evx .vg-row>div{flex:0 0 min(340px,82vw);scroll-snap-align:start;min-width:0}
+.evx .vg-card{margin:0;background:var(--card,#fff);border:1px solid rgba(11,27,51,.1);border-radius:16px;overflow:hidden;height:100%}
+.evx .vg-frame{position:relative;aspect-ratio:16/9;background:#0b1b33}
+.evx .vg-frame iframe,.evx .vg-play{position:absolute;inset:0;width:100%;height:100%;border:0}
+.evx .vg-play{padding:0;cursor:pointer;background:none}
+.evx .vg-play img{width:100%;height:100%;object-fit:cover;display:block}
+.evx .vg-btn{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(11,27,51,.82)}
+.evx .vg-btn::after{content:"";position:absolute;left:23px;top:17px;border-left:18px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent}
+.evx .vg-play:hover .vg-btn,.evx .vg-play:focus-visible .vg-btn{background:#1d6bff}
+.evx .vg figcaption{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}
+.evx .vg figcaption b{font-size:14.5px;line-height:1.35;color:var(--ink,#0b1b33)}
+.evx .vg figcaption span{font-size:13.5px;line-height:1.45;color:var(--muted,#5b6b82)}
+.evx .vg-more{margin-top:8px;font-size:14.5px;text-align:center}
+.evx .vg-more a{color:#1d6bff;font-weight:600;text-decoration:none}
+.evx .vg-more a:hover{text-decoration:underline}
