@@ -8,6 +8,8 @@ import { APP_SIGNUP_URL } from '../components/Nav';
 import { trackClick } from '../lib/analytics';
 import { Link } from 'react-router-dom';
 import ProductFamily from '../components/ProductFamily';
+import VideoGallery from '../components/VideoGallery';
+import { VIDEOS } from '../data/videos';
 
 const TRUST_LOGOS = [
   { src: '/logo-shell.png', alt: 'Shell Oman Marketing' },
@@ -118,6 +120,8 @@ export default function Home() {
           <FeatureCategories />
         </div>
       </section>
+
+      <VideoGallery id="videos" videos={VIDEOS} eyebrow="See it in action" heading="XionERP in short videos" sub="Real screens, real workflows: sales, stock, manufacturing, POS and your CEO dashboard. Press play to watch." />
 
       <section className="comp" id="compliance">
         <div className="wrap comp-grid">
