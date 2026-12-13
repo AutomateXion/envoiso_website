@@ -29,6 +29,9 @@ export type Course = {
   /** A job-style title, as it reads on a CV and on LinkedIn. */
   title: string; audience: string; blurb: string; outcome: string;
   lessons: Lesson[]; quiz: Question[];
+  /** One training video for the whole course, recorded from the real screens
+   *  with sample data (public/academy/training). Has a voice track. */
+  trainingVideo?: { src: string; poster: string; title: string; minutes: number; chapters: { at: string; title: string }[] };
 };
 
 import { CUSTOMER_STAGES } from './academy-customer';
@@ -41,6 +44,19 @@ const FIRST_STAGES: Course[] = [
   {
     id: 'fundamentals',
     track: 'customer', stage: 1,
+    trainingVideo: {
+      src: '/academy/training/fundamentals.mp4', poster: '/academy/training/fundamentals.jpg',
+      title: 'XionERP Fundamentals: the full walkthrough', minutes: 4,
+      chapters: [
+        { at: '0:00', title: 'How XionERP is organised' },
+        { at: '0:27', title: 'Setting up your company' },
+        { at: '0:53', title: 'People and access' },
+        { at: '1:13', title: 'Products, customers and prices' },
+        { at: '1:41', title: 'Selling: from quotation to receipt' },
+        { at: '2:42', title: 'Buying: from purchase order to payment' },
+        { at: '3:17', title: 'Stock, bank and the books' },
+      ],
+    },
     title: 'XionERP Certified User',
     audience: 'Customers · Stage 1 · Fundamentals',
     blurb: 'How XionERP is organised, how to set a company up, and how a sale, a purchase, stock and the books fit together.',
