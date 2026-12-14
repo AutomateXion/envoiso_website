@@ -26,7 +26,7 @@ export default function VideoGallery({ videos, eyebrow, heading, sub, id }: { vi
   if (!videos.length) return null;
   const ld = videos.map((v) => ({
     '@context': 'https://schema.org', '@type': 'VideoObject', name: v.title, description: v.blurb,
-    thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, uploadDate: v.uploaded,
+    thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, uploadDate: `${v.uploaded}T00:00:00+05:30`,
     embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}`,
   }));
   return (
