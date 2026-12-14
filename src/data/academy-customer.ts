@@ -10,7 +10,7 @@ export const CUSTOMER_STAGES: Course[] = [
     id: 'operations',
     track: 'customer', stage: 2,
     trainingVideo: {
-      youtubeId: '',
+      youtubeId: 'PcHv55PrVV0',
       title: 'XionERP Operations: the full walkthrough', minutes: 3,
       chapters: [
         { at: '0:00', title: 'How sales orders work' },
