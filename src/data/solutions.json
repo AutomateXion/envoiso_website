@@ -2958,6 +2958,10 @@
         {
           "q": "Is VAT software included in the ERP price?",
           "a": "Yes. Every plan includes every module. Start a 30-day free trial with no credit card."
+        },
+        {
+          "q": "What happens to VAT when a customer returns goods?",
+          "a": "A sales return reverses the VAT on the original lines, and lines copied from an invoice keep the VAT that invoice charged."
         }
       ],
       "related": [
@@ -2968,6 +2972,41 @@
         "e-invoicing-uae"
       ],
       "sections": [
+        {
+          "heading": "A VAT quarter in four steps",
+          "steps": [
+            [
+              "Raise sales invoices",
+              "VAT at 5% is calculated on each line as you invoice. An invoice that carries VAT always prints TAX INVOICE."
+            ],
+            [
+              "Enter purchase bills",
+              "Input VAT is recorded with each bill and posted to a VAT Input account."
+            ],
+            [
+              "Correct mistakes with credit notes and returns",
+              "A sales return reverses the VAT on the original lines, and a purchase return takes the VAT back out of input VAT."
+            ],
+            [
+              "Run the VAT return report",
+              "Output and input VAT are totalled for the period from the ledger, ready for you to file."
+            ]
+          ]
+        },
+        {
+          "heading": "Zero-rated, exempt and no-VAT documents",
+          "paragraphs": [
+            "Pick the rate from your own VAT Rates list, such as 5% or zero-rated 0%, on each invoice or bill. A line marked zero-rated or exempt carries that status into the e-invoice file. You can also mark an invoice type as never carrying VAT, and an invoice of that type is refused if any line has VAT.",
+            "Lines copied into a sales return keep the VAT the original invoice charged, so an item sold without VAT comes back without it."
+          ]
+        },
+        {
+          "heading": "Where the VAT figures come from",
+          "paragraphs": [
+            "Sales VAT is posted to a VAT Output account and purchase VAT to VAT Input when each document is saved, so the VAT return report and the ledger agree. The analytics dashboard also shows VAT collected, VAT paid and the difference for the year.",
+            "XionERP prepares the figures. You file the return yourself, so check current rules and deadlines with the Federal Tax Authority."
+          ]
+        },
         {
           "heading": "E-invoicing in the UAE: where we stand",
           "paragraphs": [
