@@ -30,8 +30,9 @@ export type Course = {
   title: string; audience: string; blurb: string; outcome: string;
   lessons: Lesson[]; quiz: Question[];
   /** One training video for the whole course, recorded from the real screens
-   *  with sample data (public/academy/training). Has a voice track. */
-  trainingVideo?: { src: string; poster: string; title: string; minutes: number; chapters: { at: string; title: string }[] };
+   *  with sample data, with a voice track. Hosted on YouTube as an Unlisted
+   *  video, shown only to signed-in learners. Empty id = not uploaded yet. */
+  trainingVideo?: { youtubeId: string; title: string; minutes: number; chapters: { at: string; title: string }[] };
 };
 
 import { CUSTOMER_STAGES } from './academy-customer';
@@ -45,7 +46,7 @@ const FIRST_STAGES: Course[] = [
     id: 'fundamentals',
     track: 'customer', stage: 1,
     trainingVideo: {
-      src: '/academy/training/fundamentals.mp4', poster: '/academy/training/fundamentals.jpg',
+      youtubeId: 'lsAa1o_nkpY',
       title: 'XionERP Fundamentals: the full walkthrough', minutes: 4,
       chapters: [
         { at: '0:00', title: 'How XionERP is organised' },
