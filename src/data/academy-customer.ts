@@ -9,6 +9,18 @@ export const CUSTOMER_STAGES: Course[] = [
   {
     id: 'operations',
     track: 'customer', stage: 2,
+    trainingVideo: {
+      youtubeId: '',
+      title: 'XionERP Operations: the full walkthrough', minutes: 3,
+      chapters: [
+        { at: '0:00', title: 'How sales orders work' },
+        { at: '0:23', title: 'Delivery notes and stock leaving' },
+        { at: '0:50', title: 'Returns, credit notes and refunds' },
+        { at: '1:14', title: 'Advances and cheques' },
+        { at: '2:00', title: 'Purchase orders and landed cost' },
+        { at: '2:25', title: 'Transfers and stock counts' },
+      ],
+    },
     title: 'XionERP Certified Operations Specialist',
     audience: 'Customers · Stage 2',
     blurb: 'Sales, purchasing and inventory in depth: orders and part deliveries, returns and credit notes, advances and cheques, landed cost, transfers and stock counts.',
