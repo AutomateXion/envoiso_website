@@ -182,6 +182,12 @@ services:
         source: /solutions/vat-software-uae
         destination: /solutions/vat-software-uae/index.html
       - type: rewrite
+        source: /solutions/erp-implementation-sri-lanka
+        destination: /solutions/erp-implementation-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/vat-return-oman
+        destination: /solutions/vat-return-oman/index.html
+      - type: rewrite
         source: /solutions/distribution-software-uae
         destination: /solutions/distribution-software-uae/index.html
       - type: rewrite

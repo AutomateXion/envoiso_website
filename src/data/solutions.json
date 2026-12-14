@@ -3482,10 +3482,10 @@
     {
       "slug": "erp-software-sri-lanka",
       "kind": "country",
-      "title": "ERP Software in Sri Lanka (2026) | Cloud ERP System | XionERP",
-      "description": "Cloud ERP in Sri Lanka: accounting in LKR, 18% VAT, EPF and ETF payroll, inventory, manufacturing, van sales and POS in one ERP system. Built by a team in Sri Lanka.",
+      "title": "ERP System in Sri Lanka (2026) | Cloud ERP Software for Business | XionERP",
+      "description": "ERP system in Sri Lanka: cloud ERP with accounting in LKR, 18% VAT, EPF and ETF payroll, inventory, manufacturing, van sales and POS in one system. Built in Sri Lanka, 30-day free trial.",
       "eyebrow": "ERP software in Sri Lanka",
-      "h1": "Cloud ERP software for businesses in Sri Lanka",
+      "h1": "ERP system for businesses in Sri Lanka",
       "intro": "XionERP is a cloud ERP system built by an engineering team in Sri Lanka. Accounting runs in rupees with multi-currency for imports, and sales, purchasing, inventory, manufacturing, van sales, POS, HR and payroll work in the same system, with local support from Colombo. Every plan includes every module.",
       "groups": [
         {
@@ -3609,6 +3609,22 @@
         {
           "q": "How do I start with XionERP in Sri Lanka?",
           "a": "Start a free 30-day trial at xionerp.com with no credit card, or call +94 761 949294 or message us on WhatsApp, and we will help set up your company."
+        },
+        {
+          "q": "What is an ERP system?",
+          "a": "An ERP system is one program that runs the main parts of a business on shared data: accounting, sales, purchasing, stock, production, HR and payroll, and customers. XionERP is a cloud ERP system, used from a browser or phone."
+        },
+        {
+          "q": "Which is the best ERP system in Sri Lanka?",
+          "a": "It depends on your business. Check for LKR books, 18% VAT, EPF and ETF payroll, cheques and import costing, then test it with your own data. See our guide on how to choose the best ERP in Sri Lanka, and try XionERP free for 30 days with no credit card."
+        },
+        {
+          "q": "Is XionERP suitable for a small or medium business in Sri Lanka?",
+          "a": "Yes. Plans start with a one-user Solo plan and grow to fifteen users, every plan includes every module, and you switch on only what you need."
+        },
+        {
+          "q": "How long does it take to start using the ERP system?",
+          "a": "You can start a trial and raise your first invoice the same day. Importing items, customers and accounts is done from files, so the time depends on how clean your existing data is."
         }
       ],
       "related": [
@@ -3625,7 +3641,11 @@
         "inventory-management-software-sri-lanka",
         "cloud-erp-sri-lanka",
         "business-management-software-sri-lanka",
-        "e-invoicing-sri-lanka"
+        "e-invoicing-sri-lanka",
+        "erp-for-trading-and-distribution",
+        "erp-for-fmcg-manufacturing",
+        "erp-for-retail-and-fashion",
+        "erp-implementation-sri-lanka"
       ],
       "sections": [
         {
@@ -3681,6 +3701,44 @@
           "heading": "Starting with XionERP",
           "paragraphs": [
             "Start a 30-day free trial with no credit card and every module open. Items, customers and accounts can be imported, permissions are set by user group down to the field, and our team in Sri Lanka can help set up your company, your tax and your opening balances."
+          ]
+        },
+        {
+          "heading": "What an ERP system does for a Sri Lankan business",
+          "paragraphs": [
+            "An ERP system keeps the whole business in one place: the invoice you raise, the stock that leaves the shelf and the entry in the ledger are one record, not three copies kept in different files. The owner sees sales, cash, stock and payables from the same data, and staff stop re-typing numbers between a billing package, a spreadsheet and a payroll file.",
+            "XionERP is a cloud ERP system, so there is no server to buy or maintain. You sign in from a browser or phone, branches and van sales teams work on the same live data, and every plan includes every module."
+          ]
+        },
+        {
+          "heading": "How to choose an ERP system in Sri Lanka",
+          "steps": [
+            [
+              "Check the local basics",
+              "Books in LKR, 18% VAT with zero-rated and exempt lines, EPF and ETF in payroll, post-dated cheques and letters of credit for imports. If these are add-ons or workarounds, ask what they cost."
+            ],
+            [
+              "Check your own business model",
+              "Manufacturers need recipes, work orders and batch numbers. Distributors need vans, a dealer network and price claims. Retailers need point of sale and loyalty. Ask to see your own process, not a generic demo."
+            ],
+            [
+              "Ask what is included",
+              "Many vendors price per module. In XionERP plans are priced by number of users and include every module, so adding payroll or a shop later does not change the price."
+            ],
+            [
+              "Ask about support",
+              "Find out who answers when something goes wrong, and in which time zone. Our engineering and support team is in Colombo."
+            ],
+            [
+              "Try it with your own data",
+              "Start a 30-day free trial with no credit card, import your items, customers and accounts, and run a real week before you decide."
+            ]
+          ]
+        },
+        {
+          "heading": "ERP system or accounting software?",
+          "paragraphs": [
+            "Accounting software records money. An ERP system also runs the work that creates it: quotations and orders, purchasing and goods receipts, stock in each shop and warehouse, production, field and van sales, payroll and customers. If your accounts are fine but stock, sales and payroll live in separate files, an ERP system removes the matching work. If you only need books and VAT today, see accounting software in Sri Lanka, then grow into the rest on the same system."
           ]
         }
       ]
@@ -4758,8 +4816,8 @@
     {
       "slug": "vat-software-oman",
       "kind": "module",
-      "title": "VAT Software in Oman | 5% VAT Returns & E-Invoice Files | XionERP",
-      "description": "VAT software for Oman: 5% VAT on sales and purchases, a VAT return report from your invoices, your VAT number on every tax invoice and UBL 2.1 e-invoice files.",
+      "title": "VAT Software in Oman (2026) | 5% VAT Returns & Tax Invoices | XionERP",
+      "description": "VAT software for Oman: 5% VAT on sales and purchases, VAT return report from your ledger, VAT number on every tax invoice, credit notes and e-invoice files. 30-day free trial.",
       "eyebrow": "VAT software in Oman",
       "h1": "VAT software for businesses in Oman",
       "intro": "XionERP applies 5% VAT as you raise sales invoices and enter purchase bills, so the VAT return comes straight from the ledger instead of a spreadsheet. Every tax invoice carries your VAT number, and a structured e-invoice file for Oman's e-invoicing scheme is produced from the same invoice.",
@@ -4816,19 +4874,61 @@
         {
           "q": "Is VAT software included in the ERP price?",
           "a": "Yes. Plans are priced by the number of users and every plan includes every module. You can start with a 30-day free trial with no credit card."
+        },
+        {
+          "q": "What is the VAT rate in Oman?",
+          "a": "The standard VAT rate in Oman is 5%. XionERP applies it on sales and purchases, and each line can also be zero-rated or exempt. Confirm current rules with the Oman Tax Authority."
+        },
+        {
+          "q": "Does XionERP file the VAT return with the Oman Tax Authority?",
+          "a": "No. XionERP prepares the VAT return figures from your invoices and bills, and you file the return yourself with the Oman Tax Authority."
+        },
+        {
+          "q": "Can I use XionERP for zero-rated and exempt sales in Oman?",
+          "a": "Yes. Each line can be standard-rated, zero-rated or exempt, and a zero-rated or exempt line is marked as such on the invoice."
+        },
+        {
+          "q": "Is there accounting software with VAT for small businesses in Oman?",
+          "a": "Yes. XionERP covers accounting in OMR with 5% VAT, stock, sales, purchasing and payroll in one system, with a one-user Solo plan and a 30-day free trial."
         }
       ],
       "related": [
         "erp-software-oman",
         "e-invoicing-software",
         "accounting-and-e-invoicing",
-        "accounting-software-oman"
+        "accounting-software-oman",
+        "vat-return-oman"
       ],
       "sections": [
         {
           "heading": "E-invoicing in Oman: where we stand",
           "paragraphs": [
             "Oman's e-invoicing scheme passes each invoice to the Oman Tax Authority through an Accredited Service Provider. In XionERP the E-Invoice button on the Sales Invoices list makes the standard file for that invoice and adds it to the e-invoice list, where you can view or download it and record your provider's details. Submit checks the file is complete, but sending it to the provider is not built yet, so talk to us about timing and check the dates that apply to you with the Oman Tax Authority."
+          ]
+        },
+        {
+          "heading": "How VAT works in XionERP for Oman",
+          "steps": [
+            [
+              "Set VAT once",
+              "Company Settings holds your VAT registration number and default rate. VAT rates are kept in Master Data, such as 5% and zero-rated 0%."
+            ],
+            [
+              "Invoice and buy as normal",
+              "VAT is calculated on each sales line and each purchase bill, and each line can be standard-rated, zero-rated or exempt."
+            ],
+            [
+              "Correct with credit notes",
+              "A credit note reverses the VAT on the original invoice, so the return stays right."
+            ],
+            [
+              "Run the VAT return report",
+              "At the end of the period the report totals output VAT and input VAT from the ledger, so the figures match the invoices and bills behind them."
+            ],
+            [
+              "File through the Oman Tax Authority",
+              "XionERP prepares the figures. You submit your return to the Oman Tax Authority yourself, and check current rules and deadlines with them."
+            ]
           ]
         }
       ]
@@ -8266,6 +8366,185 @@
         "best-erp-sri-lanka",
         "business-management-software-sri-lanka",
         "billing-and-invoicing-software"
+      ]
+    },
+    {
+      "slug": "vat-return-oman",
+      "kind": "module",
+      "title": "VAT Return in Oman: Prepare It From Your Ledger | XionERP",
+      "description": "Prepare your Oman VAT return from real invoices and bills: output and input VAT at 5%, credit notes, zero-rated and exempt sales, all from one ledger. Start a 30-day free trial.",
+      "eyebrow": "VAT return in Oman",
+      "h1": "Prepare your Oman VAT return from your ledger, not a spreadsheet",
+      "intro": "Most VAT return mistakes come from copying numbers between invoices, bills and a workbook. In XionERP the VAT return report totals output VAT and input VAT straight from the sales invoices, purchase bills and credit notes you already entered, so every figure traces back to a document.",
+      "groups": [
+        {
+          "heading": "What goes into the return",
+          "blurb": "Taken from real transactions.",
+          "items": [
+            "Output VAT on sales invoices at 5%",
+            "Input VAT on purchase bills",
+            "Credit notes that reverse VAT",
+            "Zero-rated and exempt lines marked on each invoice",
+            "Amounts in OMR to three decimals"
+          ]
+        },
+        {
+          "heading": "Before you file",
+          "blurb": "Check, then submit yourself.",
+          "items": [
+            "VAT number held in Company Settings and printed on every tax invoice",
+            "Same ledger as sales, purchases and stock",
+            "Trial balance and profit and loss from the same data",
+            "You file with the Oman Tax Authority; XionERP does not submit the return for you"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can XionERP prepare my Oman VAT return?",
+          "a": "Yes. The VAT return report totals output VAT and input VAT for the period from your invoices, bills and credit notes."
+        },
+        {
+          "q": "Does XionERP submit the VAT return to the Oman Tax Authority?",
+          "a": "No. It prepares the figures and you file the return yourself. Check current rules and deadlines with the Oman Tax Authority."
+        },
+        {
+          "q": "How are credit notes treated in the return?",
+          "a": "A credit note reverses the VAT on the original invoice, so the return reflects the correction."
+        },
+        {
+          "q": "Can I see which invoices make up a VAT figure?",
+          "a": "The totals come from the same ledger as your invoices, bills and credit notes, so you can check them against those documents for the period."
+        },
+        {
+          "q": "Is the VAT return included in the plan price?",
+          "a": "Yes. Plans are priced by number of users and every plan includes every module. Start with a 30-day free trial and no credit card."
+        }
+      ],
+      "related": [
+        "vat-software-oman",
+        "accounting-software-oman",
+        "erp-software-oman",
+        "e-invoicing-software"
+      ],
+      "sections": [
+        {
+          "heading": "A VAT quarter in four steps",
+          "steps": [
+            [
+              "Raise sales invoices",
+              "VAT at 5% is calculated on each line as you invoice."
+            ],
+            [
+              "Enter purchase bills",
+              "Input VAT is recorded with each bill."
+            ],
+            [
+              "Correct mistakes with credit notes",
+              "The VAT on the original document is reversed."
+            ],
+            [
+              "Run the VAT return report",
+              "Output and input VAT are totalled for the period, ready for you to file."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "erp-implementation-sri-lanka",
+      "kind": "country",
+      "title": "ERP Implementation in Sri Lanka: Steps, Data Import, Training | XionERP",
+      "description": "How to implement an ERP system in a Sri Lankan business: set up the company, import items, customers and accounts, train staff, and go live. Cloud ERP with a 30-day free trial.",
+      "eyebrow": "ERP implementation in Sri Lanka",
+      "h1": "How to implement an ERP system in Sri Lanka",
+      "intro": "Implementing a cloud ERP system does not need a server room or a long project. With XionERP you set up the company, import your items, customers and opening balances from files, give each person only the screens they need, and train the team with the built-in Academy.",
+      "groups": [
+        {
+          "heading": "Set up",
+          "blurb": "Done once.",
+          "items": [
+            "Company Settings: name, tax number, VAT rate, currency LKR",
+            "Master Data lists the screens draw on",
+            "Users, user groups and permissions",
+            "Chart of accounts and financial years"
+          ]
+        },
+        {
+          "heading": "Bring your data",
+          "blurb": "So you do not start from zero.",
+          "items": [
+            "Import items, customers and accounts from files",
+            "Customer onboarding with opening balances at one cut-off date",
+            "Opening stock entered through stock adjustments",
+            "Price lists"
+          ]
+        },
+        {
+          "heading": "Train and go live",
+          "blurb": "Learn on the real screens.",
+          "items": [
+            "Free XionERP Academy courses with a certificate",
+            "Help Center article for every screen",
+            "Run a real week in the 30-day trial first",
+            "Support from our team in Colombo"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do I implement an ERP system in Sri Lanka?",
+          "a": "Set up the company and users, import your items, customers and opening balances, train the team, and run a real week in the free trial before you go live."
+        },
+        {
+          "q": "Can I import my existing data into XionERP?",
+          "a": "Yes. Items, customers and accounts can be imported, and opening balances are loaded as at one cut-off date through customer onboarding."
+        },
+        {
+          "q": "Is there training for my staff?",
+          "a": "Yes. The XionERP Academy has free courses with a certificate, and every screen has a Help Center article."
+        },
+        {
+          "q": "Do I need to buy a server?",
+          "a": "No. XionERP is cloud software used from a browser or phone."
+        },
+        {
+          "q": "Who supports us after go-live?",
+          "a": "Our engineering and support team is in Colombo. Call +94 761 949294 or message us on WhatsApp."
+        }
+      ],
+      "related": [
+        "erp-software-sri-lanka",
+        "best-erp-sri-lanka",
+        "cloud-erp-sri-lanka",
+        "accounting-software-sri-lanka"
+      ],
+      "sections": [
+        {
+          "heading": "A sensible order",
+          "steps": [
+            [
+              "Week 1: set up",
+              "Company, users, permissions, chart of accounts."
+            ],
+            [
+              "Week 1: import",
+              "Items, customers, suppliers, price lists and opening balances."
+            ],
+            [
+              "Week 2: train",
+              "Each person completes the Academy course for their role."
+            ],
+            [
+              "Week 2: run in parallel",
+              "Raise real documents in XionERP while you keep the old way as a check."
+            ],
+            [
+              "Go live",
+              "Switch fully once the figures agree."
+            ]
+          ]
+        }
       ]
     }
   ]
