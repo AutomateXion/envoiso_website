@@ -299,15 +299,17 @@ function CourseIntro({ course, saved, learner, signinErr, tab, setTab, copied, o
         {signinErr && <div role="alert" style={{ marginTop: 14, padding: '10px 14px', borderRadius: 8, background: '#FEF3F2', color: '#b42318', fontWeight: 600, fontSize: 14, maxWidth: 720, marginInline: 'auto' }}>{signinErr}</div>}
       </div></section>
 
-      {course.trainingVideo && (
+      {course.trainingVideo && course.trainingVideo.youtubeId && (
         <section className="sol-sec" style={{ paddingBottom: 0 }}><div className="wrap" style={{ maxWidth: 900 }}>
           <div className="sec-eyebrow">Training video · about {course.trainingVideo.minutes} minutes</div>
           <h2 style={{ margin: '6px 0 12px', fontSize: 24 }}>{course.trainingVideo.title}</h2>
           {learner ? (
-            <video src={course.trainingVideo.src} poster={course.trainingVideo.poster} controls playsInline preload="none"
-              controlsList="nodownload" onContextMenu={(e) => e.preventDefault()}
-              aria-label={course.trainingVideo.title}
-              style={{ display: 'block', width: '100%', height: 'auto', border: '1px solid var(--line)', borderRadius: 12, background: '#0b1b3f', boxShadow: '0 6px 20px rgba(16,48,128,.08)' }} />
+            <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', borderRadius: 12, overflow: 'hidden', background: '#0b1b3f', border: '1px solid var(--line)', boxShadow: '0 6px 20px rgba(16,48,128,.08)' }}>
+              <iframe src={`https://www.youtube-nocookie.com/embed/${course.trainingVideo.youtubeId}?rel=0&modestbranding=1`}
+                title={course.trainingVideo.title} loading="lazy" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
+                style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0 }} />
+            </div>
           ) : (
             <div style={{ border: '1px solid var(--line)', borderRadius: 12, padding: '36px 20px', textAlign: 'center', background: '#f4f7fd' }}>
               <div style={{ fontSize: 17, fontWeight: 600, marginBottom: 6 }}>Sign in to watch the training video</div>
