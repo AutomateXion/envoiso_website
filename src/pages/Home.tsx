@@ -24,6 +24,7 @@ const TRUST_LOGOS = [
   { src: '/logo-newcitypoint.png', alt: 'New City Point Private Limited', cls: 'logo-img logo-img--badge' },
   { src: '/logo-technocity.png', alt: 'Technocity Dubai', cls: 'logo-img logo-img--wide' },
   { src: '/logo-centralhardware.png', alt: 'Central Hardware, Yatiyantota', cls: 'logo-img logo-img--badge' },
+  { src: '/logo-rajarata.png', alt: 'Rajarata Hardware', cls: 'logo-img logo-img--tall' },
 ];
 
 export default function Home() {
