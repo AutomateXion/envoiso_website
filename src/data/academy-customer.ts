@@ -157,6 +157,18 @@ export const CUSTOMER_STAGES: Course[] = [
   {
     id: 'finance',
     track: 'customer', stage: 3,
+    trainingVideo: {
+      youtubeId: 'hLGX7KkM7Zg',
+      title: 'XionERP Finance: the full walkthrough', minutes: 3,
+      chapters: [
+        { at: '0:00', title: 'The chart of accounts and how documents post' },
+        { at: '0:25', title: 'Journal vouchers and money between your accounts' },
+        { at: '0:51', title: 'Bank, card and cheque reconciliation' },
+        { at: '1:18', title: 'Currencies and VAT' },
+        { at: '1:40', title: 'Closing the day and the year' },
+        { at: '2:07', title: 'Reading the ledgers and reports' },
+      ],
+    },
     title: 'XionERP Certified Finance & Accounting Professional',
     audience: 'Customers · Stage 3',
     blurb: 'Accounting, banking and reporting: the chart of accounts, journals, bank and card reconciliation, VAT, closing the day and the year, and reading the reports.',
