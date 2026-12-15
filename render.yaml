@@ -146,6 +146,45 @@ services:
         source: /solutions/cloud-erp-qatar
         destination: /solutions/cloud-erp-qatar/index.html
       - type: rewrite
+        source: /solutions/erp-implementation-qatar
+        destination: /solutions/erp-implementation-qatar/index.html
+      - type: rewrite
+        source: /solutions/erp-for-small-business-qatar
+        destination: /solutions/erp-for-small-business-qatar/index.html
+      - type: rewrite
+        source: /solutions/manufacturing-erp-qatar
+        destination: /solutions/manufacturing-erp-qatar/index.html
+      - type: rewrite
+        source: /solutions/erp-for-trading-companies-qatar
+        destination: /solutions/erp-for-trading-companies-qatar/index.html
+      - type: rewrite
+        source: /solutions/erp-software-doha
+        destination: /solutions/erp-software-doha/index.html
+      - type: rewrite
+        source: /solutions/erp-companies-in-qatar
+        destination: /solutions/erp-companies-in-qatar/index.html
+      - type: rewrite
+        source: /solutions/odoo-alternative-qatar
+        destination: /solutions/odoo-alternative-qatar/index.html
+      - type: rewrite
+        source: /solutions/sap-business-one-alternative-qatar
+        destination: /solutions/sap-business-one-alternative-qatar/index.html
+      - type: rewrite
+        source: /solutions/crm-erp-software-qatar
+        destination: /solutions/crm-erp-software-qatar/index.html
+      - type: rewrite
+        source: /solutions/erp-cost-qatar
+        destination: /solutions/erp-cost-qatar/index.html
+      - type: rewrite
+        source: /solutions/ai-erp-software-qatar
+        destination: /solutions/ai-erp-software-qatar/index.html
+      - type: rewrite
+        source: /solutions/retail-erp-qatar
+        destination: /solutions/retail-erp-qatar/index.html
+      - type: rewrite
+        source: /solutions/erp-for-service-companies-qatar
+        destination: /solutions/erp-for-service-companies-qatar/index.html
+      - type: rewrite
         source: /solutions/best-erp-qatar
         destination: /solutions/best-erp-qatar/index.html
       - type: rewrite
