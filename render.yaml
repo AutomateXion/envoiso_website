@@ -233,6 +233,48 @@ services:
         source: /solutions/erp-software-sri-lanka
         destination: /solutions/erp-software-sri-lanka/index.html
       - type: rewrite
+        source: /solutions/erp-for-small-business-sri-lanka
+        destination: /solutions/erp-for-small-business-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/erp-companies-in-sri-lanka
+        destination: /solutions/erp-companies-in-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/erp-cost-sri-lanka
+        destination: /solutions/erp-cost-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/erp-software-colombo
+        destination: /solutions/erp-software-colombo/index.html
+      - type: rewrite
+        source: /solutions/odoo-alternative-sri-lanka
+        destination: /solutions/odoo-alternative-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/sap-business-one-alternative-sri-lanka
+        destination: /solutions/sap-business-one-alternative-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/tally-alternative-sri-lanka
+        destination: /solutions/tally-alternative-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/garment-manufacturing-erp-sri-lanka
+        destination: /solutions/garment-manufacturing-erp-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/retail-erp-sri-lanka
+        destination: /solutions/retail-erp-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/erp-for-trading-companies-sri-lanka
+        destination: /solutions/erp-for-trading-companies-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/hardware-shop-software-sri-lanka
+        destination: /solutions/hardware-shop-software-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/erp-for-service-companies-sri-lanka
+        destination: /solutions/erp-for-service-companies-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/crm-erp-software-sri-lanka
+        destination: /solutions/crm-erp-software-sri-lanka/index.html
+      - type: rewrite
+        source: /solutions/ai-erp-software-sri-lanka
+        destination: /solutions/ai-erp-software-sri-lanka/index.html
+      - type: rewrite
         source: /solutions/best-erp-sri-lanka
         destination: /solutions/best-erp-sri-lanka/index.html
       - type: rewrite
