@@ -51,9 +51,21 @@ export default function Contact() {
                 <div><div className="clbl">Operating in</div><div className="cval">Sultanate of Oman</div></div>
               </div>
               <div className="contact-row">
+                <Pin />
+                <div>
+                  <div className="clbl">Sri Lanka office</div>
+                  <div className="cval">AutomateXion (Private) Limited<br />23/10, Alwis Avenue, Kalubowila, Dehiwala 10350<br />Open 8am&ndash;5pm, every day</div>
+                  <div className="cval"><a href="https://www.google.com/maps/search/?api=1&query=23%2F10%20Alwis%20Avenue%20Kalubowila%20Dehiwala%2010350%20Sri%20Lanka" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit' }}>View on Google Maps</a></div>
+                </div>
+              </div>
+              <div className="contact-row">
                 <Clock />
                 <div><div className="clbl">Response time</div><div className="cval">Within 1 business day, Sun&ndash;Thu</div></div>
               </div>
+            </div>
+            <div className="contact-info-card">
+              <h3>Visit our Sri Lanka office</h3>
+              <iframe title="XionERP Sri Lanka office, Dehiwala" loading="lazy" referrerPolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=23%2F10%20Alwis%20Avenue%20Kalubowila%20Dehiwala%2010350%20Sri%20Lanka&output=embed" style={{ border: 0, width: '100%', height: 240, borderRadius: 8 }} />
             </div>
             <div className="contact-info-card">
               <h3>Looking for sales?</h3>
