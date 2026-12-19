@@ -12,6 +12,7 @@ const Compliance = lazy(() => import('./pages/Compliance'));
 const About = lazy(() => import('./pages/About'));
 const Contact = lazy(() => import('./pages/Contact'));
 const Careers = lazy(() => import('./pages/Careers'));
+const Press = lazy(() => import('./pages/Press'));
 const Partners = lazy(() => import('./pages/Partners'));
 const PartnerDirectory = lazy(() => import('./pages/PartnerDirectory'));
 const PartnerKit = lazy(() => import('./pages/PartnerKit'));
@@ -73,6 +74,7 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/careers" element={<Careers />} />
+        <Route path="/press" element={<Press />} />
         <Route path="/partners" element={<Partners />} />
         <Route path="/partners/directory" element={<PartnerDirectory />} />
         <Route path="/partners/kit" element={<PartnerKit />} />
