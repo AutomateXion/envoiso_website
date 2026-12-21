@@ -276,6 +276,18 @@ export const CUSTOMER_STAGES: Course[] = [
   {
     id: 'admin',
     track: 'customer', stage: 4,
+    trainingVideo: {
+      youtubeId: 'Auq5CqYzEyk',
+      title: 'XionERP Administration: the full walkthrough', minutes: 2,
+      chapters: [
+        { at: '0:00', title: 'Users and seats' },
+        { at: '0:13', title: 'User groups and permissions' },
+        { at: '0:37', title: 'Company settings' },
+        { at: '0:57', title: 'Document layouts and numbering' },
+        { at: '1:23', title: 'Master data and bulk import' },
+        { at: '1:49', title: 'Entities' },
+      ],
+    },
     title: 'XionERP Certified System Administrator',
     audience: 'Customers · Stage 4',
     blurb: 'Running XionERP for a company: users, roles and permissions, company settings, document layouts, numbering and approvals, master data, bulk import and entities.',
