@@ -783,7 +783,8 @@
       "related": [
         "inventory-and-warehouse-management",
         "accounting-and-e-invoicing",
-        "hr-payroll-and-recruitment"
+        "hr-payroll-and-recruitment",
+        "fashion-erp-software"
       ],
       "sections": [
         {
@@ -1937,7 +1938,8 @@
       "related": [
         "pos-system",
         "inventory-and-warehouse-management",
-        "manufacturing-erp"
+        "manufacturing-erp",
+        "fashion-erp-software"
       ],
       "sections": [
         {
@@ -10776,7 +10778,8 @@
         "best-erp-sri-lanka",
         "manufacturing-erp-sri-lanka",
         "erp-for-retail-and-fashion",
-        "payroll-software-sri-lanka"
+        "payroll-software-sri-lanka",
+        "fashion-erp-software"
       ],
       "sections": [
         {
@@ -11370,6 +11373,147 @@
             "Plans are priced in Sri Lankan rupees by number of users and every plan includes every module. Billed annually: Rs 2,999 a month for 1 user, Rs 8,997 for 3 users, Rs 14,995 for 5 users, Rs 29,990 for 10 users and Rs 44,985 for 15 users. Monthly billing is Rs 3,999 a month per user. Start a 30-day free trial with no credit card and every module open."
           ]
         }
+      ]
+    },
+    {
+      "slug": "fashion-erp-software",
+      "kind": "industry",
+      "title": "Fashion ERP Software | Apparel, Garment & Retail | XionERP",
+      "description": "Fashion ERP software for apparel brands, garment makers and clothing retailers: size and colour stock, cutting, sewing floor, QC, POS and accounts in one system. 30-day free trial.",
+      "eyebrow": "Fashion ERP software",
+      "h1": "Fashion ERP software for apparel brands, garment makers and clothing stores",
+      "intro": "Fashion runs on styles, sizes, colours and seasons. A fashion ERP keeps each style's bill of materials, cutting, sewing, quality checks, warehouse stock, shop sales and accounts in one system, so you know what every style costs and what is selling. XionERP is cloud fashion ERP software with every module in every plan.",
+      "groups": [
+        {
+          "heading": "Design and plan",
+          "blurb": "From the style sheet to the plan.",
+          "items": [
+            "Style board and style history",
+            "Size and colour rules",
+            "Bills of materials and BOM templates",
+            "Fabric plan and material shortages"
+          ]
+        },
+        {
+          "heading": "Cut, sew and finish",
+          "blurb": "Control the factory floor.",
+          "items": [
+            "Cut orders and bundle tickets",
+            "Sewing floor and hourly production",
+            "Operation bulletin and piece-work pay",
+            "Line quality, inspection and final QC"
+          ]
+        },
+        {
+          "heading": "Stock and outside work",
+          "blurb": "Fabric, trims and finished goods.",
+          "items": [
+            "Fabric rolls and trims by warehouse",
+            "Outside workers and subcontract",
+            "Wastage against allowance",
+            "Finished goods delivery"
+          ]
+        },
+        {
+          "heading": "Sell and earn",
+          "blurb": "Shop, wholesale and the ledger.",
+          "items": [
+            "POS with size picker",
+            "Sell-through and broken sizes",
+            "Markdown planning and open-to-buy",
+            "Margin by style and store"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What a fashion ERP has to handle",
+          "paragraphs": [
+            "Generic ERP software treats a shirt as one item. Fashion does not: one style comes in many sizes and colours, is made from fabric, lining and trims, and is sold in a season. A fashion ERP holds the style, its size and colour matrix and its bill of materials together, then carries them through cutting, sewing, quality, warehouse and shop.",
+            "XionERP is built for garment manufacturers and fashion retailers. It includes cut orders, bundle tickets, a sewing floor, piece-work statements and a style board, as well as a POS and store reports, with the accounts behind all of it."
+          ]
+        },
+        {
+          "heading": "From style to shelf",
+          "steps": [
+            [
+              "Create the style",
+              "Set sizes, colours and the bill of materials for each style, with sub-assemblies and templates for repeat styles."
+            ],
+            [
+              "Plan materials",
+              "Work out fabric and trims needed and see shortages before you place supplier orders."
+            ],
+            [
+              "Cut and sew",
+              "Issue cut orders, print bundle tickets and record hourly output on the sewing floor, with outside workers where you use them."
+            ],
+            [
+              "Check quality",
+              "Inspect on the line and at final QC, and see defects by style and operator."
+            ],
+            [
+              "Deliver and sell",
+              "Move finished goods to warehouses and shops, sell through the POS and watch sell-through and broken sizes."
+            ],
+            [
+              "Count the cost",
+              "See material, labour and wastage cost per style, and the margin after markdowns."
+            ]
+          ]
+        },
+        {
+          "heading": "For brands, makers and retailers",
+          "paragraphs": [
+            "Apparel brands that design in-house and have the styles made elsewhere use the style board, supplier orders and stock by size and colour. Garment makers use the cutting room, sewing floor, piece-work pay and style reconciliation of cut against delivered, damaged and short. Fashion retailers use the POS, store transfers, sell-through reports and markdown planning. If you do more than one, the data stays in the same system."
+          ]
+        },
+        {
+          "heading": "Accounts, tax and payroll in the same system",
+          "paragraphs": [
+            "Sales, purchases and stock post to the ledger as they happen, with VAT and e-invoicing for the country you trade in. Payroll, attendance and piece-rate pay sit in the same system, so factory labour cost reaches the style's cost without re-keying. XionERP is used in Sri Lanka, Qatar and the UAE, with books in rupees, riyals or dirhams."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Every plan includes every module, priced per user. Billed annually in Qatar it is QR 29 a month per user, and in Sri Lanka Rs 2,999 a month per user. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is fashion ERP software?",
+          "a": "Fashion ERP software runs a fashion business in one system: styles with sizes and colours, materials, cutting and sewing, quality, stock, shop sales and accounts. It replaces separate spreadsheets for each of these."
+        },
+        {
+          "q": "Does XionERP handle sizes and colours?",
+          "a": "Yes. Stock, orders and sales are kept by size and colour, and size and colour rules are set per style."
+        },
+        {
+          "q": "Can it run a garment factory as well as shops?",
+          "a": "Yes. Cut orders, bundle tickets, the sewing floor, piece-work pay, outside workers and final QC are in the same system as the POS and stock."
+        },
+        {
+          "q": "Can it show what each style costs?",
+          "a": "Yes. Material, labour and wastage are costed per style, and margin is reported by style and store."
+        },
+        {
+          "q": "Is the manufacturing module extra?",
+          "a": "No. Every plan includes every module."
+        },
+        {
+          "q": "How do I try it?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own styles."
+        }
+      ],
+      "related": [
+        "garment-manufacturing-erp-sri-lanka",
+        "erp-for-retail-and-fashion",
+        "manufacturing-erp",
+        "pos-system",
+        "inventory-and-warehouse-management",
+        "accounting-and-e-invoicing"
       ]
     }
   ]
