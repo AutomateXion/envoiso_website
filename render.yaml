@@ -329,6 +329,9 @@ services:
         source: /solutions/erp-for-trading-and-distribution
         destination: /solutions/erp-for-trading-and-distribution/index.html
       - type: rewrite
+        source: /solutions/fashion-erp-software
+        destination: /solutions/fashion-erp-software/index.html
+      - type: rewrite
         source: /solutions/erp-for-retail-and-fashion
         destination: /solutions/erp-for-retail-and-fashion/index.html
       - type: rewrite
