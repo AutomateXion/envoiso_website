@@ -5,6 +5,8 @@ export interface FeatureCategory {
   icon: string;
   blurb: string;
   features: string[];
+  href?: string;
+  hrefLabel?: string;
   highlight?: boolean;
   highlightNote?: string;
 }
@@ -94,6 +96,8 @@ export const FEATURE_CATEGORIES: FeatureCategory[] = [
     blurb: 'From fabric and raw material to finished goods \u2014 recipes, cutting, production and costing on the same stock and ledger.',
     features: ['Multi-level bill of materials (BOM)', 'Work / production orders', 'Production planning & scheduling', 'Work centres, routing & operations', 'WIP tracking', 'Production costing — material, labour & overhead', 'Quality control inspections', 'Shop-floor job tracking, scrap & rework', 'Style recipes by size and colour, with a measurement chart', 'Operation bulletin \u2014 SMV, machine, piece rate and line planning', 'Fabric rolls with 4-point inspection and a Fabrics photo wall', 'Plan garments from a fabric', 'Cutting room on every cut order \u2014 lays, rolls per lay and re-cuts', 'Production orders made from a customer\u2019s sales order'],
     highlight: true,
+    href: '/manufacturing/',
+    hrefLabel: 'See the manufacturing page',
     highlightNote: 'A real manufacturing module — BOM to finished goods with WIP costing — included in every plan, not sold as an add-on.',
   },
   {

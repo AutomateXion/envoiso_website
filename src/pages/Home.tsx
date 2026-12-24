@@ -35,7 +35,7 @@ export default function Home() {
           <HeroBanners />
           <span className="eyebrow"><span className="dot" />AI-enabled cloud ERP for Oman, Qatar, UAE and Sri Lanka</span>
           <h1 className="hero-h">Your whole business, in <em>one</em> flow.</h1>
-          <p className="hero-sub">XionERP is a cloud ERP system for growing businesses in the GCC and Sri Lanka. It brings accounting, sales, inventory, CRM, manufacturing, HR, projects and e-invoicing into a single platform &mdash; so your numbers, stock and customers finally speak to each other. Ask Claude about your business, answer customers on WhatsApp with an AI assistant, and sell online with Webstore.</p>
+          <p className="hero-sub">XionERP is a cloud ERP system for growing businesses in the GCC and Sri Lanka. It brings accounting, sales, inventory, CRM, <Link to="/manufacturing/">manufacturing</Link>, HR, projects and e-invoicing into a single platform &mdash; so your numbers, stock and customers finally speak to each other. Ask Claude about your business, answer customers on WhatsApp with an AI assistant, and sell online with Webstore.</p>
           <div className="hero-cta">
             <a className="btn btn-primary btn-lg" href={APP_SIGNUP_URL} onClick={() => trackClick('hero_start_trial', 'Start free trial (hero)')}>Start free trial</a>
             <Link className="btn btn-ghost btn-lg" to="/pricing" onClick={() => trackClick('hero_see_pricing', 'See pricing')}>See pricing</Link>
@@ -75,7 +75,7 @@ export default function Home() {
           <div className="sec-head">
             <div className="sec-eyebrow">Why XionERP</div>
             <h2 className="sec-h">One system for the whole business &mdash; 18 modules, one set of numbers</h2>
-            <p className="sec-sub">From accounts, sales and stock to manufacturing, HR, WhatsApp, Facebook and Instagram, the online store and the owner&rsquo;s dashboard &mdash; every module runs on the same data, so month-end stops being a guessing game.</p>
+            <p className="sec-sub">From accounts, sales and stock to <Link to="/manufacturing/">manufacturing</Link>, HR, WhatsApp, Facebook and Instagram, the online store and the owner&rsquo;s dashboard &mdash; every module runs on the same data, so month-end stops being a guessing game.</p>
           </div>
           <div className="prob-grid">
             <div className="prob-before prob-col">

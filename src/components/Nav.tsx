@@ -8,6 +8,7 @@ export const APP_SIGNUP_URL = 'https://cloud.xionerp.com/signup';
 
 const LINKS = [
   { to: '/#features', label: 'Features', match: '/' },
+  { to: '/manufacturing/', label: 'Manufacturing', match: '/manufacturing' },
   { to: '/pricing', label: 'Pricing', match: '/pricing' },
   { to: '/partners', label: 'Partners', match: '/partners' },
   { to: '/#products', label: 'Products', match: '/' },
@@ -26,7 +27,7 @@ export default function Nav() {
         <Link to="/" className="brand"><img src="/logo-horizontal.png" alt="XionERP" className="brand-logo" /></Link>
         <div className="nav-links">
           {LINKS.map(l => (
-            <Link key={l.label} to={l.to} className={pathname === l.match ? 'active' : ''}>{l.label}</Link>
+            <Link key={l.label} to={l.to} className={pathname.replace(/\/$/, '') === l.match ? 'active' : ''}>{l.label}</Link>
           ))}
           <a href={APP_LOGIN_URL} style={{ color: 'var(--navy)', fontWeight: 600 }} onClick={() => trackClick('nav_sign_in', 'Sign in')}>Sign in</a>
         </div>

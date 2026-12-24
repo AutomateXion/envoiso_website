@@ -4,15 +4,28 @@ import { Check, Plus } from '../components/Icons';
 import { APP_SIGNUP_URL } from '../components/Nav';
 import { trackClick } from '../lib/analytics';
 import seo from '../data/seo.json';
-import { PRODUCTION_TYPES, GROUPS, INDUSTRIES, CONNECTED, ROADMAP, FLOW, STEPS_IMPLEMENT, FAQS } from '../data/manufacturing';
+import { OrderToLedger, CutSewFinish, OneSystem } from '../components/MfgDiagrams';
+import { PRODUCTION_TYPES, GROUPS, INDUSTRIES, STEPS_IMPLEMENT, FAQS } from '../data/manufacturing';
 
 const MENU: [string, string][] = [
-  ['types', 'Production types'], ['capabilities', 'Capabilities'], ['flow', 'How it flows'], ['industries', 'Industries'],
-  ['connected', 'Connected'], ['roadmap', 'In development'], ['implementation', 'Implementation'], ['faq', 'FAQ'],
+  ['flow', 'Order to ledger'], ['types', 'Production types'], ['capabilities', 'Capabilities'], ['cutsew', 'Cut and sew'],
+  ['system', 'One system'], ['industries', 'Industries'], ['implementation', 'Implementation'], ['faq', 'FAQ'],
 ];
+const CHIPS = ['Recipe to ledger, one system', 'Scan-and-record shop floor', 'Subcontract and piece-rate work', 'Every module on every plan'];
+
+function Frame({ src, alt, className = '' }: { src: string; alt: string; className?: string }) {
+  return (
+    <div className={'mfg-frame ' + className}>
+      <div className="mfg-frame-bar"><i /><i /><i /><span>cloud.xionerp.com</span></div>
+      <img src={src} alt={alt} width={1400} />
+    </div>
+  );
+}
 
 export default function Manufacturing() {
   const [open, setOpen] = useState<number | null>(0);
+  const [tab, setTab] = useState(0);
+  const g = GROUPS[tab];
   const faqLd = {
     '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: FAQS.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
@@ -30,91 +43,97 @@ export default function Manufacturing() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd) }} />
 
-      <section className="page-hero">
-        <div className="wrap">
-          <span className="eyebrow"><span className="dot" />Manufacturing ERP</span>
-          <h1 className="page-h">Manufacturing ERP for any industry, on one system with your books</h1>
-          <p className="page-sub">From bill of materials to production plan, shop floor, quality, costing and the ledger. XionERP runs production on the same stock and accounts as sales, purchasing, payroll and e-invoicing, so nothing is keyed twice.</p>
-          <div className="hero-cta" style={{ marginTop: 24 }}>
-            <a className="btn btn-primary btn-lg" href={APP_SIGNUP_URL} onClick={() => trackClick('mfg_start_trial', 'hero')}>Start 30-day free trial</a>
-            <Link className="btn btn-ghost btn-lg" to="/contact" onClick={() => trackClick('mfg_demo', 'hero')}>Book a manufacturing demo</Link>
+      <header className="mfg-hero">
+        <div className="wrap mfg-hero-in">
+          <div className="mfg-hero-text">
+            <span className="mfg-eyebrow">Manufacturing ERP</span>
+            <h1>Run the factory and the books on <em>one</em> system</h1>
+            <p>Bill of materials, production plan, shop floor, quality, subcontract and real costing, on the same stock and ledger as sales, purchasing, payroll and e-invoicing. For any product that has a recipe.</p>
+            <div className="mfg-cta">
+              <a className="btn btn-primary btn-lg" href={APP_SIGNUP_URL} onClick={() => trackClick('mfg_start_trial', 'hero')}>Start 30-day free trial</a>
+              <Link className="btn btn-lg mfg-btn-line" to="/contact" onClick={() => trackClick('mfg_demo', 'hero')}>Book a manufacturing demo</Link>
+            </div>
+            <div className="mfg-chips">{CHIPS.map((c) => (<span key={c}><Check />{c}</span>))}</div>
           </div>
-          <div className="hero-note"><Check />No credit card &middot; Every module on every plan</div>
+          <div className="mfg-hero-art">
+            <Frame src="/manufacturing/plan.jpg" alt="XionERP Production Plan: products to make, orders waiting, orders being made and materials needed" className="main" />
+            <Frame src="/manufacturing/analysis.jpg" alt="XionERP Manufacturing Analysis: value made, yield, material efficiency, first-pass quality" className="float" />
+          </div>
         </div>
-      </section>
+      </header>
 
       <div className="mfg-menu"><div className="wrap mfg-menu-in">
         {MENU.map(([id, label]) => (<button key={id} onClick={() => go(id)}>{label}</button>))}
         <a className="btn btn-primary" href={APP_SIGNUP_URL} onClick={() => trackClick('mfg_start_trial', 'menu')}>Start free trial</a>
       </div></div>
 
-      <section className="sol-sec" id="types">
+      <section className="mfg-sec" id="flow">
+        <div className="wrap">
+          <div className="sec-head"><div className="sec-eyebrow">Order to ledger</div><h2 className="sec-h">One order, followed all the way through</h2>
+            <p>A customer order sets the plan. The plan raises the purchase and the production order. The floor reports as it works, quality gates the goods, and finished goods land in stock at what they really cost.</p></div>
+          <div className="mfg-diagram"><OrderToLedger /></div>
+        </div>
+      </section>
+
+      <section className="mfg-sec mfg-alt" id="types">
         <div className="wrap">
           <div className="sec-head"><div className="sec-eyebrow">Production types</div><h2 className="sec-h">However you make it</h2></div>
-          <div className="mfg-grid">
-            {PRODUCTION_TYPES.map(([t, b]) => (<div className="fw-card" key={t}><h3>{t}</h3><p>{b}</p></div>))}
+          <div className="mfg-types">
+            {PRODUCTION_TYPES.map(([t, b], i) => (<div className="mfg-type" key={t}><span className="mfg-num">{String(i + 1).padStart(2, '0')}</span><h3>{t}</h3><p>{b}</p></div>))}
           </div>
         </div>
       </section>
 
-      <section className="sol-sec mfg-alt" id="capabilities">
+      <section className="mfg-sec" id="capabilities">
         <div className="wrap">
           <div className="sec-head"><div className="sec-eyebrow">Capabilities</div><h2 className="sec-h">Everything from recipe to ledger</h2></div>
-          {GROUPS.map((g, i) => (
-            <div className={'mfg-row' + (i % 2 ? ' flip' : '')} key={g.id}>
-              <div className="mfg-text">
-                <h3 className="mfg-h3">{g.title}</h3>
-                <p>{g.blurb}</p>
-                <ul>{g.items.map((it) => (<li key={it}><span><Check /></span><span>{it}</span></li>))}</ul>
-              </div>
-              {g.image && (<div className="mfg-shot"><img src={g.image.src} alt={g.image.alt} width={1400} /></div>)}
+          <div className="mfg-tabs" role="tablist">
+            {GROUPS.map((x, i) => (<button key={x.id} role="tab" aria-selected={tab === i} className={tab === i ? 'on' : ''} onClick={() => setTab(i)}>{x.title}</button>))}
+          </div>
+          <div className="mfg-cap">
+            <div className="mfg-cap-text">
+              <h3>{g.blurb}</h3>
+              <ul>{g.items.map((it) => (<li key={it}><Check />{it}</li>))}</ul>
             </div>
-          ))}
-          <p style={{ marginTop: 24 }}>Sample data shown. Every XionERP plan includes every module. <Link to="/pricing">See pricing</Link>.</p>
+            {g.image && <Frame src={g.image.src} alt={g.image.alt} />}
+          </div>
+          <p className="mfg-note">Screens show sample data. Every XionERP plan includes every module. <Link to="/pricing">See pricing</Link>.</p>
         </div>
       </section>
 
-      <section className="sol-sec sol-deep" id="flow">
+      <section className="mfg-sec mfg-dark" id="cutsew">
         <div className="wrap">
-          <div className="sec-head"><div className="sec-eyebrow">How it flows</div><h2 className="sec-h">From recipe to finished goods</h2></div>
-          <ol className="sol-steps">{FLOW.map(([t, b]) => (<li key={t}><h3>{t}</h3><p>{b}</p></li>))}</ol>
+          <div className="sec-head"><div className="sec-eyebrow">Cut, sew and finish</div><h2 className="sec-h">From fabric roll to shipment, with outside work built in</h2>
+            <p>Our deepest set-up. Bundles carry a coupon you scan, operators scan their badge, and work sent outside comes back through the same quality gates.</p></div>
+          <div className="mfg-diagram dark"><CutSewFinish /></div>
         </div>
       </section>
 
-      <section className="sol-sec mfg-alt" id="industries">
+      <section className="mfg-sec" id="system">
+        <div className="wrap">
+          <div className="sec-head"><div className="sec-eyebrow">One system</div><h2 className="sec-h">No second system for the factory</h2>
+            <p>Materials are bought with landed cost, goods move through the same warehouses as sales, and every production figure lands on the same ledger. Roles, approvals and an audit trail apply across all of it.</p></div>
+          <div className="mfg-diagram plain"><OneSystem /></div>
+        </div>
+      </section>
+
+      <section className="mfg-sec mfg-alt" id="industries">
         <div className="wrap">
           <div className="sec-head"><div className="sec-eyebrow">Industries</div><h2 className="sec-h">Built around the recipe, not the sector</h2>
             <p>If a product has a recipe, stages and a cost, XionERP can run it. Our deepest set-ups today are apparel and fashion, and food and consumer goods.</p></div>
-          <div className="mfg-grid">
-            {INDUSTRIES.map(([t, href]) => href
-              ? (<Link className="fw-card" key={t} to={href} style={{ textDecoration: 'none', color: 'inherit' }}><h3>{t}</h3><p>Read the page for this industry</p></Link>)
-              : (<div className="fw-card" key={t}><h3>{t}</h3><p>Bills of materials, production orders, costing and wastage</p></div>))}
+          <div className="mfg-pills">
+            {INDUSTRIES.map(([t, href]) => href ? (<Link key={t} to={href} className="on">{t} &rarr;</Link>) : (<span key={t}>{t}</span>))}
           </div>
         </div>
       </section>
 
-      <section className="sol-sec" id="connected">
-        <div className="wrap">
-          <div className="sec-head"><div className="sec-eyebrow">Connected to the business</div><h2 className="sec-h">No second system for the factory</h2></div>
-          <ul className="mfg-list">{CONNECTED.map((c) => (<li key={c}><span><Check /></span><span>{c}</span></li>))}</ul>
-        </div>
-      </section>
-
-      <section className="sol-sec mfg-alt" id="roadmap">
-        <div className="wrap">
-          <div className="sec-head"><div className="sec-eyebrow">In development</div><h2 className="sec-h">What we are building next for larger manufacturers</h2>
-            <p>These are not live yet. They are on our build list now. Tell us which matter to you and we will tell you where each stands.</p></div>
-          <div className="mfg-grid">
-            {ROADMAP.map(([t, b]) => (<div className="fw-card" key={t}><span className="mfg-tag">In development</span><h3>{t}</h3><p>{b}</p></div>))}
-          </div>
-        </div>
-      </section>
-
-      <section className="sol-sec" id="implementation">
+      <section className="mfg-sec" id="implementation">
         <div className="wrap">
           <div className="sec-head"><div className="sec-eyebrow">Implementation</div><h2 className="sec-h">From first meeting to first production order</h2></div>
-          <ol className="sol-steps">{STEPS_IMPLEMENT.map(([t, b]) => (<li key={t}><h3>{t}</h3><p>{b}</p></li>))}</ol>
-          <p className="sol-para">Learn it free in the <Link to="/academy">XionERP Academy</Link>. Pricing is by number of users, with every module included. <Link to="/pricing">See pricing</Link>.</p>
+          <ol className="mfg-steps">
+            {STEPS_IMPLEMENT.map(([t, b], i) => (<li key={t}><span>{i + 1}</span><h3>{t}</h3><p>{b}</p></li>))}
+          </ol>
+          <p className="mfg-note">Learn it free in the <Link to="/academy">XionERP Academy</Link>. Pricing is by number of users, with every module included. <Link to="/pricing">See pricing</Link>.</p>
         </div>
       </section>
 
@@ -132,17 +151,6 @@ export default function Manufacturing() {
         </div>
       </section>
 
-      <section className="sol-sec">
-        <div className="wrap">
-          <div className="sec-head"><h2 className="sec-h">Related on XionERP</h2></div>
-          <div className="mfg-grid">
-            <Link className="fw-card" to="/solutions/manufacturing-erp/" style={{ textDecoration: 'none', color: 'inherit' }}><h3>Manufacturing ERP with BOM and costing</h3><p>The module in detail</p></Link>
-            <Link className="fw-card" to="/solutions/inventory-and-warehouse-management/" style={{ textDecoration: 'none', color: 'inherit' }}><h3>Inventory and warehouse management</h3><p>Stock, bins and transfers</p></Link>
-            <Link className="fw-card" to="/academy/" style={{ textDecoration: 'none', color: 'inherit' }}><h3>XionERP Academy</h3><p>Manufacturing Expert course with certificate</p></Link>
-          </div>
-        </div>
-      </section>
-
       <section className="final">
         <div className="wrap">
           <div className="final-card">
@@ -150,6 +158,7 @@ export default function Manufacturing() {
             <p>Start a 30-day free trial, or book a demo with your own products and recipes.</p>
             <a className="btn btn-white btn-lg" href={APP_SIGNUP_URL} onClick={() => trackClick('mfg_final_cta', 'trial')}>Start your free trial</a>
             <div className="hero-note"><Check />No credit card &middot; Cancel anytime</div>
+            <p style={{ marginTop: 18, fontSize: 14 }}><Link to="/solutions/manufacturing-erp/" style={{ color: '#fff' }}>Manufacturing module in detail</Link> &middot; <Link to="/solutions/inventory-and-warehouse-management/" style={{ color: '#fff' }}>Inventory and warehouses</Link> &middot; <Link to="/academy" style={{ color: '#fff' }}>Academy</Link></p>
           </div>
         </div>
       </section>
