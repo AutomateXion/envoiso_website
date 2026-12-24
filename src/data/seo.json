@@ -138,6 +138,12 @@
       "description": "ERP solutions by module, industry and country: accounting, inventory, sales, HR, manufacturing and POS on one cloud ERP system. 30-day free trial.",
       "h1": "ERP solutions for every part of your business",
       "summary": "XionERP is a cloud ERP system and ERP software for businesses in Oman, Qatar, the UAE, Kuwait, Bahrain and Sri Lanka. Every plan includes every module. Browse ERP solutions by module, industry or country, or compare with other software."
+    },
+    "/manufacturing": {
+      "title": "Manufacturing ERP Software for Any Industry | BOM, Production Plan | XionERP",
+      "description": "Cloud manufacturing ERP: bill of materials, production plan, shop floor, quality, batch tracing, subcontract and real costing on the same ledger as sales and purchasing. 30-day free trial.",
+      "h1": "Manufacturing ERP for any industry, on one system with your books",
+      "summary": "XionERP manufacturing ERP covers bills of materials, the production plan, production orders, work centres, quality, batch tracing, subcontract and piece-rate work, wastage and costing, on the same stock and ledger as sales, purchasing and payroll."
     }
   }
 }

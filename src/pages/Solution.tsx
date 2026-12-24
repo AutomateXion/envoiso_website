@@ -69,6 +69,7 @@ export default function Solution() {
               </div>
             ))}
           </div>
+          {s.slug.startsWith('manufacturing-erp') && <p style={{ marginTop: 24 }}>See the full <Link to="/manufacturing/">XionERP manufacturing page</Link>: every capability, what is live and what is in development.</p>}
           <p style={{ marginTop: 24 }}>Every XionERP plan includes every module. Plans differ only by the number of user seats. <Link to="/pricing">See pricing</Link>.{s.external && <> <a href={s.external.href}>{s.external.label}</a>.</>}</p>
         </div>
       </section>
