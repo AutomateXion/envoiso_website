@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Check, Plus } from './Icons';
 import { FEATURE_CATEGORIES } from '../data/featureCategories';
 
@@ -16,6 +17,7 @@ export default function FeatureCategories() {
             </div>
             <h3>{h.title}</h3>
             <p>{h.highlightNote}</p>
+            {h.href && <Link to={h.href} className="evx-const-more">{h.hrefLabel} &rarr;</Link>}
           </div>
         ))}
       </div>
@@ -39,6 +41,7 @@ export default function FeatureCategories() {
                     <li key={f}><Check />{f}</li>
                   ))}
                 </ul>
+                {c.href && <p style={{ marginTop: 14 }}><Link to={c.href} className="evx-const-more">{c.hrefLabel} &rarr;</Link></p>}
               </div>
             )}
           </div>

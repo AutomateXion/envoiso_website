@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { EVX_MODULES, EVX_MODULES_OUTER } from '../data/modules';
 
 type Sel = { ring: 'inner' | 'outer'; i: number } | null;
@@ -10,7 +11,7 @@ export default function ModuleConstellation() {
   const OR = 280;  // outer ring radius
   const def = { n: 'One platform, every function', d: 'Hover or tap a module to see what it does. The outer ring is what most competitors don\u2019t bundle in \u2014 it\u2019s all included here.' };
 
-  const info = active === null
+  const info: { n: string; d: string; href?: string } = active === null
     ? def
     : active.ring === 'inner' ? EVX_MODULES[active.i] : EVX_MODULES_OUTER[active.i];
 
@@ -99,6 +100,7 @@ export default function ModuleConstellation() {
         {active?.ring === 'outer' && <span className="evx-const-badge">Not typically bundled elsewhere</span>}
         <h4>{info.n}</h4>
         <p>{info.d}</p>
+        {info.href && <Link to={info.href} className="evx-const-more">See the manufacturing page &rarr;</Link>}
       </div>
     </div>
   );
