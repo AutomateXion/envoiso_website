@@ -22,6 +22,7 @@ export default function Footer() {
           <div className="foot-col">
             <h4>Solutions</h4>
             <Link to="/solutions">All ERP solutions</Link>
+            <Link to="/manufacturing/">Manufacturing ERP overview</Link>
             {byKind('module')}
           </div>
           <div className="foot-col">

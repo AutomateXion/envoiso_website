@@ -74,6 +74,9 @@ services:
         source: /terms
         destination: /terms/index.html
       - type: rewrite
+        source: /manufacturing
+        destination: /manufacturing/index.html
+      - type: rewrite
         source: /solutions
         destination: /solutions/index.html
       - type: rewrite

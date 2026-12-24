@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect } from 'react';
 const Solution = lazy(() => import('./pages/Solution'));
 const Solutions = lazy(() => import('./pages/Solutions'));
+const Manufacturing = lazy(() => import('./pages/Manufacturing'));
 import Seo from './components/Seo';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import Nav from './components/Nav';
@@ -86,6 +87,7 @@ export default function App() {
         <Route path="/academy/:courseId" element={<AcademyCourse />} />
         <Route path="/privacy" element={<Legal kind="privacy" />} />
         <Route path="/terms" element={<Legal kind="terms" />} />
+        <Route path="/manufacturing" element={<Manufacturing />} />
         <Route path="/solutions" element={<Solutions />} />
         <Route path="/solutions/:slug" element={<Solution />} />
         <Route path="*" element={<NotFound />} />
