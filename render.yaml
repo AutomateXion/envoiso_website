@@ -389,6 +389,48 @@ services:
         source: /solutions/e-invoicing-sri-lanka
         destination: /solutions/e-invoicing-sri-lanka/index.html
       - type: rewrite
+        source: /solutions/erp-implementation-uae
+        destination: /solutions/erp-implementation-uae/index.html
+      - type: rewrite
+        source: /solutions/erp-cost-uae
+        destination: /solutions/erp-cost-uae/index.html
+      - type: rewrite
+        source: /solutions/erp-for-small-business-uae
+        destination: /solutions/erp-for-small-business-uae/index.html
+      - type: rewrite
+        source: /solutions/erp-companies-in-uae
+        destination: /solutions/erp-companies-in-uae/index.html
+      - type: rewrite
+        source: /solutions/odoo-alternative-uae
+        destination: /solutions/odoo-alternative-uae/index.html
+      - type: rewrite
+        source: /solutions/sap-business-one-alternative-uae
+        destination: /solutions/sap-business-one-alternative-uae/index.html
+      - type: rewrite
+        source: /solutions/erp-for-trading-companies-uae
+        destination: /solutions/erp-for-trading-companies-uae/index.html
+      - type: rewrite
+        source: /solutions/retail-erp-uae
+        destination: /solutions/retail-erp-uae/index.html
+      - type: rewrite
+        source: /solutions/crm-erp-software-uae
+        destination: /solutions/crm-erp-software-uae/index.html
+      - type: rewrite
+        source: /solutions/ai-erp-software-uae
+        destination: /solutions/ai-erp-software-uae/index.html
+      - type: rewrite
+        source: /solutions/erp-for-service-companies-uae
+        destination: /solutions/erp-for-service-companies-uae/index.html
+      - type: rewrite
+        source: /solutions/manufacturing-erp-uae
+        destination: /solutions/manufacturing-erp-uae/index.html
+      - type: rewrite
+        source: /solutions/cloud-erp-dubai
+        destination: /solutions/cloud-erp-dubai/index.html
+      - type: rewrite
+        source: /solutions/benefits-of-cloud-erp-uae
+        destination: /solutions/benefits-of-cloud-erp-uae/index.html
+      - type: rewrite
         source: /*
         destination: /index.html
     headers:

@@ -2765,7 +2765,11 @@
         "pos-software-uae",
         "inventory-management-software-uae",
         "cloud-erp-uae",
-        "e-invoicing-uae"
+        "e-invoicing-uae",
+        "erp-cost-uae",
+        "erp-implementation-uae",
+        "erp-companies-in-uae",
+        "erp-for-small-business-uae"
       ],
       "sections": [
         {
@@ -3272,7 +3276,10 @@
         "vat-software-uae",
         "distribution-software-uae",
         "cloud-erp-uae",
-        "e-invoicing-uae"
+        "e-invoicing-uae",
+        "cloud-erp-dubai",
+        "erp-cost-uae",
+        "erp-implementation-uae"
       ]
     },
     {
@@ -5825,7 +5832,10 @@
         "pos-software-uae",
         "inventory-management-software-uae",
         "cloud-erp-uae",
-        "e-invoicing-uae"
+        "e-invoicing-uae",
+        "erp-companies-in-uae",
+        "erp-cost-uae",
+        "cloud-erp-dubai"
       ]
     },
     {
@@ -7566,7 +7576,11 @@
         "cloud-erp-solutions",
         "cloud-erp-system",
         "inventory-and-warehouse-management",
-        "e-invoicing-uae"
+        "e-invoicing-uae",
+        "benefits-of-cloud-erp-uae",
+        "cloud-erp-dubai",
+        "erp-cost-uae",
+        "erp-implementation-uae"
       ]
     },
     {
@@ -8267,7 +8281,9 @@
         "cloud-erp-uae",
         "best-erp-uae",
         "erp-software-dubai",
-        "e-invoicing-software"
+        "e-invoicing-software",
+        "cloud-erp-dubai",
+        "erp-implementation-uae"
       ]
     },
     {
@@ -11514,6 +11530,1486 @@
         "pos-system",
         "inventory-and-warehouse-management",
         "accounting-and-e-invoicing"
+      ]
+    },
+    {
+      "slug": "erp-implementation-uae",
+      "kind": "country",
+      "title": "ERP Implementation in the UAE: Steps & Timeline | XionERP",
+      "description": "How an ERP implementation works for a company in Dubai or the UAE: the order to set up, what to import from Excel, training and going live, with a 30-day free trial.",
+      "eyebrow": "ERP implementation in the UAE",
+      "h1": "ERP implementation in the UAE, step by step",
+      "intro": "An ERP implementation is the work of moving a company's accounts, stock, customers and staff from files and separate tools into one system. XionERP is cloud software, so there is no server to install: you set the company up in the order it runs, import your data from Excel, train your team and go live, with our team beside you.",
+      "groups": [
+        {
+          "heading": "Before you start",
+          "blurb": "Decide what the system must do.",
+          "items": [
+            "List what costs you time today: stock counts, month-end, payroll, chasing payments",
+            "Decide which branches, warehouses and legal entities are in scope",
+            "Choose a start date that is the start of a month",
+            "Name one person in the company who owns the project"
+          ]
+        },
+        {
+          "heading": "Setting up",
+          "blurb": "Data goes in, in a fixed order.",
+          "items": [
+            "Users with their role and who they report to",
+            "Customers and suppliers with branches and contacts",
+            "Items, price lists and units",
+            "Opening balances, open invoices and stock counts"
+          ]
+        },
+        {
+          "heading": "Going live",
+          "blurb": "Check, train, switch.",
+          "items": [
+            "Every import row is validated before anything is saved",
+            "Training through XionERP Academy, with a certificate",
+            "Run old and new side by side for a short period if you wish",
+            "Support from our own team, not a reseller"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How long does an ERP implementation take in the UAE?",
+          "a": "It depends on how much data you bring and how many branches you run. Because XionERP is cloud software there is nothing to install, so the work is importing your customers, suppliers, items and opening balances and training your team. Start a 30-day free trial on your own data to see how far you get."
+        },
+        {
+          "q": "Do I need an implementation partner?",
+          "a": "Not necessarily. XionERP gives you import templates, a validation step before anything is saved, training courses and support from our own team. You can also ask us for help with the move."
+        },
+        {
+          "q": "Can I import from Excel?",
+          "a": "Yes. Customers, suppliers, items, prices, users, opening balances and stock counts load from Excel templates, and every row is checked before it is saved."
+        },
+        {
+          "q": "Can I move from another ERP or from Tally?",
+          "a": "Yes. Export customers, suppliers, items and open balances to Excel and import them into XionERP."
+        },
+        {
+          "q": "What does ERP implementation cost in the UAE?",
+          "a": "XionERP is priced by the number of users from $7.49 a month, billed annually, and every module is included."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "erp-software-dubai",
+        "odoo-alternative-uae",
+        "erp-cost-uae",
+        "what-is-an-erp-system",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "The order a company is set up in",
+          "steps": [
+            [
+              "Administration first",
+              "Import users with their role, phone and who they report to, then the master-data lists such as product categories and brands."
+            ],
+            [
+              "Customers and suppliers",
+              "Customers load with their branches, contacts and price lists. A branch with the same name is updated rather than duplicated."
+            ],
+            [
+              "Items and prices",
+              "Products load with price lists by quantity, currency and validity dates."
+            ],
+            [
+              "Opening balances and stock",
+              "Opening balances and stock counts load the same way, so you start from your real position and not from zero."
+            ],
+            [
+              "Check before anything is saved",
+              "Every row is validated first and the result is shown: total rows, valid rows and errors, with the first errors named by row number. Only valid rows are imported, and the failed rows download as a file with an Error column to fix and re-upload."
+            ]
+          ]
+        },
+        {
+          "heading": "Why cloud ERP is quicker to put in",
+          "paragraphs": [
+            "With a traditional ERP the first weeks go on servers, licences and installation. With cloud ERP the company is created online, your team signs in from a browser or phone, and the project is about your data and your processes, not hardware. Each import card downloads an Excel template with the right headings and a sample row, and a file exported from another system often needs little rework."
+          ]
+        },
+        {
+          "heading": "UAE details to set up",
+          "paragraphs": [
+            "Keep the books in UAE dirham (AED) and add the currencies you buy in, such as USD and EUR, so exchange gains and losses post automatically. Add your bank accounts so statements can be reconciled, and set up payroll so pay runs, payslips and leave are ready. 5% VAT is applied on every line, with zero-rated and exempt lines, and tax invoices carry your TRN. The VAT return report comes from the same ledger as sales, stock and payroll. XionERP makes UBL 2.1 e-invoice files, but PINT AE files and the connection to a UAE accredited service provider are not built yet, so talk to us about your e-invoicing date. Confirm current rules with the Federal Tax Authority and your adviser."
+          ]
+        },
+        {
+          "heading": "Training and support",
+          "paragraphs": [
+            "Learners can follow XionERP Academy courses for each area, from fundamentals to finance and operations, and earn a certificate. Questions go to the team that builds the product."
+          ]
+        },
+        {
+          "heading": "What an implementation costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "erp-cost-uae",
+      "kind": "country",
+      "title": "ERP Cost in the UAE (2026): Pricing & What to Ask | XionERP",
+      "description": "How much does ERP cost in Dubai and the UAE? What drives the price, and XionERP plans from $7.49 a month, billed annually, with every module included.",
+      "eyebrow": "ERP cost in the UAE",
+      "h1": "How much does ERP software cost in the UAE?",
+      "intro": "ERP prices in the UAE range from a few dollars per user per month to large implementation projects. What you pay depends on how the software is sold: by user, by module, by project or by customisation. XionERP publishes its price in US dollars and includes every module.",
+      "groups": [
+        {
+          "heading": "What drives the cost",
+          "blurb": "Ask about each.",
+          "items": [
+            "Number of users",
+            "Modules and add-ons",
+            "Implementation and training",
+            "Hosting, support and upgrades"
+          ]
+        },
+        {
+          "heading": "XionERP plans",
+          "blurb": "Billed annually, per month.",
+          "items": [
+            "$7.49 for 1 user",
+            "$22.47 for 3 users and $37.45 for 5 users",
+            "$74.90 for 10 users and $112.35 for 15 users",
+            "Monthly billing prices are on the Pricing page"
+          ]
+        },
+        {
+          "heading": "Included",
+          "blurb": "No extra per module.",
+          "items": [
+            "Every module in every plan",
+            "Cloud hosting and updates",
+            "Import templates and validation",
+            "30-day free trial with no credit card"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much does ERP cost in the UAE?",
+          "a": "XionERP is $7.49 a month for 1 user, billed annually, up to $112.35 a month for 15 users. Every plan includes every module."
+        },
+        {
+          "q": "Is there a free trial?",
+          "a": "Yes, 30 days with no credit card and every module open."
+        },
+        {
+          "q": "Are there setup fees?",
+          "a": "See the Pricing page for the current terms, or ask our team for a quote for your company."
+        },
+        {
+          "q": "Why do ERP quotes differ so much?",
+          "a": "Some price by user, some by module and some as a project. Compare the total for one year."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "erp-for-small-business-uae",
+        "erp-implementation-uae",
+        "erp-companies-in-uae",
+        "erp-software-dubai",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "How ERP is priced",
+          "paragraphs": [
+            "Large suites are usually quoted as a project: licences, the partner's implementation days, customisation and yearly support. Partner-run open-source systems have no licence fee but charge for configuration, hosting and support. Cloud ERP is usually a subscription by user. Compare the total for one year, not the headline price."
+          ]
+        },
+        {
+          "heading": "Costs that are easy to miss",
+          "paragraphs": [
+            "Extra modules, extra companies or branches, support after go-live, training, data migration and the cost of getting your data out later. Ask each provider to list them."
+          ]
+        },
+        {
+          "heading": "XionERP pricing",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        },
+        {
+          "heading": "Tax in the UAE",
+          "paragraphs": [
+            "5% VAT is applied on every line, with zero-rated and exempt lines, and tax invoices carry your TRN. The VAT return report comes from the same ledger as sales, stock and payroll. XionERP makes UBL 2.1 e-invoice files, but PINT AE files and the connection to a UAE accredited service provider are not built yet, so talk to us about your e-invoicing date. Confirm current rules with the Federal Tax Authority and your adviser."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "erp-for-small-business-uae",
+      "kind": "country",
+      "title": "ERP for Small Business in the UAE (SME ERP) | XionERP",
+      "description": "ERP for small and medium businesses in Dubai and the UAE from $7.49 a month: accounts in AED, 5% VAT, stock, POS, sales, HR and payroll in one cloud system.",
+      "eyebrow": "ERP for SMEs in the UAE",
+      "h1": "ERP for small and medium businesses in the UAE",
+      "intro": "Small companies in the UAE often run invoices in one file, stock in another and payroll on paper. XionERP is a cloud ERP priced by the number of users, with every module included, so a small business can start with one user and add more as the team grows.",
+      "groups": [
+        {
+          "heading": "Start small",
+          "blurb": "Pay for users, not modules.",
+          "items": [
+            "From $7.49 a month for 1 user, billed annually",
+            "Every plan includes every module",
+            "Add users as you grow",
+            "30-day free trial with no credit card"
+          ]
+        },
+        {
+          "heading": "Run the whole business",
+          "blurb": "One system, one set of numbers.",
+          "items": [
+            "Quotations, invoices, receipts and returns",
+            "Stock across a shop and a store room",
+            "Point of sale and field sales",
+            "Accounts in UAE dirham (AED) with profit and loss and balance sheet"
+          ]
+        },
+        {
+          "heading": "Look after your people",
+          "blurb": "Payroll without a spreadsheet.",
+          "items": [
+            "Attendance, payslips and leave",
+            "Allowances, deductions and payslips for every employee",
+            "Final settlement for leavers",
+            "WhatsApp invoices and reminders"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the best ERP for a small business in the UAE?",
+          "a": "The best choice depends on your trade and team. XionERP suits small and mid-sized trading, retail and service companies that want accounts, stock, sales, HR and payroll on one cloud system at a price set by the number of users."
+        },
+        {
+          "q": "How much does ERP cost for an SME in the UAE?",
+          "a": "XionERP starts at $7.49 a month for 1 user, billed annually, and every module is included. Five users are $37.45 a month."
+        },
+        {
+          "q": "Can I start with accounting and add more later?",
+          "a": "Yes. Every plan includes every module, so you can open stock, POS, HR or manufacturing when you need them without changing plan."
+        },
+        {
+          "q": "Do I need an IT team?",
+          "a": "No. XionERP is cloud software that you use from a browser or phone, and updates are done for you."
+        },
+        {
+          "q": "Is there a free trial?",
+          "a": "Yes, 30 days with no credit card and every module open."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "erp-implementation-uae",
+        "erp-cost-uae",
+        "accounting-software-uae",
+        "pos-software-uae",
+        "erp-software-dubai"
+      ],
+      "sections": [
+        {
+          "heading": "Signs a small business has outgrown spreadsheets",
+          "paragraphs": [
+            "You retype the same customer on every invoice. The stock count in the shop does not match the books. Month-end takes days because the bank, the cash book and the sales file disagree. You cannot say which customers are overdue without opening three files. An ERP fixes these because an invoice, a stock movement and a ledger entry are one record."
+          ]
+        },
+        {
+          "heading": "What to look for in an SME ERP",
+          "paragraphs": [
+            "Choose software that is priced by users and does not charge per module, that keeps the books in UAE dirham (AED) while you buy in USD or EUR, that can reconcile your bank statements, and that your own team can learn without a consultant. Ask for a trial on your own data, not only a demo."
+          ]
+        },
+        {
+          "heading": "Tax in the UAE",
+          "paragraphs": [
+            "5% VAT is applied on every line, with zero-rated and exempt lines, and tax invoices carry your TRN. The VAT return report comes from the same ledger as sales, stock and payroll. XionERP makes UBL 2.1 e-invoice files, but PINT AE files and the connection to a UAE accredited service provider are not built yet, so talk to us about your e-invoicing date. Confirm current rules with the Federal Tax Authority and your adviser."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "erp-companies-in-uae",
+      "kind": "compare",
+      "title": "ERP Companies in the UAE: How to Choose a Provider | XionERP",
+      "description": "How to compare ERP companies and software providers in Dubai and the UAE: the kinds on offer, questions to ask, and where XionERP fits. A buyer's checklist.",
+      "eyebrow": "ERP companies in the UAE",
+      "h1": "ERP companies in the UAE: how to choose one",
+      "intro": "Searching for ERP companies in the UAE returns global suite vendors, partners who set up open-source systems, accounting tools and cloud ERP providers. They differ in who does the work, how long it takes and what it costs. This guide sets out the differences and the questions to ask any provider, XionERP included.",
+      "groups": [
+        {
+          "heading": "Kinds of provider",
+          "blurb": "Who you will meet.",
+          "items": [
+            "Large suite vendors with implementation partners",
+            "Partners who configure and host open-source ERP",
+            "Accounting-first tools",
+            "Cloud ERP built for trading and service companies"
+          ]
+        },
+        {
+          "heading": "Questions to ask",
+          "blurb": "Put them to every provider.",
+          "items": [
+            "Who supports us after go-live, and where are they?",
+            "What is included, and what is an extra charge per module?",
+            "Can we try it on our own data?",
+            "How do we get our data out?"
+          ]
+        },
+        {
+          "heading": "Where XionERP fits",
+          "blurb": "Small and mid-sized companies.",
+          "items": [
+            "Trading, retail and service businesses",
+            "Every module included in every plan",
+            "Priced in AED by number of users",
+            "Support from the team that builds it"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which ERP company is best in the UAE?",
+          "a": "There is no single best. It depends on size, trade and team. Our guide to the best ERP in the UAE sets out a checklist."
+        },
+        {
+          "q": "Should I buy from a local partner or the software maker?",
+          "a": "A partner can configure for you; buying from the maker means support comes from the team that builds the product. Ask what each includes."
+        },
+        {
+          "q": "What should an ERP contract include?",
+          "a": "What is included in the price, how many users, support terms, how you can export your data and how to leave."
+        },
+        {
+          "q": "Can I try before I buy?",
+          "a": "With XionERP, yes: 30 days free with no credit card."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "erp-implementation-uae",
+        "odoo-alternative-uae",
+        "sap-business-one-alternative-uae",
+        "erp-software-dubai",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "Four kinds of ERP company",
+          "paragraphs": [
+            "1. Large enterprise suite vendors, usually bought through an implementation partner, with projects measured in months. 2. Partners who set up and host open-source ERP such as ERPNext or Odoo; what you get depends on the partner. 3. Accounting-first tools such as Tally or Zoho Books, quick to start, with other tools added later for stock, POS and HR. 4. Cloud ERP built for trading and service companies, which is where XionERP sits."
+          ]
+        },
+        {
+          "heading": "A fair way to compare",
+          "paragraphs": [
+            "Write the same short list of tasks for every provider: a sale from quotation to receipt, a purchase with landed cost, a bank reconciliation from your own bank, a pay run with a bank file, and month-end. Ask each to show them on your data. Compare the total yearly cost including users, modules, hosting and support."
+          ]
+        },
+        {
+          "heading": "Where it may not be the right choice",
+          "paragraphs": [
+            "A large group that needs a long, heavily customised implementation may be better served by a large enterprise suite with a partner. XionERP produces your ledgers, trial balance and financial statements; filing with the Federal Tax Authority is done by you or your accountant."
+          ]
+        },
+        {
+          "heading": "What XionERP costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "odoo-alternative-uae",
+      "kind": "compare",
+      "title": "Odoo Alternative in the UAE | XionERP vs Odoo ERP",
+      "description": "Looking at Odoo in Dubai or the UAE? See how XionERP differs: every module included, AED books and 5% VAT built in, import from Excel, support from our own team.",
+      "eyebrow": "Odoo alternative in the UAE",
+      "h1": "An Odoo alternative for companies in the UAE",
+      "intro": "Odoo is flexible, but many UAE businesses end up paying a partner to configure apps and set up local needs. XionERP is a cloud ERP with every module included, so the system is ready on day one and our own team supports you.",
+      "groups": [
+        {
+          "heading": "Everything included",
+          "blurb": "No per-module charges.",
+          "items": [
+            "Accounting, sales, purchase and stock",
+            "POS and online store",
+            "CRM, field sales and van sales",
+            "HR and payroll, manufacturing and service"
+          ]
+        },
+        {
+          "heading": "Ready for the UAE",
+          "blurb": "Built in, not added.",
+          "items": [
+            "Books in UAE dirham (AED) with multi-currency",
+            "Bank statements imported and reconciled",
+            "Payroll with attendance, payslips and leave",
+            "WhatsApp built in"
+          ]
+        },
+        {
+          "heading": "Easy to switch",
+          "blurb": "Bring your data.",
+          "items": [
+            "Import customers, suppliers and items from Excel",
+            "Opening balances and open invoices",
+            "Free 30-day trial on your own data",
+            "Training through XionERP Academy"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why choose XionERP over Odoo in the UAE?",
+          "a": "Every XionERP plan includes every module, the regional setup is built in, and support comes from the team that builds the product."
+        },
+        {
+          "q": "Can I move from Odoo to XionERP?",
+          "a": "Yes. Export customers, suppliers, items and open balances to Excel and import them. Our team helps with the move."
+        },
+        {
+          "q": "Is XionERP open source?",
+          "a": "No. It is a cloud service."
+        },
+        {
+          "q": "Can I compare them on my own data?",
+          "a": "Yes, with a 30-day free trial and no credit card."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "odoo-alternative",
+        "erp-companies-in-uae",
+        "erp-implementation-uae",
+        "erp-software-dubai",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "What to compare",
+          "paragraphs": [
+            "Compare the whole cost over a year: licences or subscription, the partner's configuration, hosting and support. With XionERP every plan includes every module and is priced by users. With a partner-run system the price depends on what the partner configures and supports. Compare what happens when you need a new module or report."
+          ]
+        },
+        {
+          "heading": "Moving from Odoo",
+          "steps": [
+            [
+              "Export",
+              "Export customers, suppliers, items and open balances to Excel."
+            ],
+            [
+              "Import",
+              "Use the XionERP import templates; every row is validated before saving and failed rows download with an Error column."
+            ],
+            [
+              "Opening balances",
+              "Load opening balances and stock counts so you start from your real position."
+            ],
+            [
+              "Train and switch",
+              "Train your team through XionERP Academy and go live, with our team beside you."
+            ]
+          ]
+        },
+        {
+          "heading": "Is XionERP open source?",
+          "paragraphs": [
+            "No. XionERP is a cloud service, so there is no server to host or upgrade."
+          ]
+        },
+        {
+          "heading": "What XionERP costs in the UAE",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sap-business-one-alternative-uae",
+      "kind": "compare",
+      "title": "SAP Business One Alternative in the UAE | XionERP",
+      "description": "Considering SAP Business One in Dubai or the UAE? Compare it with XionERP: cloud ERP for small and mid-sized companies, every module included, priced by users.",
+      "eyebrow": "SAP Business One alternative in the UAE",
+      "h1": "An alternative to SAP Business One for UAE companies",
+      "intro": "SAP Business One is a well-known ERP for small and mid-sized companies and is usually bought and set up through a partner. If you want a cloud system you can try on your own data, with every module included and a published price, XionERP is worth comparing.",
+      "groups": [
+        {
+          "heading": "What to compare",
+          "blurb": "Questions for any ERP.",
+          "items": [
+            "Who implements it and how long does it take?",
+            "What is included in the price?",
+            "Can we try it on our data first?",
+            "Who supports us after go-live?"
+          ]
+        },
+        {
+          "heading": "XionERP approach",
+          "blurb": "Cloud, self-serve, supported.",
+          "items": [
+            "Cloud ERP used from a browser or phone",
+            "Every module in every plan",
+            "Published price in AED by number of users",
+            "Import from Excel with validation"
+          ]
+        },
+        {
+          "heading": "Covers the same ground",
+          "blurb": "Day-to-day business.",
+          "items": [
+            "Accounting and banking",
+            "Sales, purchasing and inventory",
+            "POS, CRM and field sales",
+            "HR, payroll and manufacturing"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is XionERP an alternative to SAP Business One?",
+          "a": "For small and mid-sized trading, retail and service companies that want a cloud ERP with every module included, it can be. Large groups needing long custom projects may prefer an enterprise suite."
+        },
+        {
+          "q": "How is XionERP priced?",
+          "a": "By number of users in AED, from $7.49 a month for 1 user billed annually, with every module included."
+        },
+        {
+          "q": "Can I try it before deciding?",
+          "a": "Yes, 30 days free with no credit card."
+        },
+        {
+          "q": "Can I import my data?",
+          "a": "Yes, from Excel templates, with every row checked before saving."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "erp-companies-in-uae",
+        "odoo-alternative-uae",
+        "erp-implementation-uae",
+        "erp-software-dubai",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "Different buying routes",
+          "paragraphs": [
+            "A suite bought through an implementation partner is scoped, quoted and configured as a project. XionERP is started online: create the company, import your data from Excel, and try it for 30 days with no credit card. Neither route is right for everyone."
+          ]
+        },
+        {
+          "heading": "Where SAP may suit you better",
+          "paragraphs": [
+            "If you are a large group that needs a long, heavily customised implementation, an enterprise suite with a partner may be the better choice. XionERP suits small and mid-sized trading, retail and service companies."
+          ]
+        },
+        {
+          "heading": "Tax in the UAE",
+          "paragraphs": [
+            "5% VAT is applied on every line, with zero-rated and exempt lines, and tax invoices carry your TRN. The VAT return report comes from the same ledger as sales, stock and payroll. XionERP makes UBL 2.1 e-invoice files, but PINT AE files and the connection to a UAE accredited service provider are not built yet, so talk to us about your e-invoicing date. Confirm current rules with the Federal Tax Authority and your adviser."
+          ]
+        },
+        {
+          "heading": "What XionERP costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "erp-for-trading-companies-uae",
+      "kind": "country",
+      "title": "ERP for Trading & Distribution Companies in the UAE | XionERP",
+      "description": "ERP for importers and distributors in Dubai and the UAE: landed cost, multi-warehouse stock, customer price lists, cheques, field sales and margin per invoice, in AED.",
+      "eyebrow": "ERP for trading companies in the UAE",
+      "h1": "ERP for trading and distribution companies in the UAE",
+      "intro": "Importers and distributors in the UAE live on margin, credit and stock. XionERP brings purchasing with landed cost, multi-warehouse stock, customer price lists, cheques and field sales into one cloud system, so you know your real margin on every invoice.",
+      "groups": [
+        {
+          "heading": "Buying",
+          "blurb": "Know the true cost.",
+          "items": [
+            "Purchase orders and goods received",
+            "Landed cost: freight, duty, clearing",
+            "Supplier payments in USD, AED and other currencies",
+            "Supplier statements"
+          ]
+        },
+        {
+          "heading": "Stock",
+          "blurb": "One stock across every location.",
+          "items": [
+            "Showrooms, stores and warehouses",
+            "Serial and batch numbers",
+            "Back orders and partial deliveries",
+            "Consignment stock with promoters"
+          ]
+        },
+        {
+          "heading": "Selling and collecting",
+          "blurb": "Credit under control.",
+          "items": [
+            "Price lists per customer group",
+            "Margin analysis per invoice and item",
+            "Post-dated cheques and bounced cheques",
+            "Field sales and van sales with live stock"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can XionERP cost imported goods?",
+          "a": "Yes. Landed cost for freight, duty and clearing is added to what the goods cost, so margin per invoice is real."
+        },
+        {
+          "q": "Can I sell in USD and report in AED?",
+          "a": "Yes. Books can be kept in AED and you can buy and sell in other currencies with exchange differences posted automatically."
+        },
+        {
+          "q": "Does it handle post-dated cheques?",
+          "a": "Yes. Post-dated and bounced cheques are tracked."
+        },
+        {
+          "q": "Can my salesmen use it on the road?",
+          "a": "Yes. The field sales app shows live stock and customer prices."
+        },
+        {
+          "q": "Can I run several warehouses?",
+          "a": "Yes, across branches, showrooms and warehouses on one stock."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "erp-for-trading-and-distribution",
+        "field-sales-and-crm",
+        "inventory-management-software-uae",
+        "erp-software-dubai",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "Why trading companies need more than accounting software",
+          "paragraphs": [
+            "An invoice for imported goods is only profitable if the cost includes freight, duty and clearing. Accounting software records the invoice; an ERP records the container, the landed cost, the stock it created and the margin when it sells."
+          ]
+        },
+        {
+          "heading": "Credit and cheques",
+          "paragraphs": [
+            "Customer credit limits, statements and aging show who owes what, and post-dated cheques and bounced cheques are tracked instead of living in a drawer."
+          ]
+        },
+        {
+          "heading": "Field sales",
+          "paragraphs": [
+            "Salesmen see live stock and customer prices on their phone, take orders and collect payments against open bills; managers see each visit summary."
+          ]
+        },
+        {
+          "heading": "Tax in the UAE",
+          "paragraphs": [
+            "5% VAT is applied on every line, with zero-rated and exempt lines, and tax invoices carry your TRN. The VAT return report comes from the same ledger as sales, stock and payroll. XionERP makes UBL 2.1 e-invoice files, but PINT AE files and the connection to a UAE accredited service provider are not built yet, so talk to us about your e-invoicing date. Confirm current rules with the Federal Tax Authority and your adviser."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "retail-erp-uae",
+      "kind": "country",
+      "title": "Retail ERP in the UAE | POS, Stock, Online Store | XionERP",
+      "description": "Retail ERP for shops and showrooms in Dubai and the UAE: POS with manager approvals, stock across stores, an online store from the same stock, 5% VAT and AED accounts.",
+      "eyebrow": "Retail ERP in the UAE",
+      "h1": "Retail ERP software for shops and showrooms in the UAE",
+      "intro": "Retailers in the UAE need the till, the stock room and the books to agree. XionERP gives shops and showrooms a point of sale, stock across stores and an online store from the same stock, with accounts in UAE dirham (AED).",
+      "groups": [
+        {
+          "heading": "In the store",
+          "blurb": "Fast at the till.",
+          "items": [
+            "Point of sale with manager approvals",
+            "Serial and batch numbers",
+            "Offers and price lists",
+            "Staff commissions"
+          ]
+        },
+        {
+          "heading": "Across stores",
+          "blurb": "One stock.",
+          "items": [
+            "Showrooms and warehouses on one stock",
+            "Transfers between stores",
+            "Stock by size and colour for fashion",
+            "Reports on what sells and what does not"
+          ]
+        },
+        {
+          "heading": "Online and payments",
+          "blurb": "Sell everywhere.",
+          "items": [
+            "Online store with an Arabic, right-to-left version",
+            "Web orders land as sales documents",
+            "Delivery apps and gateways reconciled against payouts",
+            "WhatsApp invoices and reminders"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP have a POS for the UAE?",
+          "a": "Yes. It includes a point of sale with manager approvals, and stock is shared with the rest of the ERP."
+        },
+        {
+          "q": "Can I run an online store?",
+          "a": "Yes. Xion Webstore uses prices and stock from the ERP, with an Arabic, right-to-left version."
+        },
+        {
+          "q": "Can I reconcile delivery app payouts?",
+          "a": "Yes. Each channel has its own account and is reconciled against what it paid."
+        },
+        {
+          "q": "Can I have several stores?",
+          "a": "Yes, on one stock with transfers between them."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "pos-software-uae",
+        "erp-for-retail-and-fashion",
+        "pos-system",
+        "erp-software-dubai",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "Delivery apps and gateways",
+          "paragraphs": [
+            "Money taken through Talabat, Rafeeq, Snoonu, Keeta, MyFatoorah, Fawran, an online gateway or Pay Later is owed to you by that channel until it pays. Payment Reconciliation puts what was taken beside what the channel paid, with commission posted as an expense."
+          ]
+        },
+        {
+          "heading": "Fashion and size-based stock",
+          "paragraphs": [
+            "Stores that sell by size and colour can hold one item per combination and sell with a size picker; reports show sell-through and broken sizes."
+          ]
+        },
+        {
+          "heading": "Tax in the UAE",
+          "paragraphs": [
+            "5% VAT is applied on every line, with zero-rated and exempt lines, and tax invoices carry your TRN. The VAT return report comes from the same ledger as sales, stock and payroll. XionERP makes UBL 2.1 e-invoice files, but PINT AE files and the connection to a UAE accredited service provider are not built yet, so talk to us about your e-invoicing date. Confirm current rules with the Federal Tax Authority and your adviser."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "crm-erp-software-uae",
+      "kind": "country",
+      "title": "CRM + ERP Software in the UAE | Leads to Invoice | XionERP",
+      "description": "CRM and ERP in one system for Dubai and the UAE: leads, pipeline, quotations, WhatsApp, field visits, live stock and customer balances, from enquiry to paid invoice.",
+      "eyebrow": "CRM and ERP in the UAE",
+      "h1": "CRM and ERP software in one system for the UAE",
+      "intro": "Most CRMs stop at the quotation. XionERP's CRM runs from the first enquiry to the paid invoice, so leads, pipeline, quotations, field visits and WhatsApp conversations sit next to live stock, customer prices and what each customer owes.",
+      "groups": [
+        {
+          "heading": "Selling",
+          "blurb": "From enquiry to order.",
+          "items": [
+            "Leads and lead capture",
+            "Pipeline by stage",
+            "Quotations to sales orders",
+            "Activities and follow-ups"
+          ]
+        },
+        {
+          "heading": "Conversations",
+          "blurb": "Where UAE customers write.",
+          "items": [
+            "WhatsApp inbox for the team",
+            "Facebook and Instagram messages",
+            "Website chat",
+            "Customer history in one view"
+          ]
+        },
+        {
+          "heading": "In the field",
+          "blurb": "Visits and collections.",
+          "items": [
+            "Field sales app with visits",
+            "Collections against open bills",
+            "Live stock and customer prices",
+            "Visit summary for managers"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP include a CRM?",
+          "a": "Yes. Leads, pipeline, quotations, activities and WhatsApp are included in every plan."
+        },
+        {
+          "q": "What is the difference between CRM and ERP?",
+          "a": "A CRM tracks customers and the sales process; an ERP also runs stock, accounts, purchasing and HR. In XionERP they share the same data."
+        },
+        {
+          "q": "Can my sales team use it on a phone?",
+          "a": "Yes, with the field sales app."
+        },
+        {
+          "q": "Does it connect to WhatsApp?",
+          "a": "Yes, through the official WhatsApp Business Platform on your own number."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "crm-software",
+        "field-sales-and-crm",
+        "whatsapp-erp-integration",
+        "erp-software-dubai",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "Why it is not a separate CRM",
+          "paragraphs": [
+            "A stand-alone CRM keeps its own copy of your customers and stops at the quotation. In XionERP the lead, the customer account, the quotation, the delivery and the invoice are one record trail, so nobody retypes a customer and nobody quotes stock that is not there."
+          ]
+        },
+        {
+          "heading": "WhatsApp in the UAE",
+          "paragraphs": [
+            "WhatsApp is how many UAE customers talk to businesses. Documents, reminders and campaigns can go out on WhatsApp from the ERP, with a shared inbox for the team."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ai-erp-software-uae",
+      "kind": "country",
+      "title": "AI ERP Software in the UAE | Claude & WhatsApp AI | XionERP",
+      "description": "AI-enabled cloud ERP for Dubai and the UAE: ask Claude about profit, cash and stock in plain words, and an AI assistant that answers customers on WhatsApp and your website.",
+      "eyebrow": "AI ERP in the UAE",
+      "h1": "AI-enabled ERP software for companies in the UAE",
+      "intro": "XionERP is a cloud ERP with AI where your team already works. Connect your own Claude and ask about profit, cash, stock and overdue customers in plain words, and let an AI assistant answer customers on WhatsApp and your website chat. Every figure comes from the same accounts, stock and customers you see on screen.",
+      "groups": [
+        {
+          "heading": "Ask your ERP",
+          "blurb": "Plain-words answers.",
+          "items": [
+            "Which customers are overdue, what sold this month, what is in stock",
+            "Profit this month against last month, and cash in the bank",
+            "Best and slowest sellers, and what is running low",
+            "Documents shown first and saved only when you say yes"
+          ]
+        },
+        {
+          "heading": "AI on every chat",
+          "blurb": "Customers answered quickly.",
+          "items": [
+            "WhatsApp, website chat, Facebook and Instagram",
+            "Saves each new customer as a lead",
+            "Hands the chat to your salesman when asked",
+            "Marked AI in the inbox, with a monthly limit you set"
+          ]
+        },
+        {
+          "heading": "Under your control",
+          "blurb": "Safe by design.",
+          "items": [
+            "Claude sees only what each person's own login allows",
+            "Writing by Claude is a per-company switch, off by default",
+            "Administrators choose which groups may connect",
+            "Built on a full ERP"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is AI-enabled ERP?",
+          "a": "A cloud ERP with AI built into how you use it: you can ask Claude about your business in plain words, and an AI assistant answers customer chats."
+        },
+        {
+          "q": "Can the AI see everything?",
+          "a": "No. Claude reads through each person's own login."
+        },
+        {
+          "q": "Can the AI post entries by itself?",
+          "a": "No. It shows each document first and saves only after you say yes, and writing is off by default."
+        },
+        {
+          "q": "Do I pay for AI separately?",
+          "a": "The Claude connector and AI assistant are add-ons; ask support to switch them on."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "ai-enabled-cloud-erp",
+        "claude-integrated-cloud-erp",
+        "whatsapp-erp-integration",
+        "erp-software-dubai",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "AI that uses your real numbers",
+          "paragraphs": [
+            "Many tools add an AI chat on top of a spreadsheet. In XionERP, the answers come from the same ledger, stock and customer records your team uses, so the profit Claude reports matches the profit report on screen."
+          ]
+        },
+        {
+          "heading": "Add-ons",
+          "paragraphs": [
+            "The Claude connector and the AI assistant are add-ons: ask XionERP support to switch them on for your company. The connector uses your own Claude subscription."
+          ]
+        },
+        {
+          "heading": "What the ERP costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "erp-for-service-companies-uae",
+      "kind": "country",
+      "title": "ERP for Service & Maintenance Companies in the UAE | XionERP",
+      "description": "ERP for service, AMC and rental companies in Dubai and the UAE: service calls, maintenance contracts, technicians, spare parts, rental billing and AED accounts.",
+      "eyebrow": "ERP for service companies in the UAE",
+      "h1": "ERP for service, maintenance and rental companies in the UAE",
+      "intro": "Service companies in the UAE need to schedule technicians, bill contracts on time and know the cost of every job. XionERP covers service calls, AMC contracts, rental and spare parts on the same accounts and stock.",
+      "groups": [
+        {
+          "heading": "Service",
+          "blurb": "From call to invoice.",
+          "items": [
+            "Service calls and service board",
+            "Machine registry",
+            "Preventive maintenance visits",
+            "Technician job assignment and productivity"
+          ]
+        },
+        {
+          "heading": "Contracts",
+          "blurb": "Billed on time.",
+          "items": [
+            "AMC contracts with billing and packages",
+            "Rental contracts and meter billing",
+            "Spare parts from the same stock",
+            "Customer statements and aging"
+          ]
+        },
+        {
+          "heading": "People and money",
+          "blurb": "Same system.",
+          "items": [
+            "Attendance, payslips and leave",
+            "Accounts in AED",
+            "Fixed asset register with depreciation",
+            "WhatsApp reminders"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP handle AMC contracts?",
+          "a": "Yes, with billing and packages."
+        },
+        {
+          "q": "Can it bill rentals by meter?",
+          "a": "Yes. Rental contracts and meter billing are included."
+        },
+        {
+          "q": "Can technicians use it on a phone?",
+          "a": "Jobs are assigned to technicians and tracked; see a demo for your workflow."
+        },
+        {
+          "q": "Is it an extra module?",
+          "a": "No. Every plan includes every module."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "service-and-rental-management",
+        "manufacturing-erp",
+        "hr-payroll-and-recruitment",
+        "erp-software-dubai",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "Why contracts need an ERP",
+          "paragraphs": [
+            "An AMC is a promise over many months. The contract, its visits, the spare parts used and the invoices should be one record, so you can see whether each contract is profitable."
+          ]
+        },
+        {
+          "heading": "Tax in the UAE",
+          "paragraphs": [
+            "5% VAT is applied on every line, with zero-rated and exempt lines, and tax invoices carry your TRN. The VAT return report comes from the same ledger as sales, stock and payroll. XionERP makes UBL 2.1 e-invoice files, but PINT AE files and the connection to a UAE accredited service provider are not built yet, so talk to us about your e-invoicing date. Confirm current rules with the Federal Tax Authority and your adviser."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "manufacturing-erp-uae",
+      "kind": "country",
+      "title": "Manufacturing ERP in the UAE | BOM, Production Orders | XionERP",
+      "description": "Manufacturing ERP for Dubai and the UAE: multi-level BOM, production orders, routing, WIP, costing and quality control on the same stock and AED accounts. 30-day free trial.",
+      "eyebrow": "Manufacturing ERP in the UAE",
+      "h1": "Manufacturing ERP software for the UAE",
+      "intro": "The UAE's factories and workshops need to know what each batch really costs. XionERP's manufacturing module runs bills of materials, production orders and routing, and flows work in progress into the same stock and ledger, with accounts in UAE dirham (AED).",
+      "groups": [
+        {
+          "heading": "Plan and make",
+          "blurb": "From recipe to finished goods.",
+          "items": [
+            "Multi-level bill of materials (BOM)",
+            "Work and production orders",
+            "Production planning and scheduling",
+            "Work centres, routing and operations"
+          ]
+        },
+        {
+          "heading": "Cost and control",
+          "blurb": "Know the cost of every batch.",
+          "items": [
+            "WIP tracking",
+            "Costing for material, labour and overhead",
+            "Quality control inspections",
+            "Shop-floor job tracking, scrap and rework"
+          ]
+        },
+        {
+          "heading": "Connected to the business",
+          "blurb": "No second system.",
+          "items": [
+            "Raw materials bought with landed cost",
+            "Finished goods in the same stock as sales",
+            "Wastage tracked against what each recipe allows",
+            "Accounts in AED with multi-currency for imported materials"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP have a manufacturing module?",
+          "a": "Yes. It covers multi-level BOM, production orders, routing, WIP, production costing and quality inspections."
+        },
+        {
+          "q": "Can it cost imported raw materials?",
+          "a": "Yes. Landed cost for freight, duty and clearing is added to the item cost, and purchases can be in any currency."
+        },
+        {
+          "q": "Is manufacturing an extra charge?",
+          "a": "No. Every plan includes every module."
+        },
+        {
+          "q": "Can I track wastage?",
+          "a": "Yes. Wastage is tracked against what each recipe allows."
+        },
+        {
+          "q": "Can it handle fixed assets?",
+          "a": "Yes. A fixed asset register with automated depreciation journals is included."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-uae",
+        "cloud-erp-uae",
+        "best-erp-uae",
+        "manufacturing-erp",
+        "erp-for-fmcg-manufacturing",
+        "inventory-management-software-uae",
+        "erp-software-dubai",
+        "accounting-software-uae"
+      ],
+      "sections": [
+        {
+          "heading": "From recipe to finished goods",
+          "steps": [
+            [
+              "Write the bill of materials",
+              "List the materials and quantities that make one unit, including sub-assemblies."
+            ],
+            [
+              "Raise a production order",
+              "Say how many to make and when; the order shows the materials needed."
+            ],
+            [
+              "Issue materials and run the stages",
+              "Materials leave stock and work moves through each stage."
+            ],
+            [
+              "Receive the goods",
+              "Finished goods enter stock at their real cost."
+            ],
+            [
+              "Read the wastage",
+              "Compare what was used with what the recipe allows."
+            ]
+          ]
+        },
+        {
+          "heading": "Imported materials",
+          "paragraphs": [
+            "Many UAE manufacturers buy raw material abroad. Purchase orders carry landed cost, meaning freight, duty and clearing, and suppliers can be paid in USD, EUR or other currencies with exchange gains and losses posted automatically."
+          ]
+        },
+        {
+          "heading": "Service and maintenance",
+          "paragraphs": [
+            "For companies that also service machines, a maintenance module covers service calls, AMC contracts, preventive visits and spare parts."
+          ]
+        },
+        {
+          "heading": "Tax in the UAE",
+          "paragraphs": [
+            "5% VAT is applied on every line, with zero-rated and exempt lines, and tax invoices carry your TRN. The VAT return report comes from the same ledger as sales, stock and payroll. XionERP makes UBL 2.1 e-invoice files, but PINT AE files and the connection to a UAE accredited service provider are not built yet, so talk to us about your e-invoicing date. Confirm current rules with the Federal Tax Authority and your adviser."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cloud-erp-dubai",
+      "kind": "country",
+      "title": "Cloud ERP Provider in Dubai | AED, 5% VAT | XionERP",
+      "description": "Cloud ERP provider for Dubai companies: AED books, 5% VAT and TRN, stock across showrooms and warehouses, POS, CRM, HR and payroll. 30-day free trial.",
+      "eyebrow": "Cloud ERP in Dubai",
+      "h1": "A cloud ERP provider for Dubai businesses",
+      "intro": "XionERP is a cloud ERP provider for trading, retail and service companies in Dubai. Your team signs in from a browser or phone, the books are kept in AED, 5% VAT is applied on every line and your TRN prints on tax invoices, while stock, sales, POS, HR and payroll run on the same data.",
+      "groups": [
+        {
+          "heading": "What a provider should give you",
+          "blurb": "Ask every cloud ERP provider the same things.",
+          "items": [
+            "Where support comes from after go-live",
+            "What is included and what is charged per module",
+            "A trial on your own data, not only a demo",
+            "How you get your data out"
+          ]
+        },
+        {
+          "heading": "What XionERP gives a Dubai company",
+          "blurb": "One system, one set of numbers.",
+          "items": [
+            "AED books with multi-currency for imports",
+            "5% VAT, zero-rated and exempt lines, TRN on invoices",
+            "Stock across showrooms and warehouses, with serial numbers",
+            "POS, CRM and field sales, HR, attendance and payroll"
+          ]
+        },
+        {
+          "heading": "How you start",
+          "blurb": "No server, no installation.",
+          "items": [
+            "Create the company online",
+            "Import customers, suppliers and items from Excel",
+            "Train your team through XionERP Academy",
+            "30-day free trial with no credit card"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Who is a good cloud ERP provider in Dubai?",
+          "a": "There is no single best. It depends on size, trade and team. Our guide to ERP companies in the UAE sets out the kinds of provider and the questions to ask each."
+        },
+        {
+          "q": "Is XionERP a cloud ERP provider for Dubai?",
+          "a": "Yes. It is cloud ERP software for trading, retail and service companies in Dubai and the other emirates, with accounts in AED and 5% VAT."
+        },
+        {
+          "q": "Can I try it before I decide?",
+          "a": "Yes. 30 days free with no credit card and every module open."
+        },
+        {
+          "q": "Can I use it on my phone?",
+          "a": "Yes. The full system works from a phone browser, and a phone app covers field sales, warehouse scanning and HR."
+        },
+        {
+          "q": "How much does cloud ERP cost in Dubai?",
+          "a": "XionERP is $7.49 a month for 1 user, billed annually, up to $112.35 a month for 15 users. Every plan includes every module."
+        },
+        {
+          "q": "How do I try XionERP in Dubai?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "erp-software-dubai",
+        "cloud-erp-uae",
+        "erp-software-uae",
+        "erp-implementation-uae",
+        "erp-cost-uae",
+        "erp-companies-in-uae",
+        "e-invoicing-uae"
+      ],
+      "sections": [
+        {
+          "heading": "Why Dubai companies choose cloud ERP",
+          "paragraphs": [
+            "Many Dubai trading and service companies keep accounts, stock, payroll and sales in separate files. A cloud ERP puts them in one system, so an invoice, a stock movement and a ledger entry are the same record, and managers see the same figures from the showroom, the warehouse or their phone."
+          ]
+        },
+        {
+          "heading": "Cloud ERP provider or implementation partner",
+          "paragraphs": [
+            "A large suite is usually bought through an implementation partner and set up as a project. A cloud ERP provider such as XionERP is started online: you create the company, import your data and try it for 30 days, with our own team supporting you. Our guide to ERP implementation in the UAE sets out the steps."
+          ]
+        },
+        {
+          "heading": "Tax in the UAE",
+          "paragraphs": [
+            "5% VAT is applied on every line, with zero-rated and exempt lines, and tax invoices carry your TRN. The VAT return report comes from the same ledger as sales, stock and payroll. XionERP makes UBL 2.1 e-invoice files, but PINT AE files and the connection to a UAE accredited service provider are not built yet, so talk to us about your e-invoicing date. Confirm current rules with the Federal Tax Authority and your adviser."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "benefits-of-cloud-erp-uae",
+      "kind": "country",
+      "title": "Benefits of Cloud ERP for UAE Businesses | XionERP",
+      "description": "The benefits of cloud ERP for UAE businesses: one set of numbers, no server, 5% VAT and AED books, use from any branch or phone, and a lower start-up cost.",
+      "eyebrow": "Benefits of cloud ERP in the UAE",
+      "h1": "The benefits of cloud ERP for UAE businesses",
+      "intro": "Cloud ERP is business software that runs online instead of on a server in your office. For a UAE company the gain is practical: accounts, stock, sales, HR and payroll share one set of data, and the team uses it from the showroom, the warehouse or a phone in any emirate.",
+      "groups": [
+        {
+          "heading": "Day to day",
+          "blurb": "What changes for your team.",
+          "items": [
+            "One record: an invoice, a stock movement and a ledger entry are the same entry",
+            "Use it from a browser or phone anywhere in the UAE",
+            "Several branches and warehouses on one stock",
+            "WhatsApp invoices and reminders from the system"
+          ]
+        },
+        {
+          "heading": "Money and tax",
+          "blurb": "Clearer numbers.",
+          "items": [
+            "Books in AED with multi-currency for imports",
+            "5% VAT on every line and TRN on tax invoices",
+            "VAT return report from the ledger",
+            "Profit and loss and balance sheet by branch or legal entity"
+          ]
+        },
+        {
+          "heading": "Cost and effort",
+          "blurb": "Less to look after.",
+          "items": [
+            "No server or installation",
+            "New users added in minutes",
+            "Updates done for you",
+            "Priced by users, with every module included"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What are the benefits of cloud ERP?",
+          "a": "One set of data for accounts, stock, sales, HR and payroll, access from any browser or phone, no server to maintain, quick start and a price based on users."
+        },
+        {
+          "q": "Is cloud ERP secure?",
+          "a": "Data is held in the cloud service rather than on a single office computer, and access is controlled by user roles. Ask any provider how it handles access, backups and exports."
+        },
+        {
+          "q": "Is cloud ERP cheaper than on-premise?",
+          "a": "You avoid servers, installation and upgrades. Compare the total for a year, including users, modules, support and training."
+        },
+        {
+          "q": "Does cloud ERP handle UAE VAT?",
+          "a": "Yes. XionERP applies 5% VAT on every line, prints your TRN on tax invoices and produces the VAT return report from the ledger."
+        },
+        {
+          "q": "Can I try cloud ERP before buying?",
+          "a": "With XionERP, yes: 30 days free with no credit card and every module open."
+        },
+        {
+          "q": "How do I try XionERP in the UAE?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users, in US dollars."
+        }
+      ],
+      "related": [
+        "cloud-erp-uae",
+        "cloud-erp-dubai",
+        "erp-software-uae",
+        "best-erp-uae",
+        "erp-cost-uae",
+        "erp-implementation-uae",
+        "e-invoicing-uae"
+      ],
+      "sections": [
+        {
+          "heading": "Benefits that matter most to a UAE business",
+          "steps": [
+            [
+              "One set of numbers",
+              "Sales, stock, purchasing, payroll and the ledger share one record, so month-end does not start with reconciling files."
+            ],
+            [
+              "Work from anywhere",
+              "Head office, showroom, warehouse and the sales team on the road see the same current data."
+            ],
+            [
+              "Built for how business runs here",
+              "5% VAT, TRN, post-dated cheques tracked until they clear, and multi-currency for imports and exports."
+            ],
+            [
+              "A lower start-up cost",
+              "There is no server to buy or host, and a small company can start with one user and add more."
+            ],
+            [
+              "Easier to grow",
+              "Add branches, warehouses and legal entities, each with its own trial balance, without changing system."
+            ]
+          ]
+        },
+        {
+          "heading": "Where cloud ERP may not suit",
+          "paragraphs": [
+            "Companies that must keep everything inside their own network may prefer on-premise software, and a large group that needs a long, heavily customised project may be better served by an enterprise suite with a partner. For most small and mid-sized trading, retail and service companies, cloud is quicker to start and has no hardware to look after."
+          ]
+        },
+        {
+          "heading": "Tax in the UAE",
+          "paragraphs": [
+            "5% VAT is applied on every line, with zero-rated and exempt lines, and tax invoices carry your TRN. The VAT return report comes from the same ledger as sales, stock and payroll. XionERP makes UBL 2.1 e-invoice files, but PINT AE files and the connection to a UAE accredited service provider are not built yet, so talk to us about your e-invoicing date. Confirm current rules with the Federal Tax Authority and your adviser."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "paragraphs": [
+            "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
+          ]
+        }
       ]
     }
   ]
