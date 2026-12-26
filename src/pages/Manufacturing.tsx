@@ -1,3 +1,5 @@
+import VideoGallery from '../components/VideoGallery';
+import { VIDEOS } from '../data/videos';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Check, Plus } from '../components/Icons';
@@ -136,6 +138,8 @@ export default function Manufacturing() {
           <p className="mfg-note">Learn it free in the <Link to="/academy">XionERP Academy</Link>. Pricing is by number of users, with every module included. <Link to="/pricing">See pricing</Link>.</p>
         </div>
       </section>
+
+      <VideoGallery id="videos" videos={VIDEOS.filter((v) => v.group === 'manufacturing')} eyebrow="Watch" heading="Manufacturing in XionERP, on video" sub="Real screens from a factory run: recipes, planning, the sewing floor, print jobs and reports." />
 
       <section className="faq" id="faq">
         <div className="wrap">
