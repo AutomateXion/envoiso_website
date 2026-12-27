@@ -2452,7 +2452,9 @@
         "erp-cost-qatar",
         "ai-erp-software-qatar",
         "retail-erp-qatar",
-        "erp-for-service-companies-qatar"
+        "erp-for-service-companies-qatar",
+        "e-invoicing-software-qatar",
+        "e-invoice-receiving-and-processing-qatar"
       ],
       "sections": [
         {
@@ -2620,7 +2622,9 @@
         "erp-cost-qatar",
         "ai-erp-software-qatar",
         "retail-erp-qatar",
-        "erp-for-service-companies-qatar"
+        "erp-for-service-companies-qatar",
+        "e-invoicing-software-qatar",
+        "e-invoice-receiving-and-processing-qatar"
       ],
       "sections": [
         {
@@ -6303,7 +6307,9 @@
         "wps-payroll-software-qatar",
         "pos-software-qatar",
         "accounting-and-e-invoicing",
-        "e-invoicing-qatar"
+        "e-invoicing-qatar",
+        "e-invoicing-software-qatar",
+        "e-invoice-receiving-and-processing-qatar"
       ]
     },
     {
@@ -8393,7 +8399,9 @@
         "accounting-software-qatar",
         "best-erp-qatar",
         "wps-payroll-software-qatar",
-        "e-invoicing-software"
+        "e-invoicing-software",
+        "e-invoicing-software-qatar",
+        "e-invoice-receiving-and-processing-qatar"
       ]
     },
     {
@@ -13010,6 +13018,232 @@
             "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
           ]
         }
+      ]
+    },
+    {
+      "slug": "e-invoicing-software-qatar",
+      "kind": "country",
+      "title": "E-Invoicing Software in Qatar: What to Look For (2026) | XionERP",
+      "description": "Choosing e-invoicing software in Qatar: what is confirmed, what to check in a supplier, and how to get invoicing ready now. XionERP, 30-day free trial.",
+      "eyebrow": "E-invoicing software in Qatar",
+      "h1": "E-invoicing software in Qatar: what to look for",
+      "intro": "Qatar's Cabinet approved a draft e-invoicing law and its executive regulations on 6 May 2026. The start date, the technical model and the file format have not been published yet, so no Qatari e-invoicing network exists to connect to today. This page helps a Qatari company choose software now, so that it is ready when the rules are published.",
+      "groups": [
+        {
+          "heading": "Questions to ask a supplier",
+          "blurb": "Be specific.",
+          "items": [
+            "Which Qatari format will you support once it is published, and how soon after?",
+            "Do you already produce structured UBL 2.1 invoices for any country?",
+            "Can invoices, credit notes and returns all be exported in the same way?",
+            "Is the invoice number sequence locked, with no gaps or reuse?"
+          ]
+        },
+        {
+          "heading": "What good invoice data looks like",
+          "blurb": "Structured, not typed.",
+          "items": [
+            "Legal customer names with CR numbers and addresses",
+            "Unique sequential document numbers",
+            "Credit notes linked to the invoice they correct",
+            "One ledger for sales, purchases and stock"
+          ]
+        },
+        {
+          "heading": "Ready now in XionERP",
+          "blurb": "Today, not promised.",
+          "items": [
+            "Sales invoices, credit notes and returns in QAR",
+            "Customer CR and tax details on the customer record",
+            "UBL 2.1 e-invoice files produced for Oman's scheme",
+            "WhatsApp and PDF invoices from the same record"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Where Qatar stands",
+          "paragraphs": [
+            "Qatar's Cabinet approved a draft e-invoicing law and its executive regulations on 6 May 2026. The start date, the technical model and the file format have not been published yet, so no Qatari e-invoicing network exists to connect to today. Some advisers expect 2027, but no start date is official. The General Tax Authority is the source to watch."
+          ]
+        },
+        {
+          "heading": "How to choose e-invoicing software now",
+          "steps": [
+            [
+              "Start from the invoice, not the network",
+              "Whatever Qatar chooses, it will need clean structured invoice data. Software that already holds customers, items and tax details in fields, not free text, can adapt."
+            ],
+            [
+              "Check for a working example",
+              "Ask which country's e-invoice format the supplier already produces today. XionERP produces UBL 2.1 files for Oman's Peppol-based scheme, which is a format family neighbouring countries use."
+            ],
+            [
+              "Ask what is not built",
+              "A supplier should tell you plainly what is not ready. For XionERP, sending files to an accredited provider is not built yet, and Qatar's own format cannot be built until it is published."
+            ],
+            [
+              "Keep one ledger",
+              "If sales, stock and accounts sit in one system, an e-invoice is a different view of a record you already have, not a second job."
+            ]
+          ]
+        },
+        {
+          "heading": "What XionERP offers a Qatari company today",
+          "paragraphs": [
+            "XionERP is cloud ERP used by companies in Qatar for invoicing in QAR, stock, POS, WPS payroll and accounts. Plans are priced by the number of users from QR 29 a month, billed annually, and every plan includes every module."
+          ]
+        },
+        {
+          "heading": "Our promise on Qatar",
+          "paragraphs": [
+            "When the General Tax Authority publishes the format and model, we will tell you plainly what changes in XionERP and when."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is e-invoicing mandatory in Qatar?",
+          "a": "Not yet. The Cabinet approved a draft law on 6 May 2026, but no start date has been published."
+        },
+        {
+          "q": "Which e-invoicing software works in Qatar?",
+          "a": "No Qatari e-invoicing format has been published, so no supplier can honestly claim full compliance yet. Choose software with clean invoice data and a record of producing structured invoices elsewhere."
+        },
+        {
+          "q": "Does XionERP support Qatar e-invoicing?",
+          "a": "Not yet, because Qatar's format is not published. XionERP makes UBL 2.1 e-invoice files for Oman's scheme today and invoices in QAR for Qatari companies."
+        },
+        {
+          "q": "Do I need a separate e-invoicing system?",
+          "a": "Usually not. Invoices made in your main system are the cleanest source for e-invoices."
+        },
+        {
+          "q": "What should I do now?",
+          "a": "Keep all invoicing in one system, clean customer records and number documents properly."
+        },
+        {
+          "q": "How do I try XionERP in Qatar?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users in QAR."
+        }
+      ],
+      "related": [
+        "e-invoicing-qatar",
+        "e-invoicing-software",
+        "erp-software-qatar",
+        "cloud-erp-qatar",
+        "accounting-software-qatar",
+        "best-erp-qatar"
+      ]
+    },
+    {
+      "slug": "e-invoice-receiving-and-processing-qatar",
+      "kind": "country",
+      "title": "E-Invoice Receiving and Processing in Qatar: A Plain Guide | XionERP",
+      "description": "What receiving and processing e-invoices will mean for a Qatari business: sending versus receiving, the supplier side, and how to prepare your purchasing and accounts.",
+      "eyebrow": "Receiving e-invoices in Qatar",
+      "h1": "Receiving and processing e-invoices in Qatar",
+      "intro": "E-invoicing has two sides: issuing invoices to customers and receiving them from suppliers. Qatar's Cabinet approved a draft e-invoicing law and its executive regulations on 6 May 2026. The start date, the technical model and the file format have not been published yet, so no Qatari e-invoicing network exists to connect to today. This guide explains the receiving side and how to prepare your purchasing and accounts.",
+      "groups": [
+        {
+          "heading": "Sending side",
+          "blurb": "Your sales.",
+          "items": [
+            "Issue structured invoices to customers",
+            "Credit notes for returns",
+            "Customer legal details held correctly"
+          ]
+        },
+        {
+          "heading": "Receiving side",
+          "blurb": "Your purchases.",
+          "items": [
+            "Supplier invoices arrive as data, not paper or PDF",
+            "Each is matched to a purchase order and goods receipt",
+            "Posted to the supplier account and the ledger"
+          ]
+        },
+        {
+          "heading": "Ready now in XionERP",
+          "blurb": "Purchasing and accounts.",
+          "items": [
+            "Purchase orders, goods received and supplier bills on one ledger",
+            "Supplier balances and ageing",
+            "Bank reconciliation against payments",
+            "Petty cash receipts read by AI"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What receiving means",
+          "paragraphs": [
+            "When e-invoicing starts in a country, suppliers send invoices as structured files, often through a network or accredited provider. The buyer's job is to receive them, check them against what was ordered and delivered, and post them to accounts. Qatar has not published its model, so which route Qatari buyers will use is not known yet."
+          ]
+        },
+        {
+          "heading": "How to prepare your purchasing side",
+          "steps": [
+            [
+              "Keep supplier records complete",
+              "Legal name, CR number, address and bank details on every supplier."
+            ],
+            [
+              "Order through the system",
+              "Raise purchase orders and record goods received, so each supplier invoice has something to be matched against."
+            ],
+            [
+              "Post supplier bills against the order",
+              "Matching the bill to the order and the delivery is the check that stops duplicate or wrong payments."
+            ],
+            [
+              "Reconcile payments to the bank",
+              "Paid bills should clear against the bank statement, so nothing is left open by mistake."
+            ]
+          ]
+        },
+        {
+          "heading": "What XionERP does and does not do",
+          "paragraphs": [
+            "XionERP handles purchasing, supplier bills, payments and bank reconciliation on one ledger. It does not yet receive e-invoice files from a network, because no Qatari network or format exists to connect to. We will say plainly what changes when it is published."
+          ]
+        },
+        {
+          "heading": "Price",
+          "paragraphs": [
+            "Plans are priced in Qatari riyal by number of users, from QR 29 a month for 1 user, billed annually, and every plan includes every module."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What does receiving e-invoices mean?",
+          "a": "It means accepting invoices from suppliers as structured data and posting them to your accounts, instead of typing them in from paper or PDF."
+        },
+        {
+          "q": "Can XionERP receive e-invoices in Qatar?",
+          "a": "Not yet. Qatar's model and format are not published. XionERP records purchase orders, supplier bills and payments today."
+        },
+        {
+          "q": "Will I need a separate platform to receive e-invoices?",
+          "a": "That depends on the model Qatar chooses, which has not been announced."
+        },
+        {
+          "q": "How do I prepare my purchasing?",
+          "a": "Keep supplier records complete, order through the system and post bills against orders and deliveries."
+        },
+        {
+          "q": "How do I try XionERP in Qatar?",
+          "a": "Start a 30-day free trial with no credit card, or contact our team for a demo on your own data. Plans are priced by the number of users in QAR."
+        }
+      ],
+      "related": [
+        "e-invoicing-qatar",
+        "e-invoicing-software-qatar",
+        "erp-software-qatar",
+        "accounting-software-qatar",
+        "inventory-management-software-qatar",
+        "cloud-erp-qatar"
       ]
     }
   ]

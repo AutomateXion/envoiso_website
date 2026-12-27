@@ -386,6 +386,12 @@ services:
         source: /solutions/e-invoicing-qatar
         destination: /solutions/e-invoicing-qatar/index.html
       - type: rewrite
+        source: /solutions/e-invoicing-software-qatar
+        destination: /solutions/e-invoicing-software-qatar/index.html
+      - type: rewrite
+        source: /solutions/e-invoice-receiving-and-processing-qatar
+        destination: /solutions/e-invoice-receiving-and-processing-qatar/index.html
+      - type: rewrite
         source: /solutions/e-invoicing-sri-lanka
         destination: /solutions/e-invoicing-sri-lanka/index.html
       - type: rewrite
