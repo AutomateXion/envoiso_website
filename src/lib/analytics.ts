@@ -40,7 +40,7 @@ function getUtm() {
 // Loads the GA4 script tag once, only if a Measurement ID is configured.
 export function initGA() {
   if (!GA_ID || typeof window === 'undefined') return;
-  if (window.gtag) return; // already loaded
+  if (document.querySelector(`script[src*="gtag/js?id=${GA_ID}"]`)) return; // already loaded
 
   const script = document.createElement('script');
   script.async = true;
@@ -48,8 +48,11 @@ export function initGA() {
   document.head.appendChild(script);
 
   window.dataLayer = window.dataLayer || [];
-  window.gtag = function gtag() { window.dataLayer!.push(arguments); };
-  window.gtag('js', new Date());
+  // index.html already defines gtag for the Google Ads tag; keep that one.
+  if (!window.gtag) {
+    window.gtag = function gtag() { window.dataLayer!.push(arguments); };
+    window.gtag('js', new Date());
+  }
   window.gtag('config', GA_ID, { send_page_view: false }); // we send page_view manually on route change
 }
 
