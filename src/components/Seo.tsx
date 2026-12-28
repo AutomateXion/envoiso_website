@@ -2,10 +2,12 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import seo from '../data/seo.json';
 import sol from '../data/solutions.json';
+import vp from '../data/videoPages.json';
 
 type Entry = { title: string; description: string };
 const routes: Record<string, Entry> = { ...(seo.routes as Record<string, Entry>) };
 for (const s of sol.solutions) routes['/solutions/' + s.slug] = { title: s.title, description: s.description };
+for (const v of vp.videos) routes['/videos/' + v.slug] = { title: `${v.title} (video) | XionERP`, description: `${v.blurb} Watch the XionERP video.` };
 
 function setMeta(sel: string, attr: string, val: string, create: () => HTMLElement) {
   let el = document.head.querySelector(sel) as HTMLElement | null;

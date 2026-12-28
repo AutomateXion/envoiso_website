@@ -1,10 +1,13 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { CHANNEL_URL, type Video } from '../data/videos';
+import vp from '../data/videoPages.json';
 
 /* Click-to-play YouTube embed. Nothing from YouTube loads until the visitor
    presses play, so the page stays fast. Uses the privacy-enhanced domain. */
 function Player({ v }: { v: Video }) {
   const [on, setOn] = useState(false);
+  const page = vp.videos.find((x) => x.id === v.id);
   return (
     <figure className="vg-card">
       <div className="vg-frame">
@@ -17,7 +20,7 @@ function Player({ v }: { v: Video }) {
           </button>
         )}
       </div>
-      <figcaption><b>{v.title}</b><span>{v.blurb}</span></figcaption>
+      <figcaption><b>{v.title}</b><span>{v.blurb}</span>{page ? <Link className="vg-page" to={`/videos/${page.slug}`}>Read the summary</Link> : null}</figcaption>
     </figure>
   );
 }
@@ -38,7 +41,7 @@ export default function VideoGallery({ videos, eyebrow, heading, sub, id }: { vi
           {sub ? <p className="sec-sub">{sub}</p> : null}
         </div>
         <div className="vg-row" role="list">{videos.map((v) => <div role="listitem" key={v.id}><Player v={v} /></div>)}</div>
-        <p className="vg-more"><a href={CHANNEL_URL} target="_blank" rel="noopener noreferrer">Watch more and subscribe on YouTube</a></p>
+        <p className="vg-more"><Link to="/videos">All videos with summaries</Link> · <a href={CHANNEL_URL} target="_blank" rel="noopener noreferrer">Watch more and subscribe on YouTube</a></p>
       </div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
     </section>
