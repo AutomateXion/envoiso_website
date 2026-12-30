@@ -16,6 +16,13 @@ for (const s of sol.solutions) {
     solution: true,
   };
 }
+const vp = JSON.parse(readFileSync('src/data/videoPages.json', 'utf8'));
+for (const v of vp.videos) {
+  seo.routes['/videos/' + v.slug] = {
+    title: `${v.title} (video) | XionERP`, description: `${v.blurb} Watch the XionERP video.`, h1: v.title,
+    summary: v.paragraphs.join(' ') + ' In this video: ' + v.points.join('; ') + '.',
+  };
+}
 const dist = 'dist';
 const base = readFileSync(join(dist, 'index.html'), 'utf8');
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');

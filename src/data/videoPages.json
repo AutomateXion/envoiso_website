@@ -1,0 +1,305 @@
+{
+ "videos": [
+  {
+   "id": "_EcyhsgXdzg",
+   "slug": "print-packaging-erp-quote-to-carton",
+   "seconds": 155,
+   "title": "Print & packaging ERP: from the quote to the carton",
+   "blurb": "Print estimating, job planning and costing for printers and packers, shown on the real XionERP system.",
+   "paragraphs": [
+    "A print and packaging company run on XionERP, from the first price to the job on the truck. You set up your board, presses and finishes once, then price up to five quantities in one click with every working line shown.",
+    "The estimate turns into a quotation, and the quotation into a job: job recipe, plan and press schedule, then the shop floor with OEE, dies and plates, quality, delivery and the real cost of every job against what you quoted."
+   ],
+   "points": [
+    "Print setup: board, presses and finishes set up once",
+    "Price calculator: up to five quantities in one click, every working line shown",
+    "Estimate to quotation",
+    "Job recipe, orders, plan and press schedule",
+    "On the floor with OEE, plus dies, plates and maintenance",
+    "Quality, finished goods, delivery, invoice and job cost against the quote"
+   ],
+   "link": {
+    "href": "/manufacturing",
+    "label": "XionERP manufacturing"
+   }
+  },
+  {
+   "id": "jyzD5dKy63k",
+   "slug": "garment-factory-erp-style-to-shipment",
+   "seconds": 198,
+   "title": "Garment factory ERP: from the style to the shipment",
+   "blurb": "A garment factory run end to end: style board, cutting, sewing floor, quality, outside work and shipment.",
+   "paragraphs": [
+    "A garment factory run end to end on XionERP. Every style, every roll of fabric, every bundle and every operator sits in one system, from the Style Board and bills of materials to final QC, delivery and style reconciliation.",
+    "The video follows the work through the factory: measurements before and after washing, 4-point fabric inspection, cut orders and bundles, hourly production entered on a phone, lost hours, inline and endline quality, and work sent out for washing and printing."
+   ],
+   "points": [
+    "Style Board, bills of materials and operation bulletins",
+    "Measurements before and after washing, and 4-point fabric inspection",
+    "Cut orders and bundles, then the sewing floor with hourly production on a phone",
+    "Lost hours, inline and endline quality",
+    "Work sent out for washing and printing, and piece work",
+    "Final QC, delivery, style reconciliation, operator performance and the owner's Command Deck"
+   ],
+   "link": {
+    "href": "/solutions/fashion-erp-software",
+    "label": "Fashion and garment ERP"
+   }
+  },
+  {
+   "id": "AVy9jd_Wtdg",
+   "slug": "manufacturing-erp-recipe-to-report",
+   "seconds": 217,
+   "title": "Manufacturing ERP: run your whole factory from recipe to report",
+   "blurb": "How XionERP runs a factory from start to finish, for food, chemicals, plastics, furniture or parts.",
+   "paragraphs": [
+    "Whatever you make, food, chemicals, plastics, furniture or parts, this video shows how XionERP runs a factory from start to finish. Every step is shown in the real system.",
+    "It covers recipes and bills of materials with co-products, quality plans and Certificates of Analysis, catch weight, capacity, the sales forecast and the production plan, then buying, receiving, scheduling and the shop floor with OEE."
+   ],
+   "points": [
+    "Recipes and bills of materials with co-products",
+    "Quality plans and Certificates of Analysis, and catch weight",
+    "Capacity, the sales forecast and the production plan",
+    "Buying, receiving and scheduling",
+    "The shop floor with OEE, plant maintenance and outside work",
+    "Cost and yield, selling, one-click recall, and answers from your factory on WhatsApp"
+   ],
+   "link": {
+    "href": "/manufacturing",
+    "label": "XionERP manufacturing"
+   }
+  },
+  {
+   "id": "4AfromxJbtg",
+   "slug": "business-cycle-in-one-flow-erp",
+   "seconds": 202,
+   "title": "Your whole business cycle in one flow",
+   "blurb": "Buying, making, storing, delivering, selling, collecting and accounts, all connected in one XionERP system.",
+   "paragraphs": [
+    "One system for your whole business: buying, making, storing, delivering, selling, collecting, accounts, banking, people, assets, safety and your online store, all in XionERP.",
+    "Everything is connected to WhatsApp, social media and Claude AI, so a message from a customer and a line in the ledger are part of the same flow."
+   ],
+   "points": [
+    "Buying, making, storing and delivering",
+    "Selling and collecting",
+    "Accounts and banking",
+    "People, assets and safety",
+    "Your online store",
+    "WhatsApp, social media and Claude AI connected to the same record"
+   ],
+   "link": {
+    "href": "/solutions/cloud-erp-qatar",
+    "label": "Cloud ERP"
+   }
+  },
+  {
+   "id": "FI4s4qaGobQ",
+   "slug": "bank-reconciliation-software-erp",
+   "seconds": 100,
+   "title": "Bank reconciliation in XionERP",
+   "blurb": "Statements by email, direct bank feeds and smarter matching that confirms sure matches by itself.",
+   "paragraphs": [
+    "Month end often means hundreds of bank lines, downloaded, imported and ticked one by one against the books. Bank reconciliation in XionERP does that work for you.",
+    "Give each bank account its own email address and every statement the bank sends is imported and matched. Statement files can also be collected from the bank every morning, or pulled from the bank's API every hour. It is built for banks in Qatar, the UAE, Oman and Sri Lanka."
+   ],
+   "points": [
+    "Statements by email: each bank account has its own address",
+    "Direct bank feeds: MT940 and camt.053 files, or the bank's API",
+    "Smarter matching: one transfer paying three invoices matches all three receipts",
+    "Invoice numbers in the narration are read, and it learns which customer pays from which name",
+    "Confirmed by itself at the level you set, for example 95%, with bank fees posted",
+    "Whatever is left is drafted as an expense or a receipt for one-tap approval"
+   ],
+   "link": {
+    "href": "/solutions/accounting-software-qatar",
+    "label": "Accounting software"
+   }
+  },
+  {
+   "id": "VhifVEo7804",
+   "slug": "automatexion-xionerp-cloud-erp-introduction",
+   "seconds": 88,
+   "title": "AutomateXion and XionERP: cloud ERP for the GCC and South Asia",
+   "blurb": "A short introduction to AutomateXion and XionERP, cloud ERP for Qatar, the UAE, Oman and Sri Lanka.",
+   "paragraphs": [
+    "A short introduction to AutomateXion and XionERP: digital transformation and cloud ERP for businesses in Qatar, the UAE, Oman and Sri Lanka.",
+    "AutomateXion builds XionERP, and you can start with a 30-day free trial or ask the team for a demo."
+   ],
+   "points": [
+    "Who AutomateXion is",
+    "What XionERP is and who uses it",
+    "Where we work: Qatar, the UAE, Oman and Sri Lanka",
+    "How to start with a free trial"
+   ],
+   "link": {
+    "href": "/solutions/cloud-erp-qatar",
+    "label": "Cloud ERP"
+   }
+  },
+  {
+   "id": "bSnSdI67i4g",
+   "slug": "ceo-dashboard-mobile-erp",
+   "seconds": 153,
+   "title": "CEO dashboard on mobile: live business numbers anywhere",
+   "blurb": "See live business numbers on your phone, straight from XionERP.",
+   "paragraphs": [
+    "Running a growing business means you are never tied to one desk. From morning travel to client calls, your ERP puts live business numbers at your fingertips, on your phone.",
+    "The dashboard is built on the same records your team works in, so what you see on your phone matches the screens in the system."
+   ],
+   "points": [
+    "Live business numbers on a phone",
+    "The same data your team works in, not a separate report",
+    "Use it from anywhere, between travel and client calls"
+   ],
+   "link": {
+    "href": "/solutions/cloud-erp-qatar",
+    "label": "Cloud ERP"
+   }
+  },
+  {
+   "id": "DZDtFqTpas4",
+   "slug": "whatsapp-order-to-invoice-erp",
+   "seconds": 73,
+   "title": "WhatsApp order to invoice: the sales order journey",
+   "blurb": "Follow an order from a customer's WhatsApp message to a posted invoice in XionERP.",
+   "paragraphs": [
+    "Every order starts a journey. A customer's WhatsApp message becomes a quotation, then a sales order. The warehouse picks and packs, the delivery goes out, the invoice is raised and the payment is matched.",
+    "Your books post themselves along the way, so there is one record from the first message to the CEO dashboard."
+   ],
+   "points": [
+    "A WhatsApp message becomes a quotation, then a sales order",
+    "Pick, pack and delivery",
+    "Invoice raised and payment matched",
+    "Books posted automatically along the way"
+   ],
+   "link": {
+    "href": "/solutions/erp-software-qatar",
+    "label": "ERP software"
+   }
+  },
+  {
+   "id": "xSrpj3wqrmI",
+   "slug": "erp-trading-distribution-companies",
+   "seconds": 109,
+   "title": "ERP for trading and distribution companies",
+   "blurb": "Imports, warehouse, van sales and distributors with stock, sales and accounts in one cloud ERP.",
+   "paragraphs": [
+    "From port to shelf, one system. This video shows how XionERP runs a trading and distribution business, with stock, sales and accounts in the same cloud ERP.",
+    "It is built for trading companies in Qatar, the UAE, Oman and Sri Lanka, and you can start with a 30-day free trial and no credit card."
+   ],
+   "points": [
+    "Imports and purchasing",
+    "Warehouse and multi-location stock",
+    "Van sales and distributor orders",
+    "Accounts that post themselves"
+   ],
+   "link": {
+    "href": "/solutions/erp-for-trading-companies-qatar",
+    "label": "ERP for trading companies"
+   }
+  },
+  {
+   "id": "2HSc_4S1cWs",
+   "slug": "erp-hardware-building-material-shops",
+   "seconds": 104,
+   "title": "ERP for hardware and building material shops",
+   "blurb": "Photograph a bill on WhatsApp and XionERP's AI makes the delivery note for your warehouse.",
+   "paragraphs": [
+    "Hardware and building materials shops can keep writing their bill book. Take one photo of the bill and send it on WhatsApp, and XionERP's AI reads every line and makes the delivery note for your warehouse.",
+    "When the lorry leaves, press Delivered: stock goes down and the accounts are posted automatically. Goods arriving from a supplier work the same way: photograph their delivery note or invoice and it becomes a goods receipt."
+   ],
+   "points": [
+    "Photograph a bill and send it on WhatsApp",
+    "AI reads every line and makes the delivery note",
+    "Press Delivered: stock goes down and accounts post",
+    "Supplier delivery note or invoice becomes a goods receipt"
+   ],
+   "link": {
+    "href": "/solutions/erp-for-trading-companies-qatar",
+    "label": "ERP for trading companies"
+   }
+  },
+  {
+   "id": "nj4KQvsGuzU",
+   "slug": "pos-software-multi-branch-stock-accounting",
+   "seconds": 60,
+   "title": "POS software with multi-branch stock and accounting",
+   "blurb": "Counter checkout, online store, live multi-branch stock and automatic accounting in one system.",
+   "paragraphs": [
+    "Retail never stops, and neither should your visibility. XionERP Point of Sale connects counter checkouts, the Xion Webstore, live multi-branch stock, automatic accounting and your CEO dashboard in one system, with no double entry."
+   ],
+   "points": [
+    "Counter checkout",
+    "Xion Webstore online store from the same stock",
+    "Live multi-branch stock",
+    "Automatic accounting and the CEO dashboard"
+   ],
+   "link": {
+    "href": "/solutions/pos-software-qatar",
+    "label": "POS software"
+   }
+  },
+  {
+   "id": "JfGAM6YWpac",
+   "slug": "petty-cash-software-ai-receipt-scanning",
+   "seconds": 102,
+   "title": "Petty cash software with AI receipt scanning",
+   "blurb": "Snap a receipt and AI fills in the bill; pay the day's bills with one voucher.",
+   "paragraphs": [
+    "Tea, taxis, soap, couriers, small repairs: where did the petty cash go? XionERP Petty Cash answers that without a notebook.",
+    "Snap the receipt and AI fills in the bill, tick the day's bills and pay them all with one voucher, then count the cash and top up exactly what was spent."
+   ],
+   "points": [
+    "Snap the receipt and AI fills in the bill",
+    "Tick the day's bills and pay them with one voucher",
+    "Count the cash and top up exactly what was spent"
+   ],
+   "link": {
+    "href": "/solutions/accounting-software-qatar",
+    "label": "Accounting software"
+   }
+  },
+  {
+   "id": "hPXlFCPZWnw",
+   "slug": "garment-manufacturing-erp-planning-cutting-sewing-dhu",
+   "seconds": 112,
+   "title": "Garment manufacturing ERP: planning, cutting, sewing floor and DHU",
+   "blurb": "The full garment manufacturing process in XionERP, from the first sketch to the final carton.",
+   "paragraphs": [
+    "From the first sketch to the final carton, this video walks through the full garment manufacturing process in XionERP, using real screens.",
+    "Every stage is visible, measured and connected to stock and accounts, with no spreadsheets and no guesswork."
+   ],
+   "points": [
+    "Planning and pre-production: production plan, production orders, style board, fabrics, bills of materials and stock requests",
+    "Cutting and shop floor: cut orders, sewing floor, hourly production and line quality (DHU)",
+    "Outside work and finishing: subcontracting, piece work, AQL quality checks and wastage control",
+    "Reporting: planned vs actual, efficiency, quality pass rates, cost per unit and wastage trends"
+   ],
+   "link": {
+    "href": "/solutions/fashion-erp-software",
+    "label": "Fashion and garment ERP"
+   }
+  },
+  {
+   "id": "qI1ZgyJW_l4",
+   "slug": "manufacturing-erp-module-production-planning",
+   "seconds": 70,
+   "title": "Manufacturing ERP module: production planning and workflows",
+   "blurb": "An overview of the XionERP Manufacturing module: production planning, workflows and visibility.",
+   "paragraphs": [
+    "A short overview of the XionERP Manufacturing module and how it helps businesses streamline manufacturing operations, plan production and manage workflows.",
+    "Manufacturing is connected to the wider ERP system, so planning, stock and accounts share one record."
+   ],
+   "points": [
+    "Streamline manufacturing operations",
+    "Improve production planning and workflow management",
+    "Better visibility into production activities",
+    "Connect manufacturing with the wider ERP system"
+   ],
+   "link": {
+    "href": "/manufacturing",
+    "label": "XionERP manufacturing"
+   }
+  }
+ ]
+}

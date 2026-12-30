@@ -386,6 +386,51 @@ services:
         source: /solutions/e-invoicing-qatar
         destination: /solutions/e-invoicing-qatar/index.html
       - type: rewrite
+        source: /videos
+        destination: /videos/index.html
+      - type: rewrite
+        source: /videos/print-packaging-erp-quote-to-carton
+        destination: /videos/print-packaging-erp-quote-to-carton/index.html
+      - type: rewrite
+        source: /videos/garment-factory-erp-style-to-shipment
+        destination: /videos/garment-factory-erp-style-to-shipment/index.html
+      - type: rewrite
+        source: /videos/manufacturing-erp-recipe-to-report
+        destination: /videos/manufacturing-erp-recipe-to-report/index.html
+      - type: rewrite
+        source: /videos/business-cycle-in-one-flow-erp
+        destination: /videos/business-cycle-in-one-flow-erp/index.html
+      - type: rewrite
+        source: /videos/bank-reconciliation-software-erp
+        destination: /videos/bank-reconciliation-software-erp/index.html
+      - type: rewrite
+        source: /videos/automatexion-xionerp-cloud-erp-introduction
+        destination: /videos/automatexion-xionerp-cloud-erp-introduction/index.html
+      - type: rewrite
+        source: /videos/ceo-dashboard-mobile-erp
+        destination: /videos/ceo-dashboard-mobile-erp/index.html
+      - type: rewrite
+        source: /videos/whatsapp-order-to-invoice-erp
+        destination: /videos/whatsapp-order-to-invoice-erp/index.html
+      - type: rewrite
+        source: /videos/erp-trading-distribution-companies
+        destination: /videos/erp-trading-distribution-companies/index.html
+      - type: rewrite
+        source: /videos/erp-hardware-building-material-shops
+        destination: /videos/erp-hardware-building-material-shops/index.html
+      - type: rewrite
+        source: /videos/pos-software-multi-branch-stock-accounting
+        destination: /videos/pos-software-multi-branch-stock-accounting/index.html
+      - type: rewrite
+        source: /videos/petty-cash-software-ai-receipt-scanning
+        destination: /videos/petty-cash-software-ai-receipt-scanning/index.html
+      - type: rewrite
+        source: /videos/garment-manufacturing-erp-planning-cutting-sewing-dhu
+        destination: /videos/garment-manufacturing-erp-planning-cutting-sewing-dhu/index.html
+      - type: rewrite
+        source: /videos/manufacturing-erp-module-production-planning
+        destination: /videos/manufacturing-erp-module-production-planning/index.html
+      - type: rewrite
         source: /solutions/erp-implementation-saudi-arabia
         destination: /solutions/erp-implementation-saudi-arabia/index.html
       - type: rewrite
