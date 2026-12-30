@@ -354,7 +354,13 @@
         "field-sales-and-crm",
         "e-invoicing-software",
         "e-invoicing-uae",
-        "accounting-software-saudi-arabia"
+        "accounting-software-saudi-arabia",
+        "oman-e-invoicing-for-retail",
+        "oman-e-invoicing-for-manufacturing",
+        "oman-e-invoicing-for-logistics",
+        "oman-e-invoicing-software-vendors",
+        "oman-e-invoicing-onboarding-guide",
+        "oman-e-invoice-format-ubl-xml-pint-om"
       ],
       "sections": [
         {
@@ -1311,7 +1317,7 @@
         },
         {
           "q": "When does e-invoicing start in Oman?",
-          "a": "The rollout is in phases, starting with the largest taxpayers. Our compliance guide keeps the phases and dates up to date."
+          "a": "E-invoicing becomes mandatory on 1 April 2027 for VAT-registered businesses with annual supplies above OMR 5 million, and on 1 October 2027 for all other VAT-registered businesses, under OTA Decision No. 189/2026. About 100 large taxpayers began a voluntary pilot in August 2026. Our compliance guide keeps the dates up to date; confirm with the Oman Tax Authority."
         },
         {
           "q": "Which format does XionERP use?",
@@ -1342,7 +1348,13 @@
         "vat-software-oman",
         "e-invoicing-uae",
         "e-invoicing-qatar",
-        "e-invoicing-sri-lanka"
+        "e-invoicing-sri-lanka",
+        "oman-e-invoicing-for-retail",
+        "oman-e-invoicing-for-manufacturing",
+        "oman-e-invoicing-for-logistics",
+        "oman-e-invoicing-software-vendors",
+        "oman-e-invoicing-onboarding-guide",
+        "oman-e-invoice-format-ubl-xml-pint-om"
       ],
       "sections": [
         {
@@ -4995,7 +5007,13 @@
         "e-invoicing-software",
         "accounting-and-e-invoicing",
         "accounting-software-oman",
-        "vat-return-oman"
+        "vat-return-oman",
+        "oman-e-invoicing-for-retail",
+        "oman-e-invoicing-for-manufacturing",
+        "oman-e-invoicing-for-logistics",
+        "oman-e-invoicing-software-vendors",
+        "oman-e-invoicing-onboarding-guide",
+        "oman-e-invoice-format-ubl-xml-pint-om"
       ],
       "sections": [
         {
@@ -7708,7 +7726,13 @@
         "e-invoicing-software",
         "cloud-erp-solutions",
         "cloud-erp-system",
-        "inventory-and-warehouse-management"
+        "inventory-and-warehouse-management",
+        "oman-e-invoicing-for-retail",
+        "oman-e-invoicing-for-manufacturing",
+        "oman-e-invoicing-for-logistics",
+        "oman-e-invoicing-software-vendors",
+        "oman-e-invoicing-onboarding-guide",
+        "oman-e-invoice-format-ubl-xml-pint-om"
       ]
     },
     {
@@ -14732,6 +14756,715 @@
             "Plans are priced by number of users and every plan includes every module. Billed annually, in US dollars: $7.49 a month for 1 user, $22.47 for 3 users, $37.45 for 5 users, $74.90 for 10 users and $112.35 for 15 users. Monthly billing prices are on the Pricing page. Start a 30-day free trial with no credit card and every module open."
           ]
         }
+      ]
+    },
+    {
+      "slug": "oman-e-invoicing-for-retail",
+      "kind": "country",
+      "title": "Oman E-Invoicing for Retail: What Shops Must Do | XionERP",
+      "description": "Oman e-invoicing for retail: dates, which sales are covered, and how to get shop invoicing and stock ready. XionERP makes UBL 2.1 e-invoice files. 30-day free trial.",
+      "eyebrow": "E-invoicing for retail in Oman",
+      "h1": "Oman e-invoicing for retail: what shops need to prepare",
+      "intro": "Oman's e-invoicing mandate, set by Oman Tax Authority Decision No. 189/2026 as reported by tax advisers, starts on 1 April 2027 for VAT-registered businesses with annual supplies above OMR 5 million and on 1 October 2027 for all other VAT-registered businesses. About 100 large taxpayers began a voluntary pilot in August 2026. This page explains what that means for a retailer and what to do now.",
+      "groups": [
+        {
+          "heading": "Before your date",
+          "blurb": "Get the basics right.",
+          "items": [
+            "VAT registration number on your company record",
+            "Item names, prices and VAT rates clean",
+            "One invoice number sequence per branch",
+            "Customer details captured when a business buys"
+          ]
+        },
+        {
+          "heading": "In XionERP today",
+          "blurb": "Built in.",
+          "items": [
+            "Sales invoices and credit notes with VAT on each line",
+            "UBL 2.1 e-invoice file from the sales invoice",
+            "Invoice QR code on the PDF",
+            "OMR to three decimals, multi-branch stock"
+          ]
+        },
+        {
+          "heading": "Ask us first",
+          "blurb": "Be clear on the gaps.",
+          "items": [
+            "Counter (POS) sales: tell us how you sell so we can confirm coverage",
+            "Sending to your service provider is not built yet",
+            "Phone orders and WhatsApp sales to business customers"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why retail is different",
+          "paragraphs": [
+            "Oman's e-invoicing mandate, set by Oman Tax Authority Decision No. 189/2026 as reported by tax advisers, starts on 1 April 2027 for VAT-registered businesses with annual supplies above OMR 5 million and on 1 October 2027 for all other VAT-registered businesses. About 100 large taxpayers began a voluntary pilot in August 2026. A retailer has many small sales, returns and promotions, and some customers are businesses that need a proper tax invoice. The OTA's guidance reportedly covers both business-to-business and business-to-consumer sales, including simplified retail invoices, so a shop should plan for every sales channel, not only the office invoices."
+          ]
+        },
+        {
+          "heading": "How a retailer should prepare",
+          "steps": [
+            [
+              "Find your date",
+              "Check your annual supplies. Above OMR 5 million the date is 1 April 2027; otherwise 1 October 2027."
+            ],
+            [
+              "Clean your data",
+              "Make sure items, prices, VAT rates and your VAT registration number are right in one system."
+            ],
+            [
+              "List your sales channels",
+              "Counter, delivery, online store and trade customers may each need a different route."
+            ],
+            [
+              "Choose a service provider",
+              "Your e-invoices will go through an Accredited Service Provider licensed by the OTA."
+            ],
+            [
+              "Test before your date",
+              "Raise sample invoices and credit notes and check the e-invoice files."
+            ]
+          ]
+        },
+        {
+          "heading": "What XionERP offers a retailer",
+          "paragraphs": [
+            "XionERP makes the e-invoice file, UBL 2.1 aligned with Peppol BIS 3.0 and the Omani PINT-OM specification, from the sales invoice you already raise. Sending the file to your Accredited Service Provider is not built yet, so you submit through your provider's own channel. It also gives you multi-branch stock, POS and accounts on the same ledger, so the invoice, the stock movement and the VAT return agree."
+          ]
+        },
+        {
+          "heading": "Check the rules",
+          "paragraphs": [
+            "Dates and rules come from the Oman Tax Authority and tax advisers' reports and can change, so confirm with the OTA and your adviser."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When must Oman retailers issue e-invoices?",
+          "a": "From 1 April 2027 if annual supplies are above OMR 5 million, and from 1 October 2027 for all other VAT-registered businesses."
+        },
+        {
+          "q": "Do shops need e-invoices for sales to consumers?",
+          "a": "Reported guidance says business-to-consumer and simplified retail invoices are covered. Confirm the detail with the OTA and your adviser."
+        },
+        {
+          "q": "Does XionERP make e-invoices for counter sales?",
+          "a": "XionERP makes e-invoice files from sales invoices. Tell us how you sell at the counter and we will confirm what is covered before your date."
+        },
+        {
+          "q": "Can XionERP send e-invoices to the Oman Tax Authority?",
+          "a": "Not yet. XionERP makes the file and you submit through your Accredited Service Provider's own channel."
+        },
+        {
+          "q": "Is a PDF still a valid invoice?",
+          "a": "From your go-live date a PDF or paper invoice alone is reported to no longer be a valid tax invoice; a structured e-invoice is required."
+        },
+        {
+          "q": "How do I try XionERP in Oman?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own data. Plans are priced by the number of users and include every module."
+        }
+      ],
+      "related": [
+        "e-invoicing-software",
+        "accounting-and-e-invoicing",
+        "vat-software-oman",
+        "erp-software-oman",
+        "cloud-erp-oman",
+        "accounting-software-oman"
+      ]
+    },
+    {
+      "slug": "oman-e-invoicing-for-manufacturing",
+      "kind": "country",
+      "title": "Oman E-Invoicing for Manufacturers: Prepare Now | XionERP",
+      "description": "Oman e-invoicing for manufacturers: dates, what changes for invoicing, credit notes and customers, and how to prepare. XionERP ERP with UBL 2.1 e-invoice files.",
+      "eyebrow": "E-invoicing for manufacturers in Oman",
+      "h1": "Oman e-invoicing for manufacturers: what changes and how to prepare",
+      "intro": "Oman's e-invoicing mandate, set by Oman Tax Authority Decision No. 189/2026 as reported by tax advisers, starts on 1 April 2027 for VAT-registered businesses with annual supplies above OMR 5 million and on 1 October 2027 for all other VAT-registered businesses. About 100 large taxpayers began a voluntary pilot in August 2026. Manufacturers sell on contracts, in several currencies and with delivery in stages, so the invoicing needs checking early.",
+      "groups": [
+        {
+          "heading": "Invoices that change",
+          "blurb": "What to review.",
+          "items": [
+            "Stage and advance invoices",
+            "Credit notes for returns and rejected batches",
+            "Export and zero-rated supplies",
+            "Customer VAT numbers and addresses"
+          ]
+        },
+        {
+          "heading": "In XionERP today",
+          "blurb": "Built in.",
+          "items": [
+            "Sales invoices from delivery and production orders",
+            "UBL 2.1 e-invoice file from each invoice",
+            "Multi-currency with OMR to three decimals",
+            "Same ledger as production, stock and costing"
+          ]
+        },
+        {
+          "heading": "Gap to know",
+          "blurb": "Plain status.",
+          "items": [
+            "Sending to your service provider is not built yet",
+            "Provider choice is yours",
+            "Confirm advance and stage invoices with us"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why manufacturers should start early",
+          "paragraphs": [
+            "Oman's e-invoicing mandate, set by Oman Tax Authority Decision No. 189/2026 as reported by tax advisers, starts on 1 April 2027 for VAT-registered businesses with annual supplies above OMR 5 million and on 1 October 2027 for all other VAT-registered businesses. About 100 large taxpayers began a voluntary pilot in August 2026. Manufacturers usually fall into the first group when supplies are large, and their invoices often follow a delivery schedule, a customer contract or a stage payment. Each of these needs the right fields in the invoice data."
+          ]
+        },
+        {
+          "heading": "A preparation plan for a manufacturer",
+          "steps": [
+            [
+              "Map your invoice types",
+              "List product sales, advances, stage invoices, credit notes, exports and scrap sales."
+            ],
+            [
+              "Fix master data",
+              "Customer legal names, VAT numbers, addresses and item codes must be complete."
+            ],
+            [
+              "Connect production to sales",
+              "Invoices should come from delivered orders so quantities and prices are not typed twice."
+            ],
+            [
+              "Pick a service provider",
+              "Ask each provider which ERP files they accept and how errors come back."
+            ],
+            [
+              "Run a pilot month",
+              "Produce e-invoice files for real orders and check each before your date."
+            ]
+          ]
+        },
+        {
+          "heading": "What XionERP offers a manufacturer",
+          "paragraphs": [
+            "XionERP makes the e-invoice file, UBL 2.1 aligned with Peppol BIS 3.0 and the Omani PINT-OM specification, from the sales invoice you already raise. Sending the file to your Accredited Service Provider is not built yet, so you submit through your provider's own channel. The same system plans production, tracks batches and costs each job, so an invoice always traces back to what was made."
+          ]
+        },
+        {
+          "heading": "Check the rules",
+          "paragraphs": [
+            "Dates and rules come from the Oman Tax Authority and tax advisers' reports and can change, so confirm with the OTA and your adviser."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When does e-invoicing start for Oman manufacturers?",
+          "a": "1 April 2027 above OMR 5 million of annual supplies, and 1 October 2027 for all others."
+        },
+        {
+          "q": "Are advance and stage invoices covered?",
+          "a": "Advance payments are reported to be covered. Confirm how your contracts are invoiced with your adviser and with us."
+        },
+        {
+          "q": "Can XionERP make e-invoices from production orders?",
+          "a": "E-invoice files come from sales invoices. In XionERP those invoices are raised from your delivered sales orders."
+        },
+        {
+          "q": "Does XionERP connect to the national platform?",
+          "a": "Not yet. You submit the file through your Accredited Service Provider."
+        },
+        {
+          "q": "What about exports?",
+          "a": "Zero-rated and export supplies are handled in the invoice data. Check the treatment with your adviser."
+        },
+        {
+          "q": "How do I try XionERP in Oman?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own data. Plans are priced by the number of users and include every module."
+        }
+      ],
+      "related": [
+        "e-invoicing-software",
+        "accounting-and-e-invoicing",
+        "vat-software-oman",
+        "erp-software-oman",
+        "cloud-erp-oman",
+        "accounting-software-oman"
+      ]
+    },
+    {
+      "slug": "oman-e-invoicing-for-logistics",
+      "kind": "country",
+      "title": "Oman E-Invoicing for Logistics Companies | XionERP",
+      "description": "Oman e-invoicing for logistics and transport companies: dates, per-job invoicing, credit notes and how to prepare. XionERP produces UBL 2.1 e-invoice files.",
+      "eyebrow": "E-invoicing for logistics in Oman",
+      "h1": "Oman e-invoicing for logistics and transport companies",
+      "intro": "Oman's e-invoicing mandate, set by Oman Tax Authority Decision No. 189/2026 as reported by tax advisers, starts on 1 April 2027 for VAT-registered businesses with annual supplies above OMR 5 million and on 1 October 2027 for all other VAT-registered businesses. About 100 large taxpayers began a voluntary pilot in August 2026. Logistics companies invoice per job, per trip or per month, often with many small lines, so clean invoice data matters.",
+      "groups": [
+        {
+          "heading": "Logistics invoices",
+          "blurb": "What to review.",
+          "items": [
+            "Per-job and monthly invoices",
+            "Many lines per invoice",
+            "Credit notes and disputed charges",
+            "Customer VAT numbers"
+          ]
+        },
+        {
+          "heading": "In XionERP today",
+          "blurb": "Built in.",
+          "items": [
+            "Sales invoices with VAT on every line",
+            "UBL 2.1 e-invoice file from each invoice",
+            "Status of each e-invoice",
+            "Same ledger as accounts and banking"
+          ]
+        },
+        {
+          "heading": "Gap to know",
+          "blurb": "Plain status.",
+          "items": [
+            "Sending to your service provider is not built yet",
+            "Ask us about job-based billing in your case"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What changes for logistics",
+          "paragraphs": [
+            "Oman's e-invoicing mandate, set by Oman Tax Authority Decision No. 189/2026 as reported by tax advisers, starts on 1 April 2027 for VAT-registered businesses with annual supplies above OMR 5 million and on 1 October 2027 for all other VAT-registered businesses. About 100 large taxpayers began a voluntary pilot in August 2026. For a logistics company the biggest change is volume: hundreds of invoices a month, each with a number of lines, each needing correct customer data."
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "steps": [
+            [
+              "Standardise customer records",
+              "One legal name, address and VAT number per customer."
+            ],
+            [
+              "Standardise charge items",
+              "Use fixed items for freight, handling and storage so lines are clean."
+            ],
+            [
+              "Control credit notes",
+              "Link each credit note to the invoice it corrects."
+            ],
+            [
+              "Choose a service provider",
+              "Check how they handle high invoice volumes."
+            ],
+            [
+              "Test a batch",
+              "Produce e-invoice files for a month of real jobs and check the errors."
+            ]
+          ]
+        },
+        {
+          "heading": "What XionERP offers",
+          "paragraphs": [
+            "XionERP makes the e-invoice file, UBL 2.1 aligned with Peppol BIS 3.0 and the Omani PINT-OM specification, from the sales invoice you already raise. Sending the file to your Accredited Service Provider is not built yet, so you submit through your provider's own channel."
+          ]
+        },
+        {
+          "heading": "Check the rules",
+          "paragraphs": [
+            "Dates and rules come from the Oman Tax Authority and tax advisers' reports and can change, so confirm with the OTA and your adviser."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When does e-invoicing start for logistics companies in Oman?",
+          "a": "1 April 2027 above OMR 5 million of annual supplies, and 1 October 2027 for all others."
+        },
+        {
+          "q": "Do I need a separate e-invoicing tool?",
+          "a": "No. XionERP makes the file from the sales invoice. You still need an Accredited Service Provider to send it."
+        },
+        {
+          "q": "How are credit notes handled?",
+          "a": "Credit notes are produced as e-invoice files linked to the original invoice."
+        },
+        {
+          "q": "Can XionERP send e-invoices itself?",
+          "a": "Not yet. You submit through your service provider's channel."
+        },
+        {
+          "q": "How do I try XionERP in Oman?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own data. Plans are priced by the number of users and include every module."
+        }
+      ],
+      "related": [
+        "e-invoicing-software",
+        "accounting-and-e-invoicing",
+        "vat-software-oman",
+        "erp-software-oman",
+        "cloud-erp-oman",
+        "accounting-software-oman"
+      ]
+    },
+    {
+      "slug": "oman-e-invoicing-software-vendors",
+      "kind": "country",
+      "title": "Oman E-Invoicing Software Vendors: How to Choose | XionERP",
+      "description": "How to choose an e-invoicing software vendor in Oman: Accredited Service Providers versus ERP software, questions to ask, and what XionERP does today.",
+      "eyebrow": "Choosing an e-invoicing vendor in Oman",
+      "h1": "Oman e-invoicing software vendors: how to choose",
+      "intro": "Two kinds of supplier matter in Oman: your ERP or invoicing software, which makes the e-invoice, and an Accredited Service Provider, which sends it. Oman's e-invoicing mandate, set by Oman Tax Authority Decision No. 189/2026 as reported by tax advisers, starts on 1 April 2027 for VAT-registered businesses with annual supplies above OMR 5 million and on 1 October 2027 for all other VAT-registered businesses. About 100 large taxpayers began a voluntary pilot in August 2026.",
+      "groups": [
+        {
+          "heading": "Questions for any vendor",
+          "blurb": "Be specific.",
+          "items": [
+            "Which Omani format do you produce: UBL 2.1 with PINT-OM?",
+            "Are you an Accredited Service Provider, or do you work with one?",
+            "How do rejections come back and who fixes them?",
+            "What does it cost per invoice and per user?"
+          ]
+        },
+        {
+          "heading": "ERP or invoicing software",
+          "blurb": "Makes the file.",
+          "items": [
+            "Produces the structured invoice from your sale",
+            "Keeps the data in one ledger",
+            "Stores a copy and its status"
+          ]
+        },
+        {
+          "heading": "Accredited Service Provider",
+          "blurb": "Sends the file.",
+          "items": [
+            "Licensed by the Oman Tax Authority",
+            "Transmits through the national network",
+            "Takes the validation response back"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Two roles, often confused",
+          "paragraphs": [
+            "In Oman's Peppol-based five-corner model the supplier's system makes the invoice, the supplier's Accredited Service Provider transmits it, the buyer's provider receives it and the buyer's system reads it, with tax data reported to the Oman Tax Authority. The OTA licenses the service providers and publishes a list, so you can check any provider against it."
+          ]
+        },
+        {
+          "heading": "How to choose",
+          "steps": [
+            [
+              "Check the list",
+              "Confirm any provider is on the OTA's list of Accredited Service Providers."
+            ],
+            [
+              "Check the format",
+              "Ask for a sample UBL 2.1 file with PINT-OM fields from the vendor's own system."
+            ],
+            [
+              "Check the integration",
+              "Ask how your ERP will hand files to the provider, and who is responsible when a file is rejected."
+            ],
+            [
+              "Check the cost",
+              "Compare per-invoice, per-user and set-up charges over a year."
+            ],
+            [
+              "Test with real invoices",
+              "Run credit notes, foreign currency and large invoices before you commit."
+            ]
+          ]
+        },
+        {
+          "heading": "Where XionERP fits",
+          "paragraphs": [
+            "XionERP is the ERP side. XionERP makes the e-invoice file, UBL 2.1 aligned with Peppol BIS 3.0 and the Omani PINT-OM specification, from the sales invoice you already raise. Sending the file to your Accredited Service Provider is not built yet, so you submit through your provider's own channel. We do not claim to be an Accredited Service Provider."
+          ]
+        },
+        {
+          "heading": "Check the rules",
+          "paragraphs": [
+            "Dates and rules come from the Oman Tax Authority and tax advisers' reports and can change, so confirm with the OTA and your adviser."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is an Accredited Service Provider in Oman?",
+          "a": "A company licensed by the Oman Tax Authority to transmit e-invoices through the national network. The OTA publishes the list."
+        },
+        {
+          "q": "Is XionERP an Accredited Service Provider?",
+          "a": "No. XionERP is ERP software that makes the e-invoice file. You send it through an Accredited Service Provider."
+        },
+        {
+          "q": "Which format must the vendor produce?",
+          "a": "UBL 2.1 XML following the Omani PINT-OM specification."
+        },
+        {
+          "q": "Do I need both ERP software and a service provider?",
+          "a": "In the five-corner model, yes: one system makes the invoice and an accredited provider transmits it."
+        },
+        {
+          "q": "Can I change provider later?",
+          "a": "Usually yes, if your ERP keeps the invoices in a standard format. Ask each provider how a switch works."
+        },
+        {
+          "q": "How do I try XionERP in Oman?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own data. Plans are priced by the number of users and include every module."
+        }
+      ],
+      "related": [
+        "e-invoicing-software",
+        "accounting-and-e-invoicing",
+        "vat-software-oman",
+        "erp-software-oman",
+        "cloud-erp-oman",
+        "accounting-software-oman"
+      ]
+    },
+    {
+      "slug": "oman-e-invoicing-onboarding-guide",
+      "kind": "country",
+      "title": "Oman E-Invoicing Onboarding Guide: 8 Steps | XionERP",
+      "description": "An 8-step onboarding guide for Oman e-invoicing: find your date, clean data, choose a provider, test and go live. XionERP makes UBL 2.1 e-invoice files.",
+      "eyebrow": "Oman e-invoicing onboarding",
+      "h1": "Oman e-invoicing onboarding guide: 8 steps to be ready",
+      "intro": "Oman's e-invoicing mandate, set by Oman Tax Authority Decision No. 189/2026 as reported by tax advisers, starts on 1 April 2027 for VAT-registered businesses with annual supplies above OMR 5 million and on 1 October 2027 for all other VAT-registered businesses. About 100 large taxpayers began a voluntary pilot in August 2026. This guide puts the preparation into eight steps in a sensible order.",
+      "groups": [
+        {
+          "heading": "First",
+          "blurb": "Know where you stand.",
+          "items": [
+            "Your annual supplies and your date",
+            "Your VAT registration details",
+            "Who owns the project"
+          ]
+        },
+        {
+          "heading": "Then",
+          "blurb": "Get the data and tools right.",
+          "items": [
+            "Clean customers, items and VAT rates",
+            "An ERP that makes structured invoices",
+            "An Accredited Service Provider"
+          ]
+        },
+        {
+          "heading": "Finally",
+          "blurb": "Test and go live.",
+          "items": [
+            "Test invoices and credit notes",
+            "Train the team",
+            "Archive and monitor"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Eight steps",
+          "steps": [
+            [
+              "1. Find your date",
+              "Above OMR 5 million of annual supplies: 1 April 2027. Otherwise: 1 October 2027."
+            ],
+            [
+              "2. Name an owner",
+              "Pick one person in finance and one in IT for the project."
+            ],
+            [
+              "3. Clean the data",
+              "Customer legal names, VAT numbers, addresses, item codes and VAT rates."
+            ],
+            [
+              "4. Check your ERP",
+              "It must produce UBL 2.1 e-invoices with PINT-OM fields and credit notes."
+            ],
+            [
+              "5. Choose a service provider",
+              "Pick an Accredited Service Provider from the OTA's list."
+            ],
+            [
+              "6. Test",
+              "Send sample invoices and credit notes and handle rejections."
+            ],
+            [
+              "7. Train the team",
+              "Show staff what changes when an invoice is rejected or corrected."
+            ],
+            [
+              "8. Go live and monitor",
+              "Watch the status of every e-invoice and keep the records."
+            ]
+          ]
+        },
+        {
+          "heading": "How XionERP helps",
+          "paragraphs": [
+            "XionERP makes the e-invoice file, UBL 2.1 aligned with Peppol BIS 3.0 and the Omani PINT-OM specification, from the sales invoice you already raise. Sending the file to your Accredited Service Provider is not built yet, so you submit through your provider's own channel. The e-invoice stays linked to the invoice, with its status, so finance can see which are pending."
+          ]
+        },
+        {
+          "heading": "Check the rules",
+          "paragraphs": [
+            "Dates and rules come from the Oman Tax Authority and tax advisers' reports and can change, so confirm with the OTA and your adviser."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where do I start with Oman e-invoicing?",
+          "a": "Find your date from your annual supplies, then clean your customer and item data. That is needed whatever software you choose."
+        },
+        {
+          "q": "How long does onboarding take?",
+          "a": "It depends on your data and provider. Start well before your date so there is time to test."
+        },
+        {
+          "q": "Do I need to change my ERP?",
+          "a": "Only if it cannot produce UBL 2.1 e-invoices with PINT-OM fields."
+        },
+        {
+          "q": "Does XionERP help with onboarding?",
+          "a": "Yes. We can show your invoices as e-invoice files in a trial and tell you plainly what is not built yet."
+        },
+        {
+          "q": "What happens if I miss my date?",
+          "a": "No e-invoicing specific penalty has been published. Deliberately not issuing a required tax invoice is already penalised under the VAT Law. Confirm with your adviser."
+        },
+        {
+          "q": "How do I try XionERP in Oman?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own data. Plans are priced by the number of users and include every module."
+        }
+      ],
+      "related": [
+        "e-invoicing-software",
+        "accounting-and-e-invoicing",
+        "vat-software-oman",
+        "erp-software-oman",
+        "cloud-erp-oman",
+        "accounting-software-oman"
+      ]
+    },
+    {
+      "slug": "oman-e-invoice-format-ubl-xml-pint-om",
+      "kind": "country",
+      "title": "Oman E-Invoice Format: UBL 2.1 XML and PINT-OM | XionERP",
+      "description": "The Oman e-invoice format explained: structured UBL 2.1 XML, Peppol BIS 3.0 and the PINT-OM specification, and what it means for your invoicing software.",
+      "eyebrow": "Oman e-invoice format",
+      "h1": "Oman e-invoice format: UBL 2.1 XML and PINT-OM explained",
+      "intro": "A structured e-invoice in Oman is a data file, not a PDF. It is written in UBL 2.1 XML following the Omani PINT-OM specification, which is the Omani version of the Peppol invoice format. Oman's e-invoicing mandate, set by Oman Tax Authority Decision No. 189/2026 as reported by tax advisers, starts on 1 April 2027 for VAT-registered businesses with annual supplies above OMR 5 million and on 1 October 2027 for all other VAT-registered businesses. About 100 large taxpayers began a voluntary pilot in August 2026.",
+      "groups": [
+        {
+          "heading": "What is in the file",
+          "blurb": "Data, not a picture.",
+          "items": [
+            "Seller and buyer names, addresses and VAT numbers",
+            "Invoice number, date and currency",
+            "Each line with quantity, price and VAT",
+            "Totals and tax breakdown"
+          ]
+        },
+        {
+          "heading": "Standards",
+          "blurb": "Names to know.",
+          "items": [
+            "UBL 2.1: the XML invoice standard",
+            "Peppol BIS 3.0: the international profile",
+            "PINT-OM: the Omani specification",
+            "OTA data dictionary: the field list"
+          ]
+        },
+        {
+          "heading": "In XionERP today",
+          "blurb": "Built in.",
+          "items": [
+            "UBL 2.1 file from each sales invoice",
+            "Alignment with Peppol BIS 3.0 and PINT-OM",
+            "Credit notes as e-invoices",
+            "Validation of buyer and seller VAT numbers"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "XML or JSON?",
+          "paragraphs": [
+            "Oman's specification uses UBL 2.1 in XML. People also search for JSON structured invoices, but the format the OTA's Peppol-based system expects is the XML one. A PDF with the XML embedded is reported to be allowed as well. A plain PDF alone is not a structured e-invoice."
+          ]
+        },
+        {
+          "heading": "How the file is produced",
+          "steps": [
+            [
+              "Your company details",
+              "Seller name, address and tax registration number come from the company record."
+            ],
+            [
+              "Your customer's details",
+              "Buyer name, address and VAT number come from the customer record."
+            ],
+            [
+              "The invoice lines",
+              "Quantities, prices, discounts and VAT come from the sales invoice."
+            ],
+            [
+              "The file",
+              "XionERP writes the UBL 2.1 XML, shows its status and lets you download it."
+            ]
+          ]
+        },
+        {
+          "heading": "What XionERP does and does not do",
+          "paragraphs": [
+            "XionERP makes the e-invoice file, UBL 2.1 aligned with Peppol BIS 3.0 and the Omani PINT-OM specification, from the sales invoice you already raise. Sending the file to your Accredited Service Provider is not built yet, so you submit through your provider's own channel."
+          ]
+        },
+        {
+          "heading": "Check the rules",
+          "paragraphs": [
+            "Dates and rules come from the Oman Tax Authority and tax advisers' reports and can change, so confirm with the OTA and your adviser."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What format is the Oman e-invoice?",
+          "a": "UBL 2.1 XML following the Omani PINT-OM specification, within the Peppol framework."
+        },
+        {
+          "q": "What is PINT-OM?",
+          "a": "The Omani specification of the Peppol invoice format, published by the Oman Tax Authority."
+        },
+        {
+          "q": "Is JSON accepted?",
+          "a": "The published specification is UBL 2.1 XML. Check the OTA's current documents before building anything in JSON."
+        },
+        {
+          "q": "Can I send a PDF invoice?",
+          "a": "From your go-live date a PDF alone is reported to no longer be a valid tax invoice."
+        },
+        {
+          "q": "Does XionERP make UBL 2.1 files?",
+          "a": "Yes, from each sales invoice. Sending them to your service provider is not built yet."
+        },
+        {
+          "q": "How do I try XionERP in Oman?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own data. Plans are priced by the number of users and include every module."
+        }
+      ],
+      "related": [
+        "e-invoicing-software",
+        "accounting-and-e-invoicing",
+        "vat-software-oman",
+        "erp-software-oman",
+        "cloud-erp-oman",
+        "accounting-software-oman"
       ]
     }
   ]

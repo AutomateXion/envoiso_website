@@ -430,6 +430,23 @@ services:
       - type: rewrite
         source: /videos/manufacturing-erp-module-production-planning
         destination: /videos/manufacturing-erp-module-production-planning/index.html
+        source: /solutions/oman-e-invoicing-for-retail
+        destination: /solutions/oman-e-invoicing-for-retail/index.html
+      - type: rewrite
+        source: /solutions/oman-e-invoicing-for-manufacturing
+        destination: /solutions/oman-e-invoicing-for-manufacturing/index.html
+      - type: rewrite
+        source: /solutions/oman-e-invoicing-for-logistics
+        destination: /solutions/oman-e-invoicing-for-logistics/index.html
+      - type: rewrite
+        source: /solutions/oman-e-invoicing-software-vendors
+        destination: /solutions/oman-e-invoicing-software-vendors/index.html
+      - type: rewrite
+        source: /solutions/oman-e-invoicing-onboarding-guide
+        destination: /solutions/oman-e-invoicing-onboarding-guide/index.html
+      - type: rewrite
+        source: /solutions/oman-e-invoice-format-ubl-xml-pint-om
+        destination: /solutions/oman-e-invoice-format-ubl-xml-pint-om/index.html
       - type: rewrite
         source: /solutions/erp-implementation-saudi-arabia
         destination: /solutions/erp-implementation-saudi-arabia/index.html
