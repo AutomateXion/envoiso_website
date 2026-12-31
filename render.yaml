@@ -335,6 +335,33 @@ services:
         source: /solutions/fashion-erp-software
         destination: /solutions/fashion-erp-software/index.html
       - type: rewrite
+        source: /solutions/fashion-retail-software
+        destination: /solutions/fashion-retail-software/index.html
+      - type: rewrite
+        source: /solutions/apparel-erp-software
+        destination: /solutions/apparel-erp-software/index.html
+      - type: rewrite
+        source: /solutions/fashion-inventory-management-software
+        destination: /solutions/fashion-inventory-management-software/index.html
+      - type: rewrite
+        source: /solutions/erp-for-fashion-brands
+        destination: /solutions/erp-for-fashion-brands/index.html
+      - type: rewrite
+        source: /solutions/fashion-erp-uae
+        destination: /solutions/fashion-erp-uae/index.html
+      - type: rewrite
+        source: /solutions/fashion-erp-qatar
+        destination: /solutions/fashion-erp-qatar/index.html
+      - type: rewrite
+        source: /solutions/fashion-erp-saudi-arabia
+        destination: /solutions/fashion-erp-saudi-arabia/index.html
+      - type: rewrite
+        source: /solutions/fashion-erp-oman
+        destination: /solutions/fashion-erp-oman/index.html
+      - type: rewrite
+        source: /solutions/fashion-erp-sri-lanka
+        destination: /solutions/fashion-erp-sri-lanka/index.html
+      - type: rewrite
         source: /solutions/erp-for-retail-and-fashion
         destination: /solutions/erp-for-retail-and-fashion/index.html
       - type: rewrite
