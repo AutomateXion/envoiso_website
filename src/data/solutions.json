@@ -11559,6 +11559,42 @@
           ]
         },
         {
+          "heading": "Fashion ERP versus a generic ERP",
+          "paragraphs": [
+            "A generic ERP holds one record per item, so a shirt in four colours and six sizes becomes twenty-four separate items to set up and report on. A fashion ERP treats the style as one record with a size and colour matrix beneath it, so purchasing, cutting, stock, shop sales and reports all work at style level and drill down to the size.",
+            "The second difference is the factory. Most generic ERPs stop at a job order. Fashion manufacturing needs cut orders, bundle tickets, a sewing floor with hourly output, piece-rate pay, outside workers and a reconciliation of cut against delivered, damaged and short. XionERP includes these, and the shop and accounts sit in the same system."
+          ]
+        },
+        {
+          "heading": "What to look for when choosing fashion ERP software",
+          "steps": [
+            [
+              "Size and colour matrix",
+              "Check that stock, orders and sales are kept per size and colour, not only per style."
+            ],
+            [
+              "Bill of materials by style",
+              "The cost of a style should come from fabric, trims, labour and wastage."
+            ],
+            [
+              "Production floor",
+              "If you make garments, look for cut orders, bundles, sewing output and quality checks."
+            ],
+            [
+              "Retail and wholesale together",
+              "Shops and wholesale customers should sell from the same stock."
+            ],
+            [
+              "Reports by style and season",
+              "Sell-through, broken sizes, markdowns and margin by style and store."
+            ],
+            [
+              "Accounts and tax",
+              "VAT, payroll and the ledger in the same system, for the country you trade in."
+            ]
+          ]
+        },
+        {
           "heading": "Accounts, tax and payroll in the same system",
           "paragraphs": [
             "Sales, purchases and stock post to the ledger as they happen, with VAT and e-invoicing for the country you trade in. Payroll, attendance and piece-rate pay sit in the same system, so factory labour cost reaches the style's cost without re-keying. XionERP is used in Sri Lanka, Qatar and the UAE, with books in rupees, riyals or dirhams."
@@ -11575,6 +11611,18 @@
         {
           "q": "What is fashion ERP software?",
           "a": "Fashion ERP software runs a fashion business in one system: styles with sizes and colours, materials, cutting and sewing, quality, stock, shop sales and accounts. It replaces separate spreadsheets for each of these."
+        },
+        {
+          "q": "What is the best fashion ERP software?",
+          "a": "The best fashion ERP is the one that matches how you work: a size and colour matrix on every stock line, a bill of materials per style, a production floor if you make garments, and a POS if you sell in shops. XionERP covers all of these with every module in every plan, and you can test it on your own styles with a 30-day free trial."
+        },
+        {
+          "q": "How is a fashion ERP different from a generic ERP?",
+          "a": "A fashion ERP keeps one style record with a size and colour matrix beneath it, and adds cutting, sewing, quality and shop sell-through. A generic ERP treats each size and colour as a separate item and stops at a simple job order."
+        },
+        {
+          "q": "Which countries does XionERP support for fashion businesses?",
+          "a": "XionERP is used in Sri Lanka, Qatar and the UAE and has fashion pages for Oman and Saudi Arabia, with books in the local currency."
         },
         {
           "q": "Does XionERP handle sizes and colours?",
