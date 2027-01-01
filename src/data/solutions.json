@@ -1951,7 +1951,16 @@
         "pos-system",
         "inventory-and-warehouse-management",
         "manufacturing-erp",
-        "fashion-erp-software"
+        "fashion-erp-software",
+        "fashion-retail-software",
+        "apparel-erp-software",
+        "fashion-inventory-management-software",
+        "erp-for-fashion-brands",
+        "fashion-erp-uae",
+        "fashion-erp-qatar",
+        "fashion-erp-saudi-arabia",
+        "fashion-erp-oman",
+        "fashion-erp-sri-lanka"
       ],
       "sections": [
         {
@@ -10851,7 +10860,16 @@
         "manufacturing-erp-sri-lanka",
         "erp-for-retail-and-fashion",
         "payroll-software-sri-lanka",
-        "fashion-erp-software"
+        "fashion-erp-software",
+        "fashion-retail-software",
+        "apparel-erp-software",
+        "fashion-inventory-management-software",
+        "erp-for-fashion-brands",
+        "fashion-erp-uae",
+        "fashion-erp-qatar",
+        "fashion-erp-saudi-arabia",
+        "fashion-erp-oman",
+        "fashion-erp-sri-lanka"
       ],
       "sections": [
         {
@@ -11541,6 +11559,42 @@
           ]
         },
         {
+          "heading": "Fashion ERP versus a generic ERP",
+          "paragraphs": [
+            "A generic ERP holds one record per item, so a shirt in four colours and six sizes becomes twenty-four separate items to set up and report on. A fashion ERP treats the style as one record with a size and colour matrix beneath it, so purchasing, cutting, stock, shop sales and reports all work at style level and drill down to the size.",
+            "The second difference is the factory. Most generic ERPs stop at a job order. Fashion manufacturing needs cut orders, bundle tickets, a sewing floor with hourly output, piece-rate pay, outside workers and a reconciliation of cut against delivered, damaged and short. XionERP includes these, and the shop and accounts sit in the same system."
+          ]
+        },
+        {
+          "heading": "What to look for when choosing fashion ERP software",
+          "steps": [
+            [
+              "Size and colour matrix",
+              "Check that stock, orders and sales are kept per size and colour, not only per style."
+            ],
+            [
+              "Bill of materials by style",
+              "The cost of a style should come from fabric, trims, labour and wastage."
+            ],
+            [
+              "Production floor",
+              "If you make garments, look for cut orders, bundles, sewing output and quality checks."
+            ],
+            [
+              "Retail and wholesale together",
+              "Shops and wholesale customers should sell from the same stock."
+            ],
+            [
+              "Reports by style and season",
+              "Sell-through, broken sizes, markdowns and margin by style and store."
+            ],
+            [
+              "Accounts and tax",
+              "VAT, payroll and the ledger in the same system, for the country you trade in."
+            ]
+          ]
+        },
+        {
           "heading": "Accounts, tax and payroll in the same system",
           "paragraphs": [
             "Sales, purchases and stock post to the ledger as they happen, with VAT and e-invoicing for the country you trade in. Payroll, attendance and piece-rate pay sit in the same system, so factory labour cost reaches the style's cost without re-keying. XionERP is used in Sri Lanka, Qatar and the UAE, with books in rupees, riyals or dirhams."
@@ -11557,6 +11611,18 @@
         {
           "q": "What is fashion ERP software?",
           "a": "Fashion ERP software runs a fashion business in one system: styles with sizes and colours, materials, cutting and sewing, quality, stock, shop sales and accounts. It replaces separate spreadsheets for each of these."
+        },
+        {
+          "q": "What is the best fashion ERP software?",
+          "a": "The best fashion ERP is the one that matches how you work: a size and colour matrix on every stock line, a bill of materials per style, a production floor if you make garments, and a POS if you sell in shops. XionERP covers all of these with every module in every plan, and you can test it on your own styles with a 30-day free trial."
+        },
+        {
+          "q": "How is a fashion ERP different from a generic ERP?",
+          "a": "A fashion ERP keeps one style record with a size and colour matrix beneath it, and adds cutting, sewing, quality and shop sell-through. A generic ERP treats each size and colour as a separate item and stops at a simple job order."
+        },
+        {
+          "q": "Which countries does XionERP support for fashion businesses?",
+          "a": "XionERP is used in Sri Lanka, Qatar and the UAE and has fashion pages for Oman and Saudi Arabia, with books in the local currency."
         },
         {
           "q": "Does XionERP handle sizes and colours?",
@@ -11585,7 +11651,16 @@
         "manufacturing-erp",
         "pos-system",
         "inventory-and-warehouse-management",
-        "accounting-and-e-invoicing"
+        "accounting-and-e-invoicing",
+        "fashion-retail-software",
+        "apparel-erp-software",
+        "fashion-inventory-management-software",
+        "erp-for-fashion-brands",
+        "fashion-erp-uae",
+        "fashion-erp-qatar",
+        "fashion-erp-saudi-arabia",
+        "fashion-erp-oman",
+        "fashion-erp-sri-lanka"
       ]
     },
     {
@@ -15465,6 +15540,1154 @@
         "erp-software-oman",
         "cloud-erp-oman",
         "accounting-software-oman"
+      ]
+    },
+    {
+      "slug": "fashion-retail-software",
+      "kind": "industry",
+      "title": "Fashion Retail Software: POS, Stock by Size & Colour | XionERP",
+      "description": "Fashion retail software for clothing stores and boutiques: POS with size picker, stock by size and colour, store transfers, sell-through and margin, with accounts behind it. 30-day free trial.",
+      "eyebrow": "Fashion retail software",
+      "h1": "Fashion retail software for clothing stores and boutiques",
+      "intro": "A clothing shop does not sell items, it sells sizes and colours that run out at different speeds in different stores. Fashion retail software has to show that at the counter and in the back office. XionERP combines a POS with size picker, stock by size and colour, store transfers and the accounts behind them in one cloud system.",
+      "groups": [
+        {
+          "heading": "At the counter",
+          "blurb": "Fast selling.",
+          "items": [
+            "POS with size and colour picker",
+            "Returns and exchanges",
+            "Discounts and promotions",
+            "Receipts and daily close"
+          ]
+        },
+        {
+          "heading": "Across stores",
+          "blurb": "See every shop.",
+          "items": [
+            "Stock by size and colour per store",
+            "Transfers between stores and warehouse",
+            "Broken-size alerts",
+            "Sell-through by style"
+          ]
+        },
+        {
+          "heading": "Money",
+          "blurb": "Behind the till.",
+          "items": [
+            "Margin by style and store",
+            "Markdown planning",
+            "Cash and card reconciliation",
+            "Same ledger as purchases and payroll"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What sets fashion retail apart",
+          "paragraphs": [
+            "Fashion retail has short seasons, many variants and heavy markdowns. The questions that matter are which sizes are left, which stores are overstocked in a colour that sells elsewhere, and what margin a style made after discounts. A POS alone answers none of these; the stock, the purchase cost and the accounts have to be in the same system."
+          ]
+        },
+        {
+          "heading": "A season in XionERP",
+          "steps": [
+            [
+              "Buy",
+              "Place supplier orders by style, size and colour."
+            ],
+            [
+              "Receive",
+              "Book goods into the warehouse by size and colour."
+            ],
+            [
+              "Distribute",
+              "Transfer to stores based on what each sells."
+            ],
+            [
+              "Sell",
+              "Ring up sales at the POS with the size picker."
+            ],
+            [
+              "Rebalance",
+              "Move broken sizes to where they sell."
+            ],
+            [
+              "Mark down and review",
+              "Plan markdowns and see margin by style and store."
+            ]
+          ]
+        },
+        {
+          "heading": "Retail and the back office together",
+          "paragraphs": [
+            "Because the POS is part of the ERP, a sale updates stock, the ledger and the customer record at once. There is no end-of-day import between the till and the accounts. Retailers who also make garments use the same system for cutting and sewing."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is fashion retail software?",
+          "a": "Software that runs a clothing shop: POS with sizes and colours, stock per store, transfers, sell-through and the accounts behind them."
+        },
+        {
+          "q": "Does the POS handle sizes and colours?",
+          "a": "Yes, it has a size picker and stock is kept by size and colour."
+        },
+        {
+          "q": "Can it run several stores?",
+          "a": "Yes. Stock is held per store and warehouse, with transfers between them."
+        },
+        {
+          "q": "Does it show margin by style?",
+          "a": "Yes, margin is reported by style and by store."
+        },
+        {
+          "q": "How do I try XionERP?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own styles. Every plan includes every module and is priced per user."
+        }
+      ],
+      "related": [
+        "fashion-erp-software",
+        "erp-for-retail-and-fashion",
+        "garment-manufacturing-erp-sri-lanka",
+        "pos-system",
+        "inventory-and-warehouse-management",
+        "manufacturing-erp",
+        "retail-erp-uae",
+        "retail-erp-qatar"
+      ]
+    },
+    {
+      "slug": "apparel-erp-software",
+      "kind": "industry",
+      "title": "Apparel ERP Software for Garment Makers & Brands | XionERP",
+      "description": "Apparel ERP software: style and size-colour matrix, bills of materials, cut orders, sewing floor, quality, stock and accounts in one cloud system. 30-day free trial, every module included.",
+      "eyebrow": "Apparel ERP software",
+      "h1": "Apparel ERP software for brands and garment manufacturers",
+      "intro": "Apparel ERP software runs the whole path from style to shipment: the size and colour matrix, bill of materials, fabric plan, cutting, sewing, quality, finished goods and the accounts. XionERP does this in one cloud system, with every module included in every plan.",
+      "groups": [
+        {
+          "heading": "Style and materials",
+          "blurb": "Plan before you cut.",
+          "items": [
+            "Style sheet with sizes and colours",
+            "Bills of materials and templates",
+            "Fabric and trim requirements",
+            "Shortage list before purchasing"
+          ]
+        },
+        {
+          "heading": "Production",
+          "blurb": "On the floor.",
+          "items": [
+            "Cut orders and bundle tickets",
+            "Sewing floor and hourly output",
+            "Operation bulletin",
+            "Piece-work pay"
+          ]
+        },
+        {
+          "heading": "Quality",
+          "blurb": "Find defects early.",
+          "items": [
+            "Line inspection",
+            "Final QC",
+            "Defects by style and operator",
+            "Rework tracking"
+          ]
+        },
+        {
+          "heading": "Delivery and cost",
+          "blurb": "Close the loop.",
+          "items": [
+            "Cut against delivered, damaged and short",
+            "Wastage against allowance",
+            "Cost per style",
+            "Finished goods to stores or buyers"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why apparel needs its own ERP",
+          "paragraphs": [
+            "Apparel is made in lots: a cut order produces bundles that move through sewing, finishing and packing, and every step needs to be tied back to a style, a size and a buyer's order. Generic manufacturing software tracks a job; apparel software tracks the matrix."
+          ]
+        },
+        {
+          "heading": "Order to shipment",
+          "steps": [
+            [
+              "Take the order",
+              "Record quantities by size and colour for each style."
+            ],
+            [
+              "Plan materials",
+              "Work out fabric and trims and check stock."
+            ],
+            [
+              "Cut",
+              "Issue cut orders and print bundle tickets."
+            ],
+            [
+              "Sew",
+              "Record output by hour, line and operator."
+            ],
+            [
+              "Inspect",
+              "Run line and final quality checks."
+            ],
+            [
+              "Ship and cost",
+              "Deliver, reconcile cut against shipped and see the cost per style."
+            ]
+          ]
+        },
+        {
+          "heading": "One system with the accounts",
+          "paragraphs": [
+            "Material issues, labour and wastage reach the style's cost without re-keying, and the same system carries payroll, VAT and the ledger."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is apparel ERP software?",
+          "a": "Software that manages apparel production and sales: styles, size-colour matrix, materials, cutting, sewing, quality, stock and accounts."
+        },
+        {
+          "q": "Does XionERP track bundles?",
+          "a": "Yes, with cut orders and bundle tickets."
+        },
+        {
+          "q": "Does it handle piece-rate pay?",
+          "a": "Yes, piece-work statements are produced from recorded output."
+        },
+        {
+          "q": "Can I see cut against delivered?",
+          "a": "Yes, style reconciliation shows cut against delivered, damaged and short."
+        },
+        {
+          "q": "How do I try XionERP?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own styles. Every plan includes every module and is priced per user."
+        }
+      ],
+      "related": [
+        "fashion-erp-software",
+        "erp-for-retail-and-fashion",
+        "garment-manufacturing-erp-sri-lanka",
+        "pos-system",
+        "inventory-and-warehouse-management",
+        "manufacturing-erp"
+      ]
+    },
+    {
+      "slug": "fashion-inventory-management-software",
+      "kind": "industry",
+      "title": "Fashion Inventory Software: Size & Colour Stock Control | XionERP",
+      "description": "Fashion inventory management software: stock by size and colour, fabric rolls and trims, store transfers, broken-size alerts and stock reports. Part of XionERP cloud ERP. 30-day free trial.",
+      "eyebrow": "Fashion inventory software",
+      "h1": "Fashion inventory management software: stock by size and colour",
+      "intro": "Fashion inventory is a matrix: every style, in every colour, in every size, in every store. Spreadsheets break at that scale. XionERP keeps finished stock by size and colour, fabric and trims by roll and warehouse, and moves between stores in one system tied to purchasing, production and sales.",
+      "groups": [
+        {
+          "heading": "Finished goods",
+          "blurb": "The matrix.",
+          "items": [
+            "Stock by style, colour and size",
+            "Per warehouse and per store",
+            "Barcode and label printing",
+            "Stock counts by matrix"
+          ]
+        },
+        {
+          "heading": "Fabric and trims",
+          "blurb": "Raw material.",
+          "items": [
+            "Fabric rolls by warehouse",
+            "Trims and accessories",
+            "Issue to cut orders",
+            "Wastage against allowance"
+          ]
+        },
+        {
+          "heading": "Movement",
+          "blurb": "Keep it balanced.",
+          "items": [
+            "Transfers between stores",
+            "Broken-size alerts",
+            "Goods received against supplier orders",
+            "Adjustments with reasons"
+          ]
+        },
+        {
+          "heading": "Reports",
+          "blurb": "Know what to buy.",
+          "items": [
+            "Stock by size run",
+            "Sell-through by style",
+            "Slow and fast movers",
+            "Stock value on the ledger"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why size and colour stock is hard",
+          "paragraphs": [
+            "A style with six sizes and four colours is twenty-four stock lines. Ten styles per store across five stores is more than a thousand lines before the season starts. Counting, transferring and reordering at that level needs the matrix built into the system, not added on a sheet."
+          ]
+        },
+        {
+          "heading": "Controlling the matrix",
+          "steps": [
+            [
+              "Define the style",
+              "Set sizes and colours once; stock lines follow."
+            ],
+            [
+              "Receive",
+              "Book received goods by size and colour."
+            ],
+            [
+              "Label",
+              "Print barcode labels per variant."
+            ],
+            [
+              "Transfer",
+              "Move stock to stores that sell it."
+            ],
+            [
+              "Count",
+              "Count by matrix and post differences with a reason."
+            ],
+            [
+              "Reorder",
+              "Use sell-through to decide what to buy."
+            ]
+          ]
+        },
+        {
+          "heading": "Connected to production and accounts",
+          "paragraphs": [
+            "Stock movements post to the ledger as they happen, so stock value always agrees with the accounts."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does XionERP keep stock by size and colour?",
+          "a": "Yes, at every warehouse and store."
+        },
+        {
+          "q": "Can I print barcode labels?",
+          "a": "Yes, labels can be printed per variant."
+        },
+        {
+          "q": "Does it track fabric rolls?",
+          "a": "Yes, fabric and trims are held by warehouse and issued to cut orders."
+        },
+        {
+          "q": "Does it warn about broken sizes?",
+          "a": "Yes, broken sizes are reported so stock can be moved to where it sells."
+        },
+        {
+          "q": "How do I try XionERP?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own styles. Every plan includes every module and is priced per user."
+        }
+      ],
+      "related": [
+        "fashion-erp-software",
+        "erp-for-retail-and-fashion",
+        "garment-manufacturing-erp-sri-lanka",
+        "pos-system",
+        "inventory-and-warehouse-management",
+        "manufacturing-erp"
+      ]
+    },
+    {
+      "slug": "erp-for-fashion-brands",
+      "kind": "industry",
+      "title": "ERP for Fashion Brands: Design, Source, Sell | XionERP",
+      "description": "ERP for fashion brands that design in-house and have styles made by factories: style board, supplier orders, stock by size and colour, wholesale and shops, with accounts. 30-day free trial.",
+      "eyebrow": "ERP for fashion brands",
+      "h1": "ERP for fashion brands: from style board to shop and wholesale",
+      "intro": "A fashion brand designs the styles, has them made, and sells through its own shops, wholesale and online. The ERP has to follow a style from the style board through supplier orders and stock to every sales channel, and tell the brand what each style earned. XionERP does that with every module in every plan.",
+      "groups": [
+        {
+          "heading": "Design and range",
+          "blurb": "Plan the season.",
+          "items": [
+            "Style board and style history",
+            "Size and colour rules",
+            "Cost sheets from the bill of materials",
+            "Range by season"
+          ]
+        },
+        {
+          "heading": "Source",
+          "blurb": "Factories and suppliers.",
+          "items": [
+            "Supplier and subcontract orders",
+            "Fabric and trims purchasing",
+            "Receiving by size and colour",
+            "Landed cost"
+          ]
+        },
+        {
+          "heading": "Sell",
+          "blurb": "Every channel.",
+          "items": [
+            "Own shops through the POS",
+            "Wholesale orders and invoices",
+            "Online store on the same stock",
+            "Store transfers"
+          ]
+        },
+        {
+          "heading": "Measure",
+          "blurb": "What earned.",
+          "items": [
+            "Margin by style",
+            "Sell-through and markdowns",
+            "Open-to-buy",
+            "Season review"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What brands need that factories do not",
+          "paragraphs": [
+            "A brand's value is in the range and the sell-through. Its ERP must connect the style's cost to the price it actually sold at, after markdowns and returns, across shops and wholesale. Factory features such as cutting and sewing are there when the brand makes in its own plant, but they are not the centre."
+          ]
+        },
+        {
+          "heading": "A season for a brand",
+          "steps": [
+            [
+              "Plan the range",
+              "Create styles with sizes, colours and cost."
+            ],
+            [
+              "Order",
+              "Raise orders to factories and fabric suppliers."
+            ],
+            [
+              "Receive",
+              "Book goods by size and colour."
+            ],
+            [
+              "Sell",
+              "Sell through shops, wholesale and online from one stock."
+            ],
+            [
+              "Mark down",
+              "Plan markdowns on slow styles."
+            ],
+            [
+              "Review",
+              "See margin and sell-through by style."
+            ]
+          ]
+        },
+        {
+          "heading": "Own factory or outside makers",
+          "paragraphs": [
+            "If part of the range is made in your own plant, XionERP also covers cut orders, sewing and quality. If all of it is made elsewhere, you use the sourcing and stock side only."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What ERP suits a fashion brand?",
+          "a": "One that follows the style from design to sales and shows margin by style across channels, such as XionERP."
+        },
+        {
+          "q": "Can it run wholesale and shops together?",
+          "a": "Yes, both sell from the same stock."
+        },
+        {
+          "q": "Does it cost a style?",
+          "a": "Yes, from the bill of materials, labour and wastage."
+        },
+        {
+          "q": "Can I outsource production?",
+          "a": "Yes, with subcontract and outside worker orders."
+        },
+        {
+          "q": "How do I try XionERP?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own styles. Every plan includes every module and is priced per user."
+        }
+      ],
+      "related": [
+        "fashion-erp-software",
+        "erp-for-retail-and-fashion",
+        "garment-manufacturing-erp-sri-lanka",
+        "pos-system",
+        "inventory-and-warehouse-management",
+        "manufacturing-erp",
+        "fashion-retail-software"
+      ]
+    },
+    {
+      "slug": "fashion-erp-uae",
+      "kind": "country",
+      "title": "Fashion ERP Software in the UAE | XionERP",
+      "description": "Fashion ERP software for apparel brands, garment makers and clothing retailers in the UAE: size and colour stock, cutting, sewing, POS and accounts in dirhams (AED). 30-day free trial.",
+      "eyebrow": "Fashion ERP in the UAE",
+      "h1": "Fashion ERP software in the UAE for brands, factories and clothing stores",
+      "intro": "Fashion businesses in the UAE sell by style, size and colour and often make some of what they sell. XionERP is cloud fashion ERP software that keeps styles, bills of materials, cutting, sewing, quality, stock by size and colour, shop sales and accounts in one system, with books in dirhams (AED).",
+      "groups": [
+        {
+          "heading": "Styles and stock",
+          "blurb": "One matrix per style.",
+          "items": [
+            "Sizes and colours per style",
+            "Stock by size and colour in every warehouse",
+            "Bills of materials and templates for repeat styles",
+            "Fabric and trims with shortages shown"
+          ]
+        },
+        {
+          "heading": "Factory and outside work",
+          "blurb": "For makers.",
+          "items": [
+            "Cut orders and bundle tickets",
+            "Sewing floor and hourly output",
+            "Outside workers and subcontract",
+            "Line and final quality checks"
+          ]
+        },
+        {
+          "heading": "Shops and wholesale",
+          "blurb": "For sellers.",
+          "items": [
+            "POS with size picker",
+            "Store transfers and broken sizes",
+            "Sell-through and margin by style",
+            "Markdown planning"
+          ]
+        },
+        {
+          "heading": "Books in the UAE",
+          "blurb": "Local basics.",
+          "items": [
+            "Ledger in dirhams (AED)",
+            "VAT at 5% with tax registration number (TRN) on invoices",
+            "Payroll, attendance and piece-rate pay",
+            "Reports by style, store and season"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What fashion businesses in the UAE need",
+          "paragraphs": [
+            "A shirt in three colours and six sizes is eighteen stock lines, not one. A fashion ERP holds that matrix, the fabric it is cut from, the cost of making it and the shops that sell it. Generic accounting software cannot show which sizes are left in which store or what a style really cost after wastage and markdowns."
+          ]
+        },
+        {
+          "heading": "From style to shelf",
+          "steps": [
+            [
+              "Create the style",
+              "Set sizes, colours and the bill of materials."
+            ],
+            [
+              "Plan materials",
+              "See fabric and trim shortages before you order."
+            ],
+            [
+              "Cut and sew",
+              "Issue cut orders, print bundle tickets and record output."
+            ],
+            [
+              "Check quality",
+              "Inspect on the line and at final QC."
+            ],
+            [
+              "Deliver and sell",
+              "Move goods to stores, sell through the POS and watch sell-through."
+            ],
+            [
+              "Count the cost",
+              "See cost and margin per style and per store."
+            ]
+          ]
+        },
+        {
+          "heading": "Tax and compliance in the UAE",
+          "paragraphs": [
+            "UAE businesses charge VAT at 5% and print their TRN on tax invoices. XionERP handles VAT on every line and the TRN on invoices. UAE e-invoicing (PINT AE) is not built into XionERP yet, so check your timeline with your tax adviser."
+          ]
+        },
+        {
+          "heading": "Pricing",
+          "paragraphs": [
+            "Every plan includes every module and is priced per user. Start a 30-day free trial with no credit card."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is there fashion ERP software for the UAE?",
+          "a": "Yes. XionERP is cloud fashion ERP with size and colour stock, cutting, sewing, quality, POS and accounts, with books in dirhams (AED)."
+        },
+        {
+          "q": "Does it handle sizes and colours?",
+          "a": "Yes. Stock, orders and sales are kept by size and colour, with rules set per style."
+        },
+        {
+          "q": "Can it run a garment factory and shops together?",
+          "a": "Yes. Cut orders, bundle tickets, the sewing floor, piece-work pay and QC sit in the same system as the POS and stock."
+        },
+        {
+          "q": "Is the manufacturing module extra?",
+          "a": "No. Every plan includes every module."
+        },
+        {
+          "q": "How do I try XionERP?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own styles. Every plan includes every module and is priced per user."
+        }
+      ],
+      "related": [
+        "fashion-erp-software",
+        "erp-for-retail-and-fashion",
+        "garment-manufacturing-erp-sri-lanka",
+        "pos-system",
+        "inventory-and-warehouse-management",
+        "manufacturing-erp",
+        "retail-erp-uae",
+        "pos-software-uae"
+      ]
+    },
+    {
+      "slug": "fashion-erp-qatar",
+      "kind": "country",
+      "title": "Fashion ERP Software in Qatar | XionERP",
+      "description": "Fashion ERP software for apparel brands, garment makers and clothing retailers in Qatar: size and colour stock, cutting, sewing, POS and accounts in riyals (QAR). 30-day free trial.",
+      "eyebrow": "Fashion ERP in Qatar",
+      "h1": "Fashion ERP software in Qatar for brands, factories and clothing stores",
+      "intro": "Fashion businesses in Qatar sell by style, size and colour and often make some of what they sell. XionERP is cloud fashion ERP software that keeps styles, bills of materials, cutting, sewing, quality, stock by size and colour, shop sales and accounts in one system, with books in riyals (QAR).",
+      "groups": [
+        {
+          "heading": "Styles and stock",
+          "blurb": "One matrix per style.",
+          "items": [
+            "Sizes and colours per style",
+            "Stock by size and colour in every warehouse",
+            "Bills of materials and templates for repeat styles",
+            "Fabric and trims with shortages shown"
+          ]
+        },
+        {
+          "heading": "Factory and outside work",
+          "blurb": "For makers.",
+          "items": [
+            "Cut orders and bundle tickets",
+            "Sewing floor and hourly output",
+            "Outside workers and subcontract",
+            "Line and final quality checks"
+          ]
+        },
+        {
+          "heading": "Shops and wholesale",
+          "blurb": "For sellers.",
+          "items": [
+            "POS with size picker",
+            "Store transfers and broken sizes",
+            "Sell-through and margin by style",
+            "Markdown planning"
+          ]
+        },
+        {
+          "heading": "Books in Qatar",
+          "blurb": "Local basics.",
+          "items": [
+            "Ledger in riyals (QAR)",
+            "Invoices and ledger in riyals",
+            "Payroll, attendance and piece-rate pay",
+            "Reports by style, store and season"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What fashion businesses in Qatar need",
+          "paragraphs": [
+            "A shirt in three colours and six sizes is eighteen stock lines, not one. A fashion ERP holds that matrix, the fabric it is cut from, the cost of making it and the shops that sell it. Generic accounting software cannot show which sizes are left in which store or what a style really cost after wastage and markdowns."
+          ]
+        },
+        {
+          "heading": "From style to shelf",
+          "steps": [
+            [
+              "Create the style",
+              "Set sizes, colours and the bill of materials."
+            ],
+            [
+              "Plan materials",
+              "See fabric and trim shortages before you order."
+            ],
+            [
+              "Cut and sew",
+              "Issue cut orders, print bundle tickets and record output."
+            ],
+            [
+              "Check quality",
+              "Inspect on the line and at final QC."
+            ],
+            [
+              "Deliver and sell",
+              "Move goods to stores, sell through the POS and watch sell-through."
+            ],
+            [
+              "Count the cost",
+              "See cost and margin per style and per store."
+            ]
+          ]
+        },
+        {
+          "heading": "Tax and compliance in Qatar",
+          "paragraphs": [
+            "Qatar's e-invoicing law was reported as approved in draft by the Cabinet in May 2026 with the format and start date not yet published. XionERP will follow the published rules; today it produces standard invoices and the ledger in riyals."
+          ]
+        },
+        {
+          "heading": "Pricing",
+          "paragraphs": [
+            "Billed annually, XionERP is QR 29 a month per user, with every module included. Start a 30-day free trial with no credit card."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is there fashion ERP software for Qatar?",
+          "a": "Yes. XionERP is cloud fashion ERP with size and colour stock, cutting, sewing, quality, POS and accounts, with books in riyals (QAR)."
+        },
+        {
+          "q": "Does it handle sizes and colours?",
+          "a": "Yes. Stock, orders and sales are kept by size and colour, with rules set per style."
+        },
+        {
+          "q": "Can it run a garment factory and shops together?",
+          "a": "Yes. Cut orders, bundle tickets, the sewing floor, piece-work pay and QC sit in the same system as the POS and stock."
+        },
+        {
+          "q": "Is the manufacturing module extra?",
+          "a": "No. Every plan includes every module."
+        },
+        {
+          "q": "How do I try XionERP?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own styles. Every plan includes every module and is priced per user."
+        }
+      ],
+      "related": [
+        "fashion-erp-software",
+        "erp-for-retail-and-fashion",
+        "garment-manufacturing-erp-sri-lanka",
+        "pos-system",
+        "inventory-and-warehouse-management",
+        "manufacturing-erp",
+        "retail-erp-qatar",
+        "pos-software-qatar"
+      ]
+    },
+    {
+      "slug": "fashion-erp-saudi-arabia",
+      "kind": "country",
+      "title": "Fashion ERP Software in Saudi Arabia | XionERP",
+      "description": "Fashion ERP software for apparel brands, garment makers and clothing retailers in Saudi Arabia: size and colour stock, cutting, sewing, POS and accounts in riyals (SAR). 30-day free trial.",
+      "eyebrow": "Fashion ERP in Saudi Arabia",
+      "h1": "Fashion ERP software in Saudi Arabia for brands, factories and clothing stores",
+      "intro": "Fashion businesses in Saudi Arabia sell by style, size and colour and often make some of what they sell. XionERP is cloud fashion ERP software that keeps styles, bills of materials, cutting, sewing, quality, stock by size and colour, shop sales and accounts in one system, with books in riyals (SAR).",
+      "groups": [
+        {
+          "heading": "Styles and stock",
+          "blurb": "One matrix per style.",
+          "items": [
+            "Sizes and colours per style",
+            "Stock by size and colour in every warehouse",
+            "Bills of materials and templates for repeat styles",
+            "Fabric and trims with shortages shown"
+          ]
+        },
+        {
+          "heading": "Factory and outside work",
+          "blurb": "For makers.",
+          "items": [
+            "Cut orders and bundle tickets",
+            "Sewing floor and hourly output",
+            "Outside workers and subcontract",
+            "Line and final quality checks"
+          ]
+        },
+        {
+          "heading": "Shops and wholesale",
+          "blurb": "For sellers.",
+          "items": [
+            "POS with size picker",
+            "Store transfers and broken sizes",
+            "Sell-through and margin by style",
+            "Markdown planning"
+          ]
+        },
+        {
+          "heading": "Books in Saudi Arabia",
+          "blurb": "Local basics.",
+          "items": [
+            "Ledger in riyals (SAR)",
+            "VAT at 15% with VAT registration number on invoices",
+            "Payroll, attendance and piece-rate pay",
+            "Reports by style, store and season"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What fashion businesses in Saudi Arabia need",
+          "paragraphs": [
+            "A shirt in three colours and six sizes is eighteen stock lines, not one. A fashion ERP holds that matrix, the fabric it is cut from, the cost of making it and the shops that sell it. Generic accounting software cannot show which sizes are left in which store or what a style really cost after wastage and markdowns."
+          ]
+        },
+        {
+          "heading": "From style to shelf",
+          "steps": [
+            [
+              "Create the style",
+              "Set sizes, colours and the bill of materials."
+            ],
+            [
+              "Plan materials",
+              "See fabric and trim shortages before you order."
+            ],
+            [
+              "Cut and sew",
+              "Issue cut orders, print bundle tickets and record output."
+            ],
+            [
+              "Check quality",
+              "Inspect on the line and at final QC."
+            ],
+            [
+              "Deliver and sell",
+              "Move goods to stores, sell through the POS and watch sell-through."
+            ],
+            [
+              "Count the cost",
+              "See cost and margin per style and per store."
+            ]
+          ]
+        },
+        {
+          "heading": "Tax and compliance in Saudi Arabia",
+          "paragraphs": [
+            "Saudi businesses charge VAT at 15% and show their VAT registration number on tax invoices. XionERP handles both. XionERP is not yet connected to ZATCA's Fatoora platform, so confirm your e-invoicing wave and route with your adviser."
+          ]
+        },
+        {
+          "heading": "Pricing",
+          "paragraphs": [
+            "Every plan includes every module and is priced per user. Start a 30-day free trial with no credit card."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is there fashion ERP software for Saudi Arabia?",
+          "a": "Yes. XionERP is cloud fashion ERP with size and colour stock, cutting, sewing, quality, POS and accounts, with books in riyals (SAR)."
+        },
+        {
+          "q": "Does it handle sizes and colours?",
+          "a": "Yes. Stock, orders and sales are kept by size and colour, with rules set per style."
+        },
+        {
+          "q": "Can it run a garment factory and shops together?",
+          "a": "Yes. Cut orders, bundle tickets, the sewing floor, piece-work pay and QC sit in the same system as the POS and stock."
+        },
+        {
+          "q": "Is the manufacturing module extra?",
+          "a": "No. Every plan includes every module."
+        },
+        {
+          "q": "How do I try XionERP?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own styles. Every plan includes every module and is priced per user."
+        }
+      ],
+      "related": [
+        "fashion-erp-software",
+        "erp-for-retail-and-fashion",
+        "garment-manufacturing-erp-sri-lanka",
+        "pos-system",
+        "inventory-and-warehouse-management",
+        "manufacturing-erp",
+        "retail-erp-saudi-arabia"
+      ]
+    },
+    {
+      "slug": "fashion-erp-oman",
+      "kind": "country",
+      "title": "Fashion ERP Software in Oman | XionERP",
+      "description": "Fashion ERP software for apparel brands, garment makers and clothing retailers in Oman: size and colour stock, cutting, sewing, POS and accounts in rials (OMR) to three decimals. 30-day free trial.",
+      "eyebrow": "Fashion ERP in Oman",
+      "h1": "Fashion ERP software in Oman for brands, factories and clothing stores",
+      "intro": "Fashion businesses in Oman sell by style, size and colour and often make some of what they sell. XionERP is cloud fashion ERP software that keeps styles, bills of materials, cutting, sewing, quality, stock by size and colour, shop sales and accounts in one system, with books in rials (OMR) to three decimals.",
+      "groups": [
+        {
+          "heading": "Styles and stock",
+          "blurb": "One matrix per style.",
+          "items": [
+            "Sizes and colours per style",
+            "Stock by size and colour in every warehouse",
+            "Bills of materials and templates for repeat styles",
+            "Fabric and trims with shortages shown"
+          ]
+        },
+        {
+          "heading": "Factory and outside work",
+          "blurb": "For makers.",
+          "items": [
+            "Cut orders and bundle tickets",
+            "Sewing floor and hourly output",
+            "Outside workers and subcontract",
+            "Line and final quality checks"
+          ]
+        },
+        {
+          "heading": "Shops and wholesale",
+          "blurb": "For sellers.",
+          "items": [
+            "POS with size picker",
+            "Store transfers and broken sizes",
+            "Sell-through and margin by style",
+            "Markdown planning"
+          ]
+        },
+        {
+          "heading": "Books in Oman",
+          "blurb": "Local basics.",
+          "items": [
+            "Ledger in rials (OMR) to three decimals",
+            "VAT with UBL 2.1 e-invoice file from the sales invoice",
+            "Payroll, attendance and piece-rate pay",
+            "Reports by style, store and season"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What fashion businesses in Oman need",
+          "paragraphs": [
+            "A shirt in three colours and six sizes is eighteen stock lines, not one. A fashion ERP holds that matrix, the fabric it is cut from, the cost of making it and the shops that sell it. Generic accounting software cannot show which sizes are left in which store or what a style really cost after wastage and markdowns."
+          ]
+        },
+        {
+          "heading": "From style to shelf",
+          "steps": [
+            [
+              "Create the style",
+              "Set sizes, colours and the bill of materials."
+            ],
+            [
+              "Plan materials",
+              "See fabric and trim shortages before you order."
+            ],
+            [
+              "Cut and sew",
+              "Issue cut orders, print bundle tickets and record output."
+            ],
+            [
+              "Check quality",
+              "Inspect on the line and at final QC."
+            ],
+            [
+              "Deliver and sell",
+              "Move goods to stores, sell through the POS and watch sell-through."
+            ],
+            [
+              "Count the cost",
+              "See cost and margin per style and per store."
+            ]
+          ]
+        },
+        {
+          "heading": "Tax and compliance in Oman",
+          "paragraphs": [
+            "Oman's e-invoicing mandate is reported to start from 1 April 2027 for the largest VAT-registered businesses and 1 October 2027 for the rest. XionERP produces a UBL 2.1 e-invoice file from the sales invoice, aligned with Peppol BIS 3.0 and PINT-OM; sending to an Accredited Service Provider is not built yet."
+          ]
+        },
+        {
+          "heading": "Pricing",
+          "paragraphs": [
+            "Every plan includes every module and is priced per user. Start a 30-day free trial with no credit card."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is there fashion ERP software for Oman?",
+          "a": "Yes. XionERP is cloud fashion ERP with size and colour stock, cutting, sewing, quality, POS and accounts, with books in rials (OMR) to three decimals."
+        },
+        {
+          "q": "Does it handle sizes and colours?",
+          "a": "Yes. Stock, orders and sales are kept by size and colour, with rules set per style."
+        },
+        {
+          "q": "Can it run a garment factory and shops together?",
+          "a": "Yes. Cut orders, bundle tickets, the sewing floor, piece-work pay and QC sit in the same system as the POS and stock."
+        },
+        {
+          "q": "Is the manufacturing module extra?",
+          "a": "No. Every plan includes every module."
+        },
+        {
+          "q": "How do I try XionERP?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own styles. Every plan includes every module and is priced per user."
+        }
+      ],
+      "related": [
+        "fashion-erp-software",
+        "erp-for-retail-and-fashion",
+        "garment-manufacturing-erp-sri-lanka",
+        "pos-system",
+        "inventory-and-warehouse-management",
+        "manufacturing-erp",
+        "oman-e-invoicing-for-retail",
+        "pos-software-oman"
+      ]
+    },
+    {
+      "slug": "fashion-erp-sri-lanka",
+      "kind": "country",
+      "title": "Fashion ERP Software in Sri Lanka | XionERP",
+      "description": "Fashion ERP software for apparel brands, garment makers and clothing retailers in Sri Lanka: size and colour stock, cutting, sewing, POS and accounts in rupees (LKR). 30-day free trial.",
+      "eyebrow": "Fashion ERP in Sri Lanka",
+      "h1": "Fashion ERP software in Sri Lanka for brands, factories and clothing stores",
+      "intro": "Fashion businesses in Sri Lanka sell by style, size and colour and often make some of what they sell. XionERP is cloud fashion ERP software that keeps styles, bills of materials, cutting, sewing, quality, stock by size and colour, shop sales and accounts in one system, with books in rupees (LKR).",
+      "groups": [
+        {
+          "heading": "Styles and stock",
+          "blurb": "One matrix per style.",
+          "items": [
+            "Sizes and colours per style",
+            "Stock by size and colour in every warehouse",
+            "Bills of materials and templates for repeat styles",
+            "Fabric and trims with shortages shown"
+          ]
+        },
+        {
+          "heading": "Factory and outside work",
+          "blurb": "For makers.",
+          "items": [
+            "Cut orders and bundle tickets",
+            "Sewing floor and hourly output",
+            "Outside workers and subcontract",
+            "Line and final quality checks"
+          ]
+        },
+        {
+          "heading": "Shops and wholesale",
+          "blurb": "For sellers.",
+          "items": [
+            "POS with size picker",
+            "Store transfers and broken sizes",
+            "Sell-through and margin by style",
+            "Markdown planning"
+          ]
+        },
+        {
+          "heading": "Books in Sri Lanka",
+          "blurb": "Local basics.",
+          "items": [
+            "Ledger in rupees (LKR)",
+            "Invoices and ledger in rupees, with VAT",
+            "Payroll, attendance and piece-rate pay",
+            "Reports by style, store and season"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What fashion businesses in Sri Lanka need",
+          "paragraphs": [
+            "A shirt in three colours and six sizes is eighteen stock lines, not one. A fashion ERP holds that matrix, the fabric it is cut from, the cost of making it and the shops that sell it. Generic accounting software cannot show which sizes are left in which store or what a style really cost after wastage and markdowns."
+          ]
+        },
+        {
+          "heading": "From style to shelf",
+          "steps": [
+            [
+              "Create the style",
+              "Set sizes, colours and the bill of materials."
+            ],
+            [
+              "Plan materials",
+              "See fabric and trim shortages before you order."
+            ],
+            [
+              "Cut and sew",
+              "Issue cut orders, print bundle tickets and record output."
+            ],
+            [
+              "Check quality",
+              "Inspect on the line and at final QC."
+            ],
+            [
+              "Deliver and sell",
+              "Move goods to stores, sell through the POS and watch sell-through."
+            ],
+            [
+              "Count the cost",
+              "See cost and margin per style and per store."
+            ]
+          ]
+        },
+        {
+          "heading": "Tax and compliance in Sri Lanka",
+          "paragraphs": [
+            "Sri Lankan fashion businesses account in rupees and charge VAT where registered. XionERP posts VAT per line and keeps the ledger in rupees, with payroll for factory and shop staff in the same system."
+          ]
+        },
+        {
+          "heading": "Pricing",
+          "paragraphs": [
+            "Billed annually, XionERP is Rs 2,999 a month per user, with every module included. Start a 30-day free trial with no credit card."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is there fashion ERP software for Sri Lanka?",
+          "a": "Yes. XionERP is cloud fashion ERP with size and colour stock, cutting, sewing, quality, POS and accounts, with books in rupees (LKR)."
+        },
+        {
+          "q": "Does it handle sizes and colours?",
+          "a": "Yes. Stock, orders and sales are kept by size and colour, with rules set per style."
+        },
+        {
+          "q": "Can it run a garment factory and shops together?",
+          "a": "Yes. Cut orders, bundle tickets, the sewing floor, piece-work pay and QC sit in the same system as the POS and stock."
+        },
+        {
+          "q": "Is the manufacturing module extra?",
+          "a": "No. Every plan includes every module."
+        },
+        {
+          "q": "How do I try XionERP?",
+          "a": "Start a 30-day free trial with no credit card, or ask our team for a demo on your own styles. Every plan includes every module and is priced per user."
+        }
+      ],
+      "related": [
+        "fashion-erp-software",
+        "erp-for-retail-and-fashion",
+        "garment-manufacturing-erp-sri-lanka",
+        "pos-system",
+        "inventory-and-warehouse-management",
+        "manufacturing-erp",
+        "retail-erp-sri-lanka",
+        "pos-software-sri-lanka"
       ]
     }
   ]
